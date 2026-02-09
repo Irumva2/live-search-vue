@@ -1,0 +1,6 @@
+2026-02-06 08:30:26.009 [info] update#setState idle
+2026-02-06 08:30:57.488 [info] update#setState checking for updates
+2026-02-06 08:30:58.397 [info] update#setState available for download
+2026-02-06 08:31:05.256 [info] Extension host with pid 465 exited with code: 0, signal: unknown.
+2026-02-06 08:31:06.258 [error] Extension host with pid 465 still exists, forcefully killing it...
+2026-02-06 09:29:23.119 [info] Extension host with pid 668 exited with code: 0, signal: unknown.

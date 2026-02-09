@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "Irumva2",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/237216176",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "9ebd0897-3732-4a92-a874-f606f0fdda44",
+  "creationDate": 1763963995992,
+  "isImported": false,
+  "lastMessageDate": 1763963995992
+}

@@ -1,0 +1,6 @@
+{
+    "files.autoSave": "afterDelay",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.colorTheme": "Solarized Dark",
+    "liveServer.settings.donotShowInfoMsg": true
+}

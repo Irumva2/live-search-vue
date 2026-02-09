@@ -1,0 +1,42 @@
+
+
+    body{
+        background-color: rgb(202, 202, 244);
+        color:white;
+        padding: 15px;
+        display: flex;
+        justify-content:space-between;
+        font-size: 20px;
+
+    }
+    
+    ul{
+        display:flex;
+        gap:30px;
+        list-style: none;
+
+
+    }.header {
+    background: #0d0047;
+    padding: 2px;
+    text-align: left;
+    color: rgb(0, 112, 140);
+    font-size: 1.6rem;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+body
+{
+    
+}
+
+
+    
+    
+       
+       
+

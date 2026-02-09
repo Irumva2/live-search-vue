@@ -1,0 +1,36 @@
+.card {
+    border:1px solid grey;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/*detect portrait mode*/
+@media screen and (orientation: portrait) {
+    body{
+background-image: url(<img src="https://plus.unsplash.com/premium_photo-1707229723342-1dc24b80ffd6?fm=jpg&amp;q=60&amp;w=3000&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="a tree with white flowers against a blue sky");
+
+    }
+    .container{
+         grid-template-columns: repeat(1, 1fr);    
+    }
+}
+
+@media screen and(orientation: landscape) {
+    .container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+

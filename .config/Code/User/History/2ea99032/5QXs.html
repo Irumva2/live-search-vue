@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BB Racing</title>
+    <style>
+        * {
+            margin: 0px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            color: rgb(17, 167, 197);
+            padding: 20px;
+            border-color: purple;
+            align-items: center;
+            background-color: black;
+            padding: 6px 50px;
+        }
+
+        ul {
+            display: flex;
+            gap: 30px;
+            list-style-type: none;
+        }
+
+        a {
+            color: whitesmoke;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media screen and (max-width:400px) {
+            header {
+                display: grid;
+            }
+
+            ul {
+                display: grid;
+                gap: 20px;
+                padding: 20px 0;
+            }
+
+            body {
+                background-image: url(nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-free-photo.jpg);
+                background-repeat: no-repeat;
+                height: 100vh;
+                background-size: cover;
+            }
+        }
+        iframe{
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>LOGO</h1>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Info</a></li>
+                    <li><a href="#">About us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/wRRsXxE1KVY?si=9ME5Ij5z_8lEBLcH"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </main>
+</body>
+
+</html>

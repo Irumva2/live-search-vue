@@ -1,0 +1,26 @@
+2026-02-06 09:29:37.433 [info] Extension host with pid 14940 started
+2026-02-06 09:29:37.433 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/4ae913146af6bc02899053315adcfc14.
+2026-02-06 09:29:39.724 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-06 09:29:39.875 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-06 09:29:39.960 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-06 09:29:40.309 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-06 09:29:40.725 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:copilotcli'
+2026-02-06 09:29:46.476 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-06 09:29:46.514 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-06 09:29:47.279 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-06 09:29:47.812 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-06 09:29:48.224 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-06 09:29:48.310 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onCommand:typescript.tsserverRequest'
+2026-02-06 09:29:48.948 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-06 09:29:52.220 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-06 09:29:52.242 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-06 09:29:52.413 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-02-06 09:29:53.920 [info] Eager extensions activated
+2026-02-06 09:29:58.795 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2026-02-06 09:30:03.616 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-06 09:30:03.774 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-06 09:30:03.932 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-06 10:05:14.213 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-02-06 10:42:37.121 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-06 10:42:37.680 [info] Extension host with pid 14940 exiting with code 0

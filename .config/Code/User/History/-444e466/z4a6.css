@@ -1,0 +1,36 @@
+.card {
+    border:1px solid grey;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/*detect portrait mode*/
+@media screen and (orientation: portrait) {
+    body{
+background-image:url("nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-free-photo.jpg")
+
+    }
+    .container{
+         grid-template-columns: repeat(1, 1fr);    
+    }
+}
+
+@media screen and(orientation: landscape) {
+    .container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+

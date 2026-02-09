@@ -1,0 +1,23 @@
+
+
+    body{
+        background-color: rgb(202, 202, 244);
+        color:white;
+        padding: 25px;
+        display: flex;
+        justify-content:space-between;
+        font-size: 30px;
+
+    }
+    
+    ul{
+        display:flex;
+        gap:30px;
+        list-style: none;
+
+
+    }
+    
+       
+       
+

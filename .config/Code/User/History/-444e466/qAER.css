@@ -1,0 +1,23 @@
+.container {
+    border:1px solid grey;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/*detect portrait mode*/
+@media screen and (orientation: portrait) {
+    .container{
+         grid-template-columns: repeat()
+    }
+}

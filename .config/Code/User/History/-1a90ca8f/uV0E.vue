@@ -1,0 +1,5 @@
+<template>
+  <div class="counter">
+  <h1>counter</h1>
+  </div>
+</template>

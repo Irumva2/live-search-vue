@@ -1,0 +1,34 @@
+<template>
+    <h1>TICK TACK GAME</h1>
+    <ol>
+        <li v-for="name in names">{{ name }}</li>
+    </ol>
+
+    <div class="container">
+    <div class="square" v-for="cell in 9">{{ cell }}</div>
+
+    </div>
+</template>
+<style scoped>
+.square{
+    border:2px grey solid;
+    height:50px;
+    width:50px;
+    
+}
+</style>
+<script setup>
+const names = [ 
+"Japhet",
+"Johan",
+"Joanna",
+"Jean",
+"Jules",
+"Junior",
+"caella",
+"Heritier",
+];
+</script>
+<style scoped>
+
+</style>

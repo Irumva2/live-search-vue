@@ -1,0 +1,1171 @@
+2026-02-06 09:29:54.944 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-06 09:29:54.944 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-06 09:29:54.945 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-06 09:29:54.945 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-06 09:29:58.515 [error] Copilot extension not found
+2026-02-06 09:29:58.524 [warning] Copilot API is undefined, unable to register context provider.
+2026-02-06 09:30:05.432 [info] Logged in as Irumva2
+2026-02-06 09:30:05.469 [info] Using the Electron fetcher.
+2026-02-06 09:30:07.101 [info] Got Copilot token for Irumva2
+2026-02-06 09:30:07.101 [info] Copilot Chat: 0.33.5, VS Code: 1.106.0
+2026-02-06 09:30:07.282 [info] activationBlocker from 'languageModelAccess' took for 9268ms
+2026-02-06 09:30:08.238 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2026-02-06 09:30:08.238 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-06 09:30:08.413 [info] Registering default platform agent...
+2026-02-06 09:30:08.436 [info] [code-referencing] Public code references are enabled.
+2026-02-06 09:30:08.436 [info] activationBlocker from 'conversationFeature' took for 10505ms
+2026-02-06 09:30:08.789 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-06 09:30:12.198 [info] Fetched model metadata in 3978ms 07963500-549a-4cdf-b05b-2e6d52f651f3
+2026-02-06 09:30:13.941 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-06 09:30:13.945 [info] ccreq:47ce2e91.copilotmd | markdown
+2026-02-06 09:34:28.209 [warning] [relatedFiles] unknown language vue
+2026-02-06 09:34:31.109 [info] [fetchCompletions] Request 76037f6f-3fc6-4f86-ad85-a864d82fbfbc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1106.7606950000045ms
+2026-02-06 09:34:31.229 [info] [fetchCompletions] Request 3295946a-8b8b-4c77-82d5-8fdcc9ca8bc4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2925.5963690000353ms
+2026-02-06 09:34:31.359 [info] [fetchCompletions] Request 4349e688-e526-47a5-a4fb-b85c8991c69c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 397.07969300000696ms
+2026-02-06 09:34:31.449 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:34:32.074 [info] [fetchCompletions] Request 3fc78858-741a-4fdb-959c-c31b30e60cba at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 437.11421199998586ms
+2026-02-06 09:34:32.117 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:34:32.989 [info] [fetchCompletions] Request 244cb761-68d6-43f5-accc-e7450032212a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 455.72631499997806ms
+2026-02-06 09:34:33.401 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:34:34.900 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:34:34.900 [info] request done: requestId: [2c9e4258-15de-4c1d-92ed-96e13cb21979] model deployment ID: []
+2026-02-06 09:34:35.445 [info] ccreq:e2855027.copilotmd | success | nes-callisto-002 | 1971ms | [XtabProvider]
+2026-02-06 09:34:36.457 [info] ccreq:14e24713.copilotmd | markdown
+2026-02-06 09:35:21.362 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:35:21.362 [info] request done: requestId: [c7ec94f2-2985-406c-b9cc-6c2bddba9dc6] model deployment ID: []
+2026-02-06 09:35:22.774 [info] ccreq:544b51ba.copilotmd | success | nes-callisto-002 | 2268ms | [XtabProvider]
+2026-02-06 09:35:22.947 [info] ccreq:b760af00.copilotmd | markdown
+2026-02-06 09:35:23.903 [info] ccreq:fdc63145.copilotmd | markdown
+2026-02-06 09:35:24.443 [info] [fetchCompletions] Request 6baddda5-4215-4dab-8c86-cde91b9e4607 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 413.4407309999806ms
+2026-02-06 09:35:24.601 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:25.532 [info] [fetchCompletions] Request fecf2ced-9fdc-46f8-bf8f-1af08f51fc2b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 824.2350759999827ms
+2026-02-06 09:35:25.552 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:35:30.956 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:35:30.956 [info] request done: requestId: [c6ce7915-d7f2-488d-bd42-6fb576a24ecc] model deployment ID: []
+2026-02-06 09:35:30.962 [info] ccreq:770a1148.copilotmd | success | nes-callisto-002 | 484ms | [XtabProvider]
+2026-02-06 09:35:31.963 [info] ccreq:b3a37b04.copilotmd | markdown
+2026-02-06 09:35:32.605 [info] [fetchCompletions] Request 63616fd6-805e-42e1-8653-aa753093c517 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 403.2402100000181ms
+2026-02-06 09:35:32.935 [info] ccreq:c9554ff9.copilotmd | markdown
+2026-02-06 09:35:32.940 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:35:32.940 [info] request done: requestId: [42509a0f-05f8-4f88-960a-d1b4ba168b34] model deployment ID: []
+2026-02-06 09:35:32.962 [info] ccreq:e4680931.copilotmd | success | nes-callisto-002 | 583ms | [XtabProvider]
+2026-02-06 09:35:34.142 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:34.214 [info] [fetchCompletions] Request 1eacc425-dab5-465f-864d-4bf2eba1df56 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 743.4391360000009ms
+2026-02-06 09:35:34.287 [info] ccreq:5d0b633f.copilotmd | markdown
+2026-02-06 09:35:34.291 [info] request done: requestId: [514fe071-fc55-4693-ab10-b714b3e15653] model deployment ID: []
+2026-02-06 09:35:35.529 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:35.573 [info] request done: requestId: [af756a5c-1e45-4e1b-b70e-0026ea3663b0] model deployment ID: []
+2026-02-06 09:35:35.581 [info] ccreq:d418bf8b.copilotmd | markdown
+2026-02-06 09:35:35.581 [info] ccreq:19683e44.copilotmd | markdown
+2026-02-06 09:35:36.226 [info] [fetchCompletions] Request 061c6922-1341-41c0-aa6d-5a2dbaba649b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1368.6771409999928ms
+2026-02-06 09:35:36.244 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:35:36.255 [info] [ghostText] Filtered out solution matching next line
+2026-02-06 09:35:40.503 [info] [fetchCompletions] Request 7b3bc9bc-5c7e-4180-8546-54ab077c56b9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 402.89603299996816ms
+2026-02-06 09:35:40.887 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:41.292 [info] ccreq:ee425222.copilotmd | markdown
+2026-02-06 09:35:41.296 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:35:41.296 [info] request done: requestId: [99e2a9ce-b805-47ad-94d7-49fa1c2f3c9b] model deployment ID: []
+2026-02-06 09:35:41.312 [info] ccreq:d77c0916.copilotmd | success | nes-callisto-002 | 1010ms | [XtabProvider]
+2026-02-06 09:35:41.922 [info] ccreq:b69933e3.copilotmd | markdown
+2026-02-06 09:35:44.611 [info] [fetchCompletions] Request 13b313d7-e0cf-4c55-b70c-68e188b77827 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 383.01118999999017ms
+2026-02-06 09:35:46.263 [info] [fetchCompletions] Request 86b683db-1cce-4d55-9a1e-e668d0909ea2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1352.525937999948ms
+2026-02-06 09:35:46.489 [info] ccreq:5213897a.copilotmd | markdown
+2026-02-06 09:35:46.489 [info] ccreq:74e61bb6.copilotmd | markdown
+2026-02-06 09:35:46.489 [info] ccreq:f26b7590.copilotmd | markdown
+2026-02-06 09:35:46.821 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:47.902 [info] ccreq:46d12976.copilotmd | markdown
+2026-02-06 09:35:47.902 [info] ccreq:9542dfb6.copilotmd | markdown
+2026-02-06 09:35:49.424 [info] ccreq:b47caaa8.copilotmd | markdown
+2026-02-06 09:35:49.535 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:35:49.554 [info] [fetchCompletions] Request 01f4be1f-f531-4826-ba03-63ff153ad71b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2517.259153000021ms
+2026-02-06 09:35:49.563 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:35:49.574 [info] [ghostText] Filtered out solution matching next line
+2026-02-06 09:35:50.499 [info] ccreq:d2eb8753.copilotmd | markdown
+2026-02-06 09:35:57.489 [info] [fetchCompletions] Request eabe2b35-1962-4c5d-9459-3ba3613b8830 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 414.7705600000336ms
+2026-02-06 09:35:57.624 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:36:02.398 [info] [fetchCompletions] Request e1f760fe-7af0-4ecb-a80a-1e1c187aa4b1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 516.562770999968ms
+2026-02-06 09:36:02.441 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:36:02.782 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:02.782 [info] request done: requestId: [26b91a89-9fdc-4801-8b41-b7e2fce82b45] model deployment ID: []
+2026-02-06 09:36:03.788 [info] ccreq:90a0a093.copilotmd | success | nes-callisto-002 | 1642ms | [XtabProvider]
+2026-02-06 09:36:03.793 [info] ccreq:86c48eaa.copilotmd | markdown
+2026-02-06 09:36:04.591 [info] ccreq:2288a949.copilotmd | markdown
+2026-02-06 09:36:06.474 [info] ccreq:85375edd.copilotmd | markdown
+2026-02-06 09:36:06.479 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:06.479 [info] request done: requestId: [bc1b7f81-f5c8-47bc-8568-b2aaf866a8b9] model deployment ID: []
+2026-02-06 09:36:06.490 [info] ccreq:f709c873.copilotmd | success | nes-callisto-002 | 671ms | [XtabProvider]
+2026-02-06 09:36:06.861 [info] ccreq:1bd546f9.copilotmd | markdown
+2026-02-06 09:36:07.166 [info] ccreq:4782585a.copilotmd | markdown
+2026-02-06 09:36:08.156 [info] ccreq:97c81860.copilotmd | markdown
+2026-02-06 09:36:08.377 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:08.377 [info] request done: requestId: [3e457bef-b792-4a50-99bd-64e58bea2fda] model deployment ID: []
+2026-02-06 09:36:08.383 [info] ccreq:dd5e28f9.copilotmd | success | nes-callisto-002 | 1130ms | [XtabProvider]
+2026-02-06 09:36:08.397 [info] ccreq:7f9d838d.copilotmd | markdown
+2026-02-06 09:36:12.245 [info] ccreq:c26dbc8a.copilotmd | markdown
+2026-02-06 09:36:14.710 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:14.710 [info] request done: requestId: [99024a81-bbf3-42c0-a865-1eba4bb12678] model deployment ID: []
+2026-02-06 09:36:14.733 [info] ccreq:b62f731c.copilotmd | success | nes-callisto-002 | 849ms | [XtabProvider]
+2026-02-06 09:36:15.735 [info] ccreq:594b9780.copilotmd | markdown
+2026-02-06 09:36:21.959 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:21.959 [info] request done: requestId: [563bd269-4165-4587-bba2-4e0f84156178] model deployment ID: []
+2026-02-06 09:36:21.960 [info] ccreq:0b857cef.copilotmd | success | nes-callisto-002 | 677ms | [XtabProvider]
+2026-02-06 09:36:22.188 [info] ccreq:06a90086.copilotmd | markdown
+2026-02-06 09:36:23.039 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:23.040 [info] request done: requestId: [a9f9ecd6-1df0-4a17-9bd9-696cad372f97] model deployment ID: []
+2026-02-06 09:36:23.044 [info] ccreq:78807cbb.copilotmd | success | nes-callisto-002 | 608ms | [XtabProvider]
+2026-02-06 09:36:23.045 [info] ccreq:743b5e7c.copilotmd | markdown
+2026-02-06 09:36:23.520 [info] ccreq:8aefb6ae.copilotmd | markdown
+2026-02-06 09:36:24.649 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:24.649 [info] request done: requestId: [f1add3e2-5777-4ac7-acea-5f64301f817f] model deployment ID: []
+2026-02-06 09:36:24.656 [info] ccreq:020e1723.copilotmd | success | nes-callisto-002 | 698ms | [XtabProvider]
+2026-02-06 09:36:25.225 [info] ccreq:9b8797e0.copilotmd | markdown
+2026-02-06 09:36:26.279 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:26.279 [info] request done: requestId: [2ba0645e-b1e8-4d3b-9c87-020f00129830] model deployment ID: []
+2026-02-06 09:36:26.284 [info] ccreq:7769fb7a.copilotmd | success | nes-callisto-002 | 797ms | [XtabProvider]
+2026-02-06 09:36:27.287 [info] ccreq:d85515c4.copilotmd | markdown
+2026-02-06 09:36:32.513 [info] ccreq:1994f902.copilotmd | markdown
+2026-02-06 09:36:34.430 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:34.430 [info] request done: requestId: [96c00701-409b-413d-9d02-4ad0723921f7] model deployment ID: []
+2026-02-06 09:36:34.437 [info] ccreq:6c67a6bf.copilotmd | success | nes-callisto-002 | 602ms | [XtabProvider]
+2026-02-06 09:36:35.240 [info] ccreq:416f7139.copilotmd | markdown
+2026-02-06 09:36:36.393 [info] request done: requestId: [e0fa20ed-0051-47fb-b76d-5be853e44873] model deployment ID: []
+2026-02-06 09:36:36.436 [info] ccreq:812630cc.copilotmd | unknown | nes-callisto-002 | 639ms | [XtabProvider]
+2026-02-06 09:36:37.693 [info] ccreq:b7e5ff11.copilotmd | markdown
+2026-02-06 09:36:37.697 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:37.697 [info] request done: requestId: [e1c266c9-b481-4a94-b8a7-6a8eb0ff24e8] model deployment ID: []
+2026-02-06 09:36:37.700 [info] ccreq:16bc2968.copilotmd | success | nes-callisto-002 | 840ms | [XtabProvider]
+2026-02-06 09:36:38.219 [info] ccreq:1dc78b95.copilotmd | markdown
+2026-02-06 09:36:39.262 [info] ccreq:12055cee.copilotmd | markdown
+2026-02-06 09:36:39.967 [info] ccreq:a5f5c1de.copilotmd | markdown
+2026-02-06 09:36:39.967 [info] ccreq:29b0edd4.copilotmd | markdown
+2026-02-06 09:36:39.993 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:39.993 [info] request done: requestId: [634d2961-dab7-42a0-9b38-d954596df7f6] model deployment ID: []
+2026-02-06 09:36:39.997 [info] ccreq:ed401efe.copilotmd | success | nes-callisto-002 | 629ms | [XtabProvider]
+2026-02-06 09:36:46.821 [info] ccreq:34322d05.copilotmd | markdown
+2026-02-06 09:36:49.728 [info] ccreq:1ca8a852.copilotmd | markdown
+2026-02-06 09:36:49.739 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:36:49.739 [info] request done: requestId: [d32c3512-9abf-4394-b25a-53b67aba9f56] model deployment ID: []
+2026-02-06 09:36:49.742 [info] ccreq:bb7e296e.copilotmd | success | nes-callisto-002 | 1015ms | [XtabProvider]
+2026-02-06 09:36:52.330 [info] ccreq:11dbb0d0.copilotmd | markdown
+2026-02-06 09:36:52.656 [info] ccreq:9d9b0beb.copilotmd | markdown
+2026-02-06 09:36:52.923 [info] ccreq:c452ef50.copilotmd | markdown
+2026-02-06 09:36:53.171 [info] ccreq:6b344550.copilotmd | markdown
+2026-02-06 09:36:53.425 [info] ccreq:0e51dec8.copilotmd | markdown
+2026-02-06 09:36:54.129 [info] ccreq:df731f1b.copilotmd | markdown
+2026-02-06 09:36:56.971 [info] ccreq:07fb9b56.copilotmd | markdown
+2026-02-06 09:37:03.977 [info] ccreq:c9ccfec1.copilotmd | markdown
+2026-02-06 09:37:03.977 [info] ccreq:2b0ef65c.copilotmd | markdown
+2026-02-06 09:37:04.867 [info] ccreq:bcfe9ba1.copilotmd | markdown
+2026-02-06 09:37:04.879 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:37:04.879 [info] request done: requestId: [f7478073-abe0-4407-b809-c75743667637] model deployment ID: []
+2026-02-06 09:37:05.912 [info] ccreq:c87c5a18.copilotmd | success | nes-callisto-002 | 1736ms | [XtabProvider]
+2026-02-06 09:37:06.549 [info] ccreq:ce9be18e.copilotmd | markdown
+2026-02-06 09:37:06.760 [info] ccreq:af0893f5.copilotmd | markdown
+2026-02-06 09:37:06.909 [info] ccreq:7ddd8728.copilotmd | markdown
+2026-02-06 09:37:07.167 [info] ccreq:b5cda5db.copilotmd | markdown
+2026-02-06 09:37:08.020 [info] ccreq:00765d1b.copilotmd | markdown
+2026-02-06 09:37:10.861 [info] ccreq:96bfee21.copilotmd | markdown
+2026-02-06 09:37:10.960 [info] [fetchCompletions] Request a4bcd144-e1fb-4e6b-af72-07800cc1f0dd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 397.91050100000575ms
+2026-02-06 09:37:11.830 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:12.803 [info] ccreq:f0823397.copilotmd | markdown
+2026-02-06 09:37:20.837 [info] [fetchCompletions] Request a7da9b33-72b0-4f85-ad93-9c6a094e66bc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 646.454001999984ms
+2026-02-06 09:37:20.841 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:21.918 [info] [fetchCompletions] Request 41bd572c-2520-4859-83cb-7593f8ab7508 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 579.0067290000152ms
+2026-02-06 09:37:21.927 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:22.275 [info] [fetchCompletions] Request 976d9a21-f640-40f8-9c68-b52a6d843408 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 403.6207449999638ms
+2026-02-06 09:37:22.527 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:24.164 [info] [fetchCompletions] Request feb3bb40-18ed-4022-a9d5-c09249087582 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 809.325066999998ms
+2026-02-06 09:37:24.178 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:37:26.351 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:37:26.351 [info] request done: requestId: [fe55d593-92e8-47b2-8cd6-67026854d668] model deployment ID: []
+2026-02-06 09:37:26.355 [info] ccreq:42ea4366.copilotmd | success | nes-callisto-002 | 2578ms | [XtabProvider]
+2026-02-06 09:37:27.320 [info] ccreq:f6dc19f2.copilotmd | markdown
+2026-02-06 09:37:27.455 [info] request done: requestId: [d8a39e00-fc32-4275-ad23-d3323b60004b] model deployment ID: []
+2026-02-06 09:37:28.842 [info] ccreq:fd7b90b8.copilotmd | markdown
+2026-02-06 09:37:28.942 [info] ccreq:61d4a353.copilotmd | markdown
+2026-02-06 09:37:29.297 [info] ccreq:7904eb71.copilotmd | markdown
+2026-02-06 09:37:29.522 [info] request done: requestId: [0e413b66-d0b6-455a-ba4f-3b97cc42e652] model deployment ID: []
+2026-02-06 09:37:30.445 [info] ccreq:e6cafa1c.copilotmd | markdown
+2026-02-06 09:37:32.317 [info] ccreq:f50d1b85.copilotmd | markdown
+2026-02-06 09:37:33.943 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:37:33.943 [info] request done: requestId: [1db58a11-fa13-4295-a580-84cdb603fe80] model deployment ID: []
+2026-02-06 09:37:33.946 [info] ccreq:a54255dc.copilotmd | success | nes-callisto-002 | 2224ms | [XtabProvider]
+2026-02-06 09:37:34.708 [info] ccreq:2d4ca7c7.copilotmd | markdown
+2026-02-06 09:37:37.531 [info] [fetchCompletions] Request 985dcc50-fb33-48ce-a33b-103d9de152d9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 453.40859700000146ms
+2026-02-06 09:37:38.177 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:39.070 [info] [fetchCompletions] Request 204e27e9-db07-4df3-bd8c-8b97b6634533 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 521.9033240000135ms
+2026-02-06 09:37:39.086 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:37:55.655 [info] [fetchCompletions] Request f7307df3-63ca-46ea-8561-21ef67f941a9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 474.16502399998717ms
+2026-02-06 09:37:56.781 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:37:56.783 [info] [streamChoices] solution 2 returned. finish reason: [stop]
+2026-02-06 09:37:56.788 [info] [streamChoices] solution 1 returned. finish reason: [stop]
+2026-02-06 09:37:58.278 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:37:58.278 [info] request done: requestId: [337577a2-9232-4517-beba-a08a56620f7c] model deployment ID: []
+2026-02-06 09:37:59.612 [info] ccreq:d0d4ca8f.copilotmd | success | nes-callisto-002 | 2216ms | [XtabProvider]
+2026-02-06 09:38:00.614 [info] ccreq:b9025d9d.copilotmd | markdown
+2026-02-06 09:38:10.618 [info] [fetchCompletions] Request 3a66ae9a-3462-4538-94ed-905990b44677 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 685.1476909999619ms
+2026-02-06 09:38:10.624 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:13.313 [info] request done: requestId: [34ae93cd-bfd2-4490-885b-5d076bcb03d7] model deployment ID: []
+2026-02-06 09:38:13.319 [info] ccreq:e0015ef4.copilotmd | markdown
+2026-02-06 09:38:13.403 [info] [fetchCompletions] Request bc7098cf-5245-4089-b404-7fb0b7da1e99 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1040.3482390000136ms
+2026-02-06 09:38:13.406 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:17.889 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:38:17.889 [info] request done: requestId: [9a220b3b-54ec-4e4e-90ca-99b45f68812d] model deployment ID: []
+2026-02-06 09:38:17.890 [info] ccreq:992bbb55.copilotmd | success | nes-callisto-002 | 681ms | [XtabProvider]
+2026-02-06 09:38:18.085 [info] ccreq:61ca65ae.copilotmd | markdown
+2026-02-06 09:38:18.539 [info] [fetchCompletions] Request acb72c52-5574-4c85-be22-c3a2e84aaf4f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 404.2699169999687ms
+2026-02-06 09:38:19.072 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:20.633 [info] [fetchCompletions] Request 5150c239-4d97-44c7-b5ab-48087df1f5f9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1294.4440760000143ms
+2026-02-06 09:38:22.565 [info] ccreq:c20e807f.copilotmd | markdown
+2026-02-06 09:38:22.565 [info] ccreq:7f060e32.copilotmd | markdown
+2026-02-06 09:38:23.374 [info] [fetchCompletions] Request bf8eb736-e4e4-43a8-b9e6-90e5e9ec05bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1536.3001800000202ms
+2026-02-06 09:38:23.927 [error] [AsyncCompletionManager] [bf8eb736-e4e4-43a8-b9e6-90e5e9ec05bf] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.bound (node:async_hooks:245:16)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:156:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:157:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-02-06 09:38:24.585 [info] [fetchCompletions] Request 1d9214b7-9ab4-4984-b06f-f030b4000749 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 644.3002639999613ms
+2026-02-06 09:38:24.620 [error] [AsyncCompletionManager] [1d9214b7-9ab4-4984-b06f-f030b4000749] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.bound (node:async_hooks:245:16)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:156:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:157:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-02-06 09:38:25.048 [info] [fetchCompletions] Request bd75f2e8-3876-46f6-98b3-fb63a8e9d2b6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 399.88141500006896ms
+2026-02-06 09:38:25.822 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:27.035 [info] [fetchCompletions] Request 3c7b6b33-134a-4bf8-87a1-9b5b9fa90504 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1145.5508459999692ms
+2026-02-06 09:38:27.092 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:28.294 [info] [fetchCompletions] Request 81556ce0-f9c1-49c6-8318-49e276cc2a8d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 405.32027799997013ms
+2026-02-06 09:38:29.160 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:37.752 [info] [fetchCompletions] Request 3ed1b70c-0338-46da-89d4-b030c242e8e7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 929.1233739999589ms
+2026-02-06 09:38:39.139 [info] ccreq:80931c91.copilotmd | markdown
+2026-02-06 09:38:40.159 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:40.220 [info] [ghostText] Filtered out solution matching next line
+2026-02-06 09:38:40.478 [info] [fetchCompletions] Request 1c0cb8f2-cf15-4e2c-90d7-0c43f10dd042 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2149.2768289999804ms
+2026-02-06 09:38:41.831 [info] [fetchCompletions] Request f8720908-66b4-4b6c-adcb-3934ce984d58 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1079.896286000032ms
+2026-02-06 09:38:41.834 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:43.874 [info] [fetchCompletions] Request 4f29cdb6-b130-47df-b4e8-c66c2d281692 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1347.7793400000082ms
+2026-02-06 09:38:43.883 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:38:45.928 [info] [fetchCompletions] Request 2e3a10e1-d3e2-4efb-9736-2f64ea5e60a7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 639.8738270000322ms
+2026-02-06 09:38:46.236 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:38:59.910 [info] [fetchCompletions] Request 22ea5eb6-abd7-427b-8e13-5aec1f352240 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 413.1028829999268ms
+2026-02-06 09:39:00.165 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:02.237 [info] [fetchCompletions] Request d995b988-39f4-406e-8ebd-4f2ccb6340e5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1917.799086999963ms
+2026-02-06 09:39:02.247 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:10.125 [info] [fetchCompletions] Request a2b3a078-9cde-435d-9aa9-4d962fea75ad at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 458.0737359999912ms
+2026-02-06 09:39:10.309 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:10.679 [info] [fetchCompletions] Request 4d3ffc3f-beab-46a4-8fc5-6b464444c5c3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 638.9786989999702ms
+2026-02-06 09:39:10.691 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:11.424 [info] [fetchCompletions] Request 0458a986-6004-4caf-98ae-b0f4ce74ff59 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 498.3933749999851ms
+2026-02-06 09:39:12.218 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:12.714 [info] [fetchCompletions] Request bd5d2cb5-af00-41c8-b8a7-a11730684d36 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 414.4242389999563ms
+2026-02-06 09:39:12.801 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:29.247 [info] [fetchCompletions] Request b5d6f9e0-a506-4dab-b930-62bca4cdb9fd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 517.7408869999927ms
+2026-02-06 09:39:29.255 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:30.791 [info] [fetchCompletions] Request 130f8979-c8e3-4bb8-85c6-7f8f8dd36b70 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1284.1572010000236ms
+2026-02-06 09:39:31.063 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:31.676 [info] [fetchCompletions] Request 7b7645d6-9091-4078-862a-a3294578b210 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 386.6671629999764ms
+2026-02-06 09:39:32.472 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:34.382 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:39:34.382 [info] request done: requestId: [0984b933-dff3-456b-b404-dab949e44608] model deployment ID: []
+2026-02-06 09:39:35.064 [info] ccreq:da09f46d.copilotmd | markdown
+2026-02-06 09:39:35.245 [info] [fetchCompletions] Request f9fc6909-4135-4e64-b5c6-c4c01a8456f5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 436.6932879999513ms
+2026-02-06 09:39:36.498 [info] ccreq:6df2dce9.copilotmd | success | nes-callisto-002 | 2991ms | [XtabProvider]
+2026-02-06 09:39:37.345 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:38.707 [info] [fetchCompletions] Request 70e17ec5-d246-4227-a14b-8f8e84e595cf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1892.802960000001ms
+2026-02-06 09:39:39.237 [info] [fetchCompletions] Request 37b5f5e3-c260-48e8-87e3-597f2ca108b7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 496.87412000005133ms
+2026-02-06 09:39:39.435 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:40.520 [info] [fetchCompletions] Request 72a80fac-e541-48a4-81b3-63cb9a7f4405 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 969.4021740000462ms
+2026-02-06 09:39:40.528 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:42.883 [info] [fetchCompletions] Request b00bbba9-946f-48eb-9e29-ae4a7585ef1d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1085.3027889999794ms
+2026-02-06 09:39:42.888 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:45.699 [info] [fetchCompletions] Request 50579873-07fd-41aa-8bf6-0de74e2b9351 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 761.3961970000528ms
+2026-02-06 09:39:45.834 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:47.234 [info] [fetchCompletions] Request 00e6bce6-182a-458f-b965-5f5a630c2a99 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 418.43943799997214ms
+2026-02-06 09:39:49.502 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:51.616 [info] [fetchCompletions] Request 5f390802-63b6-41b4-b7be-0421b0171833 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 664.4046739999903ms
+2026-02-06 09:39:51.882 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:51.917 [info] [fetchCompletions] Request 93d6a3ed-2700-41ad-9d80-0a1cd1f41aac at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 600.0494339999277ms
+2026-02-06 09:39:51.922 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:52.434 [info] [fetchCompletions] Request 2e372f1e-068a-4b70-88f7-fb78084da31a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 389.11671699990984ms
+2026-02-06 09:39:52.648 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:53.114 [info] [fetchCompletions] Request e55163d2-58d1-4332-a616-b0fe4e183531 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 427.7450119999703ms
+2026-02-06 09:39:53.321 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:39:54.243 [info] [fetchCompletions] Request ec4267fe-d551-4ff0-85c9-aa85e2cfb0fb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 715.4907159999711ms
+2026-02-06 09:39:55.043 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:39:56.045 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:39:57.869 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:39:57.869 [info] request done: requestId: [b4d98367-cab5-4558-84f0-00c72e179361] model deployment ID: []
+2026-02-06 09:39:57.980 [info] [code-referencing] No match found
+2026-02-06 09:39:58.860 [info] ccreq:f5b19075.copilotmd | success | nes-callisto-002 | 1900ms | [XtabProvider]
+2026-02-06 09:39:58.919 [info] ccreq:239699d2.copilotmd | markdown
+2026-02-06 09:39:59.922 [info] ccreq:1c0b1ad1.copilotmd | markdown
+2026-02-06 09:40:00.958 [info] [fetchCompletions] Request 6c1a1a5c-6e74-4502-aeaf-6ec7e3ce0800 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 731.5656359998975ms
+2026-02-06 09:40:00.982 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:40:14.163 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:40:14.865 [info] [code-referencing] No match found
+2026-02-06 09:40:17.201 [info] [fetchCompletions] Request c0e4190d-ad8d-4ebb-bd3c-89437a1f2c90 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1023.7753269999521ms
+2026-02-06 09:40:17.204 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:41:04.487 [info] [fetchCompletions] Request 833b9307-c9be-4539-8c24-038e0b48a708 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.6604019999504ms
+2026-02-06 09:41:04.794 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:41:09.446 [info] [fetchCompletions] Request 3c911d41-c5e0-404d-8dda-6c92fb322ed9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1224.524773000041ms
+2026-02-06 09:41:09.714 [info] [fetchCompletions] Request a9996225-2873-48a8-a08f-db8a9030f728 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 602.354568000068ms
+2026-02-06 09:41:09.736 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:10.483 [info] [fetchCompletions] Request 22814787-06e2-47a2-9abf-49c39a2e5548 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 483.32405199995264ms
+2026-02-06 09:41:15.004 [info] [fetchCompletions] Request baec6f22-0739-4f4c-aec8-fbbb8805e984 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 911.8530350000365ms
+2026-02-06 09:41:15.017 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:15.970 [info] [fetchCompletions] Request 64d2018c-5301-4507-97e1-a34f8b7f1cf7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 691.2555700000376ms
+2026-02-06 09:41:17.265 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:26.994 [info] [fetchCompletions] Request ebb2b2e3-a7d1-47b6-811b-c45279a0ebbc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 587.0510119999526ms
+2026-02-06 09:41:28.796 [info] [fetchCompletions] Request 5c65402a-2aab-486c-8364-a1b8dc5a1c2e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 504.00204000005033ms
+2026-02-06 09:41:30.160 [info] [fetchCompletions] Request 73f5d94e-5643-4dc7-9d4a-b38fd3d37db7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 840.2930000000633ms
+2026-02-06 09:41:30.170 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:33.767 [info] [fetchCompletions] Request 04baa6e5-624f-453f-88bd-14325377956b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1965.0953379999846ms
+2026-02-06 09:41:33.777 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:33.791 [info] [fetchCompletions] Request cb7b2d24-1f1d-4338-87f5-f333746a949e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1530.0726090000244ms
+2026-02-06 09:41:33.794 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:34.038 [info] ccreq:d04f8c05.copilotmd | markdown
+2026-02-06 09:41:34.043 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:41:34.043 [info] request done: requestId: [c4c59c56-0146-460f-9ae8-170d6be44038] model deployment ID: []
+2026-02-06 09:41:35.215 [info] ccreq:c548d561.copilotmd | success | nes-callisto-002 | 2927ms | [XtabProvider]
+2026-02-06 09:41:38.487 [info] [fetchCompletions] Request 4483f65a-5227-424f-aaf8-b0beec8d6ede at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1149.0285180000355ms
+2026-02-06 09:41:38.492 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:39.553 [info] ccreq:3c6ec769.copilotmd | markdown
+2026-02-06 09:41:40.554 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:41:40.836 [info] [fetchCompletions] Request 959f692a-e772-4587-ab53-27af2def99f2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2740.103218000033ms
+2026-02-06 09:41:40.842 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:40.872 [info] [code-referencing] No match found
+2026-02-06 09:41:41.563 [info] ccreq:d803948d.copilotmd | markdown
+2026-02-06 09:41:41.563 [info] ccreq:f0c7eef7.copilotmd | markdown
+2026-02-06 09:41:41.723 [info] ccreq:d63d614e.copilotmd | markdown
+2026-02-06 09:41:42.578 [info] [fetchCompletions] Request c2597c4a-199d-4021-ac89-6c060019364c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 783.5035539999371ms
+2026-02-06 09:41:42.878 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:43.695 [info] [fetchCompletions] Request a0862d11-81dd-4697-bc4e-d9dca8892617 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 773.1578260000097ms
+2026-02-06 09:41:44.080 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:41:47.545 [info] [fetchCompletions] Request 09009331-c2ce-4431-b4da-bb3d32ce645e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 978.4724730000598ms
+2026-02-06 09:41:47.559 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:50.318 [info] [fetchCompletions] Request 6958947c-9682-49c9-be61-9e8ceff08800 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 704.720244999975ms
+2026-02-06 09:41:50.617 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:50.983 [info] [fetchCompletions] Request b635dafd-2aad-44fb-992a-760e926013da at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 412.5494259999832ms
+2026-02-06 09:41:51.183 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:41:52.888 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:41:53.214 [info] [code-referencing] No match found
+2026-02-06 09:41:54.900 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:41:54.901 [info] request done: requestId: [6cc1a748-4fd9-4cc1-a868-021115f8878e] model deployment ID: []
+2026-02-06 09:41:55.957 [info] ccreq:89e36f32.copilotmd | success | nes-callisto-002 | 2112ms | [XtabProvider]
+2026-02-06 09:41:55.958 [info] ccreq:60be8fe6.copilotmd | markdown
+2026-02-06 09:41:56.162 [info] ccreq:7c140cf9.copilotmd | markdown
+2026-02-06 09:41:56.648 [info] [fetchCompletions] Request a784e8bb-8e97-4f79-bc0a-b0565315646a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.82394799997564ms
+2026-02-06 09:41:56.926 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:41:57.405 [info] [fetchCompletions] Request c770a10b-63ef-465f-bdb9-ddc62227eddb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 397.2214939999394ms
+2026-02-06 09:41:57.618 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:42:04.655 [info] [fetchCompletions] Request abcd4b93-04bb-4744-af27-45706f10ed9b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 409.9970500000054ms
+2026-02-06 09:42:05.731 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:06.021 [info] [fetchCompletions] Request b15538cd-364d-4f41-8047-bdfd95a6e712 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1483.093358000042ms
+2026-02-06 09:42:06.026 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:06.462 [info] request done: requestId: [6968a78b-5b60-43d4-935a-bd5a5b68414c] model deployment ID: []
+2026-02-06 09:42:06.465 [info] ccreq:ad32fe35.copilotmd | markdown
+2026-02-06 09:42:06.465 [info] ccreq:bfbb9e15.copilotmd | markdown
+2026-02-06 09:42:06.465 [info] ccreq:25d93199.copilotmd | markdown
+2026-02-06 09:42:13.653 [info] [fetchCompletions] Request cce8c4b2-40f2-47a1-9fee-72d9b81ef362 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 664.5550030000741ms
+2026-02-06 09:42:13.703 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:14.006 [info] [fetchCompletions] Request e8cb270d-652a-45e3-82cd-1a48251ef36e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 465.6214219999965ms
+2026-02-06 09:42:14.165 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:42:14.203 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:14.277 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:42:14.277 [info] request done: requestId: [fc6250b2-a5a8-455f-8663-786af8dec0e0] model deployment ID: []
+2026-02-06 09:42:14.286 [info] ccreq:f665b687.copilotmd | success | nes-callisto-002 | 745ms | [XtabProvider]
+2026-02-06 09:42:14.359 [info] ccreq:549fd546.copilotmd | markdown
+2026-02-06 09:42:14.597 [info] [code-referencing] No match found
+2026-02-06 09:42:14.942 [info] [fetchCompletions] Request 90df64f4-0747-4031-aa5c-c976f41e155f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 946.1788010000018ms
+2026-02-06 09:42:14.953 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:42:16.099 [info] ccreq:2b685126.copilotmd | markdown
+2026-02-06 09:42:19.646 [info] [fetchCompletions] Request cc1016c9-a7a6-45a7-9eda-dfb0ac51d6de at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 966.7960489999969ms
+2026-02-06 09:42:19.649 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:20.037 [info] [fetchCompletions] Request d5386035-913d-4d65-aa5c-ac0eba434c01 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 378.28259500011336ms
+2026-02-06 09:42:20.248 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:20.440 [info] ccreq:b97197ae.copilotmd | markdown
+2026-02-06 09:42:20.693 [info] [fetchCompletions] Request 8e8addad-3076-4c97-be50-09a114392a59 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 471.48174700001255ms
+2026-02-06 09:42:21.400 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:22.140 [info] ccreq:272174ba.copilotmd | markdown
+2026-02-06 09:42:23.089 [info] [fetchCompletions] Request 3269a73c-b17a-4495-ab66-5c2fafb644be at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 720.31410399999ms
+2026-02-06 09:42:23.096 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:23.355 [info] ccreq:f07b635a.copilotmd | markdown
+2026-02-06 09:42:24.765 [info] ccreq:235b76c3.copilotmd | markdown
+2026-02-06 09:42:24.767 [info] ccreq:e46418e5.copilotmd | markdown
+2026-02-06 09:42:25.130 [info] ccreq:4e15a3ec.copilotmd | markdown
+2026-02-06 09:42:25.897 [info] [fetchCompletions] Request 253d8ff1-3dc4-4930-84d9-65b30ee01eea at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1042.5367540000007ms
+2026-02-06 09:42:25.963 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:26.557 [info] ccreq:912b409c.copilotmd | markdown
+2026-02-06 09:42:26.558 [info] ccreq:f101b33e.copilotmd | markdown
+2026-02-06 09:42:27.317 [info] [fetchCompletions] Request 285ce73b-1529-4003-ac6c-f0fa8e5c7cd8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 542.0326099999947ms
+2026-02-06 09:42:27.412 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:27.672 [info] ccreq:c8fd7b34.copilotmd | markdown
+2026-02-06 09:42:27.835 [info] ccreq:ae0710e6.copilotmd | markdown
+2026-02-06 09:42:58.602 [info] [fetchCompletions] Request f592b754-96ea-4413-9a57-26d205b22c1a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 479.3249520000536ms
+2026-02-06 09:42:58.957 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:58.983 [info] [fetchCompletions] Request 4143d9ea-b28a-4fbe-a803-dec6e3df0f78 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 635.4810309999157ms
+2026-02-06 09:42:58.992 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:42:59.288 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:42:59.288 [info] request done: requestId: [76bd47cd-aed8-4ee2-91c6-3ba9c968e56e] model deployment ID: []
+2026-02-06 09:42:59.561 [info] ccreq:e805f0a0.copilotmd | markdown
+2026-02-06 09:42:59.698 [info] ccreq:361bd390.copilotmd | markdown
+2026-02-06 09:43:00.225 [info] [fetchCompletions] Request 5030f0e4-4745-498b-94b3-492e42cf8918 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 804.9888809999684ms
+2026-02-06 09:43:00.238 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:43:00.321 [info] ccreq:413f1d8c.copilotmd | markdown
+2026-02-06 09:43:00.962 [info] [fetchCompletions] Request 1e61c3b1-d772-430d-8e8f-ed6bc345bd16 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 774.8415180000011ms
+2026-02-06 09:43:01.316 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:43:01.341 [info] [fetchCompletions] Request 1fe5eab3-1a48-41f3-a1ee-f6f8f97a12ed at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 573.4881909999531ms
+2026-02-06 09:43:01.347 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:43:01.520 [info] ccreq:054a9648.copilotmd | markdown
+2026-02-06 09:43:01.738 [info] ccreq:1df5998a.copilotmd | markdown
+2026-02-06 09:43:02.897 [info] ccreq:da1251f5.copilotmd | success | nes-callisto-002 | 4547ms | [XtabProvider]
+2026-02-06 09:43:03.382 [info] [fetchCompletions] Request a98f6ee6-67ce-4d39-82e3-785255d7322a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 911.205633000005ms
+2026-02-06 09:43:03.666 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:43:03.707 [info] ccreq:bf0883f0.copilotmd | markdown
+2026-02-06 09:43:03.716 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:43:03.716 [info] request done: requestId: [23286b88-8c95-4daa-bdb5-5de6c1b4056a] model deployment ID: []
+2026-02-06 09:43:03.730 [info] ccreq:d5064fad.copilotmd | success | nes-callisto-002 | 944ms | [XtabProvider]
+2026-02-06 09:43:07.930 [info] [fetchCompletions] Request 35c9145a-0fb0-4e69-a3ab-65298da7331a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 975.3644530000165ms
+2026-02-06 09:43:07.938 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:43:10.933 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:43:10.933 [info] request done: requestId: [5f0ee153-7ba9-4d4f-9c0b-ca8ff748ea3e] model deployment ID: []
+2026-02-06 09:43:10.934 [info] ccreq:4819cbb8.copilotmd | success | nes-callisto-002 | 1768ms | [XtabProvider]
+2026-02-06 09:43:10.953 [info] ccreq:7e6c25de.copilotmd | markdown
+2026-02-06 09:44:02.529 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:44:02.529 [info] request done: requestId: [840e7d08-3a9e-4ac8-988e-dbc79b33a764] model deployment ID: []
+2026-02-06 09:44:04.087 [info] ccreq:59e58c48.copilotmd | success | nes-callisto-002 | 2474ms | [XtabProvider]
+2026-02-06 09:44:04.088 [info] ccreq:68438b61.copilotmd | markdown
+2026-02-06 09:44:05.091 [info] ccreq:24091412.copilotmd | markdown
+2026-02-06 09:44:08.887 [info] [fetchCompletions] Request 482cf517-b6f4-471d-8693-f0bc161bb559 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1662.7600819999352ms
+2026-02-06 09:44:09.348 [info] [fetchCompletions] Request 628acf31-698d-465d-be52-80d1d7118443 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 435.73655100003816ms
+2026-02-06 09:44:09.976 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:10.009 [info] [fetchCompletions] Request 6094659c-2a13-4634-b8c8-4a16d3e92f48 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 810.1438259999268ms
+2026-02-06 09:44:10.019 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:10.523 [info] [fetchCompletions] Request cee55587-3ee7-4d73-adb5-370867120023 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 390.9776679999195ms
+2026-02-06 09:44:11.701 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:11.739 [info] ccreq:e3e47d1f.copilotmd | markdown
+2026-02-06 09:44:11.977 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:44:11.977 [info] request done: requestId: [36453d8a-20e4-4fc1-b326-7c1bf4a3c087] model deployment ID: []
+2026-02-06 09:44:11.979 [info] ccreq:af9a76c8.copilotmd | success | nes-callisto-002 | 1651ms | [XtabProvider]
+2026-02-06 09:44:12.272 [info] [fetchCompletions] Request 92e28c5a-c0e7-45bd-9307-91e77752835c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 451.26870499993674ms
+2026-02-06 09:44:12.278 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:13.122 [info] [fetchCompletions] Request 0bb3bc16-1f36-49f7-a7a6-17c1dee3f451 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 414.4532500000205ms
+2026-02-06 09:44:13.189 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:13.505 [info] [fetchCompletions] Request f5d9060e-8394-487e-8973-13a2d55d6bc6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 422.09915699996054ms
+2026-02-06 09:44:13.579 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:14.331 [info] ccreq:bd4db075.copilotmd | markdown
+2026-02-06 09:44:14.331 [info] ccreq:e5ef2e26.copilotmd | markdown
+2026-02-06 09:44:15.222 [info] [fetchCompletions] Request 0558d7f8-0326-45e1-a1bf-8670fba86eea at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 665.8142590000061ms
+2026-02-06 09:44:15.228 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:15.499 [info] ccreq:7e905b02.copilotmd | markdown
+2026-02-06 09:44:15.543 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:44:15.543 [info] request done: requestId: [91aa33d1-b14b-4b19-ad32-d58adb622775] model deployment ID: []
+2026-02-06 09:44:15.572 [info] ccreq:9fc1b3cc.copilotmd | success | nes-callisto-002 | 826ms | [XtabProvider]
+2026-02-06 09:44:16.105 [info] [fetchCompletions] Request 88571681-8e0e-46c2-8d91-302c5c433c0f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 731.0458140000701ms
+2026-02-06 09:44:16.114 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:17.687 [info] ccreq:54011b00.copilotmd | markdown
+2026-02-06 09:44:21.399 [info] ccreq:65a23d54.copilotmd | markdown
+2026-02-06 09:44:22.422 [info] [fetchCompletions] Request 0c86c4ac-c053-4598-9108-1e05fd34a990 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 775.6208759999136ms
+2026-02-06 09:44:23.163 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:23.681 [info] [fetchCompletions] Request fa129f96-b092-477c-ad2c-7baa41dea176 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1315.8044180000434ms
+2026-02-06 09:44:23.699 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:23.711 [info] [fetchCompletions] Request 5cc75d79-998d-4ed2-a5e2-890bd6d93046 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 866.3416630000575ms
+2026-02-06 09:44:23.724 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:23.874 [info] ccreq:7f02987f.copilotmd | markdown
+2026-02-06 09:44:24.375 [info] [fetchCompletions] Request 7a2d3510-274a-4d23-8025-a95f9dc9d670 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 494.0460960000055ms
+2026-02-06 09:44:24.423 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:26.960 [info] ccreq:4a668fce.copilotmd | markdown
+2026-02-06 09:44:27.083 [info] [fetchCompletions] Request e1d459e7-eb62-4e7a-b8a9-4813d25629a8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 415.1276739999885ms
+2026-02-06 09:44:27.333 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:27.783 [info] [fetchCompletions] Request 96208b5d-3b68-4bfc-a8fd-242dad332d1a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 418.1549820000073ms
+2026-02-06 09:44:27.915 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:28.055 [info] ccreq:7cb05427.copilotmd | markdown
+2026-02-06 09:44:28.458 [info] [fetchCompletions] Request 32205168-f84e-4262-b566-4a4c9730cb8a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 458.5577579999808ms
+2026-02-06 09:44:28.647 [info] ccreq:6709f857.copilotmd | markdown
+2026-02-06 09:44:28.831 [info] ccreq:80ef8007.copilotmd | markdown
+2026-02-06 09:44:29.874 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:32.725 [info] ccreq:594075ac.copilotmd | markdown
+2026-02-06 09:44:32.752 [info] ccreq:f5e898de.copilotmd | markdown
+2026-02-06 09:44:32.811 [info] [fetchCompletions] Request 3a5d06e3-9db1-4cd7-85b5-4d580815a13f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 395.19834800006356ms
+2026-02-06 09:44:32.965 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:33.164 [info] [fetchCompletions] Request 5bb31b1c-f522-4cd3-a15d-f0dd1abf9617 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 510.1843779999763ms
+2026-02-06 09:44:33.197 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:33.255 [info] ccreq:499bc16d.copilotmd | markdown
+2026-02-06 09:44:33.423 [info] ccreq:a88259ad.copilotmd | markdown
+2026-02-06 09:44:34.913 [info] ccreq:1c220968.copilotmd | markdown
+2026-02-06 09:44:34.917 [info] ccreq:b80a954e.copilotmd | markdown
+2026-02-06 09:44:34.957 [info] [fetchCompletions] Request 162d9bd3-7351-44be-887a-dfeeb7f2959e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 394.1805389999645ms
+2026-02-06 09:44:34.966 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:36.310 [info] [fetchCompletions] Request 58af89fd-cde4-4c72-9390-1e12c52cef25 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 391.31311300001107ms
+2026-02-06 09:44:36.486 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:44:39.020 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:44:39.020 [info] request done: requestId: [d2b6f3b2-0c52-4b20-bc4c-681b3190c09f] model deployment ID: []
+2026-02-06 09:44:40.176 [info] ccreq:fa50cd58.copilotmd | success | nes-callisto-002 | 2056ms | [XtabProvider]
+2026-02-06 09:44:41.179 [info] ccreq:cca970f6.copilotmd | markdown
+2026-02-06 09:46:28.266 [info] [fetchCompletions] Request edd84ad8-9364-4759-b1cb-36caa4b04534 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 768.5653850000817ms
+2026-02-06 09:46:28.273 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:46:30.432 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:46:30.432 [info] request done: requestId: [a3cbc835-34fb-4039-9393-762664590a12] model deployment ID: []
+2026-02-06 09:46:31.539 [info] ccreq:60362b83.copilotmd | success | nes-callisto-002 | 1844ms | [XtabProvider]
+2026-02-06 09:46:32.541 [info] ccreq:5411ef6b.copilotmd | markdown
+2026-02-06 09:47:06.816 [info] [fetchCompletions] Request 58bf6d17-af77-406d-b058-2c583ad71e48 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1172.4548760000616ms
+2026-02-06 09:47:06.824 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:07.636 [info] [fetchCompletions] Request fd0e4aaa-89a9-41b2-b38d-474804112bfa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.5362070000265ms
+2026-02-06 09:47:07.785 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:09.094 [info] [fetchCompletions] Request ac78dd99-779b-4641-a116-0f114a3bd6e6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 887.9716970000882ms
+2026-02-06 09:47:09.108 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:15.074 [info] [fetchCompletions] Request 783e7d04-49aa-436b-93d6-0af2f8aa9395 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 482.6086120000109ms
+2026-02-06 09:47:15.171 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:15.866 [info] [fetchCompletions] Request d8d96710-6f7c-4e1a-888c-32709d2ec457 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 475.5310800001025ms
+2026-02-06 09:47:15.879 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:28.735 [info] [fetchCompletions] Request 7e65900c-2cf0-47fd-aa0b-1de810c898f2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 396.1978050000034ms
+2026-02-06 09:47:28.791 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:29.400 [info] [fetchCompletions] Request 858b998b-7fdb-4e82-82a1-f6e21e47ebc8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 437.22929399996065ms
+2026-02-06 09:47:29.404 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:31.969 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:47:31.969 [info] request done: requestId: [c53c0a4e-2f1b-4f0b-b0a9-0654fd6fa357] model deployment ID: []
+2026-02-06 09:47:33.626 [info] ccreq:87ee5932.copilotmd | success | nes-callisto-002 | 2440ms | [XtabProvider]
+2026-02-06 09:47:34.185 [info] ccreq:1b8423df.copilotmd | markdown
+2026-02-06 09:47:34.939 [info] [fetchCompletions] Request a7d63354-2282-471c-bc9d-cb56609a3acc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 435.2342499999795ms
+2026-02-06 09:47:35.889 [error] [AsyncCompletionManager] [a7d63354-2282-471c-bc9d-cb56609a3acc] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.bound (node:async_hooks:245:16)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:156:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:157:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-02-06 09:47:36.439 [info] [fetchCompletions] Request e330698f-8d44-465a-b187-01ce3c57a111 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 530.1974740000442ms
+2026-02-06 09:47:36.452 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:39.346 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:47:39.346 [info] request done: requestId: [3dbefb94-ce62-46a4-9c4b-38c3ce4c84ca] model deployment ID: []
+2026-02-06 09:47:39.353 [info] ccreq:60c0e865.copilotmd | success | nes-callisto-002 | 1509ms | [XtabProvider]
+2026-02-06 09:47:39.745 [info] ccreq:861ec646.copilotmd | markdown
+2026-02-06 09:47:39.947 [info] ccreq:9e2a5d36.copilotmd | markdown
+2026-02-06 09:47:40.970 [info] ccreq:b8c92af4.copilotmd | markdown
+2026-02-06 09:47:45.363 [info] [fetchCompletions] Request 425c7826-274c-4a09-99b4-5ae7eb80c83a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 826.3241950001102ms
+2026-02-06 09:47:45.396 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:45.985 [info] [fetchCompletions] Request e2de2508-71f0-4edd-a0c8-b5b14b037b2d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.5093769999221ms
+2026-02-06 09:47:46.208 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:48.305 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:47:48.305 [info] request done: requestId: [3a5126d1-de8a-4868-8fb5-a9b9a30e58c6] model deployment ID: []
+2026-02-06 09:47:48.312 [info] ccreq:a957f658.copilotmd | success | nes-callisto-002 | 542ms | [XtabProvider]
+2026-02-06 09:47:49.315 [info] ccreq:41682e24.copilotmd | markdown
+2026-02-06 09:47:52.567 [info] [fetchCompletions] Request 4c44e723-c23b-43d5-807b-a33fc8b2b120 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 878.9116219999269ms
+2026-02-06 09:47:54.164 [info] [fetchCompletions] Request a8b88560-c7d5-4b1d-8bb8-4bd85c002bcf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 863.3689399999566ms
+2026-02-06 09:47:54.168 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:58.289 [info] [fetchCompletions] Request a6bcb5bb-e20d-481e-824d-a85339a984b3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 689.7522740000859ms
+2026-02-06 09:47:58.781 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:47:58.802 [info] [fetchCompletions] Request faab0b19-6373-44d2-b9e7-216ad513dda8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 790.4995909999125ms
+2026-02-06 09:47:58.805 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:01.059 [info] [fetchCompletions] Request f9160eaa-3d7e-48ee-9794-76f36e876667 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 430.4747019999195ms
+2026-02-06 09:48:01.214 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:01.626 [info] [fetchCompletions] Request c66ebaf3-096b-480c-bc87-722f59433e24 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 702.1661839999724ms
+2026-02-06 09:48:01.648 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:02.481 [info] [fetchCompletions] Request 4bbda3a5-c622-4ffb-949b-62ef90892001 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 450.0168479999993ms
+2026-02-06 09:48:02.577 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:04.806 [info] [fetchCompletions] Request ea9e9773-ff10-45c2-a6c5-8fda421dbe1e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.4214220000431ms
+2026-02-06 09:48:05.850 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:05.866 [info] [fetchCompletions] Request 2108984b-32a0-4bfe-8326-50f6d98f7f39 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 662.8322129999287ms
+2026-02-06 09:48:05.874 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:06.395 [info] [fetchCompletions] Request b0206656-bfa0-490b-99d0-8e2680cc1f17 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 420.41726200003177ms
+2026-02-06 09:48:06.640 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:14.871 [info] [fetchCompletions] Request 3b2a889d-5ec3-41d9-ac9f-d7b65b3256a1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 478.2762759998441ms
+2026-02-06 09:48:15.483 [info] [fetchCompletions] Request 2aa91b25-9612-4b96-83e5-d755c8bd689b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 636.2170450000558ms
+2026-02-06 09:48:15.502 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:15.793 [info] [fetchCompletions] Request 33cc76e4-67ee-45de-a733-3d097576bf58 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 486.1666509998031ms
+2026-02-06 09:48:15.799 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:16.130 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:48:16.163 [info] [fetchCompletions] Request 2b41bd0a-ef8a-4c70-804c-b5f774d85d7f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 393.56690600002185ms
+2026-02-06 09:48:16.298 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:17.161 [info] [code-referencing] No match found
+2026-02-06 09:48:19.947 [info] [fetchCompletions] Request 9ec82e01-3c0e-4482-b85a-6a864a34f261 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.1564050000161ms
+2026-02-06 09:48:20.608 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:20.999 [info] [fetchCompletions] Request d77a8a6b-ed9a-4c49-b520-557390f3f94f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 379.0218509999104ms
+2026-02-06 09:48:21.233 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:22.909 [info] [fetchCompletions] Request 0f3bef7d-5c6d-459e-9589-d94ffd50f7a5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 629.9251880000811ms
+2026-02-06 09:48:22.934 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:23.505 [info] [fetchCompletions] Request f3837cc8-05b4-4a6d-8585-e618b2c21484 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 444.739459999837ms
+2026-02-06 09:48:24.210 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:25.733 [info] [fetchCompletions] Request b96bb809-c7d2-46d5-8e25-ee5561635c30 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 485.02541200001724ms
+2026-02-06 09:48:25.746 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:27.992 [info] [fetchCompletions] Request 93b9df8b-84c5-4e56-827f-fd192d44425c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 407.194319000002ms
+2026-02-06 09:48:28.052 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:28.830 [info] [fetchCompletions] Request 05889b5f-782e-40b5-8b28-1a040a231bc7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 986.0950920002069ms
+2026-02-06 09:48:28.834 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:48:30.853 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 09:48:31.949 [info] [code-referencing] No match found
+2026-02-06 09:48:41.609 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:48:41.609 [info] request done: requestId: [aa6252d0-5fe4-40df-8181-9e7fae335fa5] model deployment ID: []
+2026-02-06 09:48:44.395 [info] ccreq:33b235fe.copilotmd | success | nes-callisto-002 | 4503ms | [XtabProvider]
+2026-02-06 09:48:44.397 [info] ccreq:cea3c6e1.copilotmd | markdown
+2026-02-06 09:48:44.397 [info] ccreq:865c271b.copilotmd | markdown
+2026-02-06 09:48:44.397 [info] ccreq:9d48ad78.copilotmd | markdown
+2026-02-06 09:48:44.397 [info] ccreq:dae9fd9d.copilotmd | markdown
+2026-02-06 09:48:44.568 [info] ccreq:30c7df6b.copilotmd | markdown
+2026-02-06 09:48:44.831 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:48:44.831 [info] request done: requestId: [f72b5ed5-5dde-400f-94cd-d5b38de72e74] model deployment ID: []
+2026-02-06 09:48:44.844 [info] ccreq:4e326250.copilotmd | success | nes-callisto-002 | 828ms | [XtabProvider]
+2026-02-06 09:49:20.185 [info] [fetchCompletions] Request 6f202a0f-dde7-4012-8fbd-c995034cac59 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 424.0650889999233ms
+2026-02-06 09:49:20.202 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:22.572 [info] ccreq:b729cb58.copilotmd | markdown
+2026-02-06 09:49:22.575 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:49:22.576 [info] request done: requestId: [54d62cde-c705-4084-b97c-08d6a0396abb] model deployment ID: []
+2026-02-06 09:49:24.107 [info] ccreq:31d73ebf.copilotmd | success | nes-callisto-002 | 2119ms | [XtabProvider]
+2026-02-06 09:49:30.879 [info] [fetchCompletions] Request f5964f7d-4d6e-4874-84bb-7053245617d0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 661.6153470000718ms
+2026-02-06 09:49:30.885 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:31.420 [info] [fetchCompletions] Request bc9fa66a-1ec6-4e03-a707-c1fb1e1af5d3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 442.5506750000641ms
+2026-02-06 09:49:31.558 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:34.741 [info] [fetchCompletions] Request 7afcca88-2ad1-4726-9eb7-ecea0570c0b3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 754.1779010000173ms
+2026-02-06 09:49:34.752 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:35.515 [info] [fetchCompletions] Request f68450c4-78a8-4f14-a308-ea5f3f65df4b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 626.1790770001244ms
+2026-02-06 09:49:35.522 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:40.678 [info] [fetchCompletions] Request 919f712e-ebed-4d34-8351-d3fbdb055fc5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 916.0257419999689ms
+2026-02-06 09:49:40.703 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:40.770 [info] [fetchCompletions] Request d1987b43-4ff3-499d-ac54-d638fee8c0c5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 634.9106300000567ms
+2026-02-06 09:49:40.788 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:42.472 [info] [fetchCompletions] Request 30a04a93-8fd4-4cb3-98de-b179a2739abe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 381.57314899982885ms
+2026-02-06 09:49:42.855 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:52.115 [info] [fetchCompletions] Request 6b5b31a1-6404-4d2f-8825-77f75ae2c30f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 422.61363200005144ms
+2026-02-06 09:49:52.188 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:49:53.273 [info] [fetchCompletions] Request 007f1d7d-97af-4883-a69a-ab5baafd9393 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 903.137751000002ms
+2026-02-06 09:49:53.277 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 09:50:04.052 [info] [fetchCompletions] Request 829cc19e-4a54-43c0-a208-e1d9092e6d55 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1326.5242980001494ms
+2026-02-06 09:50:04.055 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:04.325 [info] ccreq:0f908a18.copilotmd | markdown
+2026-02-06 09:50:04.407 [info] request done: requestId: [b34fe489-6dad-4d15-8c81-f9faee37d78e] model deployment ID: []
+2026-02-06 09:50:04.650 [info] [fetchCompletions] Request b54d4273-f59c-4d34-be30-cafa28852769 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 788.7624390001874ms
+2026-02-06 09:50:04.655 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:10.554 [info] ccreq:cf39d896.copilotmd | markdown
+2026-02-06 09:50:10.666 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:50:10.666 [info] request done: requestId: [43ee2523-903b-4345-90f5-0255c8b4f77a] model deployment ID: []
+2026-02-06 09:50:10.671 [info] ccreq:bb9e97c7.copilotmd | success | nes-callisto-002 | 628ms | [XtabProvider]
+2026-02-06 09:50:15.411 [info] [fetchCompletions] Request b848d5a0-a6eb-46cf-a28d-e3c4528daf76 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 911.6524459999055ms
+2026-02-06 09:50:15.424 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:30.931 [info] [fetchCompletions] Request f7cb66a8-781c-438d-ac55-6739805d4d83 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 408.5555839999579ms
+2026-02-06 09:50:31.043 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:32.047 [info] ccreq:1bb88a65.copilotmd | markdown
+2026-02-06 09:50:32.047 [info] ccreq:b2064556.copilotmd | markdown
+2026-02-06 09:50:32.047 [info] ccreq:579f4d45.copilotmd | markdown
+2026-02-06 09:50:32.059 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:50:32.059 [info] request done: requestId: [81232118-a56c-4571-bc0b-973590a929d8] model deployment ID: []
+2026-02-06 09:50:32.073 [info] [fetchCompletions] Request 301fa940-26b9-452d-9f1b-6444c94756b4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1247.1484560000245ms
+2026-02-06 09:50:32.086 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:33.103 [info] ccreq:c9c3cfb4.copilotmd | markdown
+2026-02-06 09:50:33.267 [info] ccreq:42d5f006.copilotmd | markdown
+2026-02-06 09:50:33.420 [info] ccreq:84f3a8fb.copilotmd | success | nes-callisto-002 | 2630ms | [XtabProvider]
+2026-02-06 09:50:34.004 [info] ccreq:cf7e2778.copilotmd | markdown
+2026-02-06 09:50:34.197 [info] ccreq:4a8b6be2.copilotmd | markdown
+2026-02-06 09:50:34.396 [info] ccreq:91579300.copilotmd | markdown
+2026-02-06 09:50:35.287 [info] [fetchCompletions] Request 0f671f62-b020-4fcc-b1e8-10fe02e9be76 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 544.4446079998743ms
+2026-02-06 09:50:35.291 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:50:35.502 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:50:35.502 [info] request done: requestId: [89f6a61f-92e6-4480-bdc5-6678c38c216f] model deployment ID: []
+2026-02-06 09:50:35.518 [info] ccreq:88e6b506.copilotmd | success | nes-callisto-002 | 576ms | [XtabProvider]
+2026-02-06 09:50:36.519 [info] ccreq:80996f4f.copilotmd | markdown
+2026-02-06 09:51:30.358 [info] Logged in as Irumva2
+2026-02-06 09:51:31.517 [info] Got Copilot token for Irumva2
+2026-02-06 09:51:31.517 [info] Copilot Chat: 0.33.5, VS Code: 1.106.0
+2026-02-06 09:51:31.633 [info] ccreq:01b440b0.copilotmd | markdown
+2026-02-06 09:51:31.960 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2026-02-06 09:51:31.961 [info] [code-referencing] Public code references are enabled.
+2026-02-06 09:51:32.931 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:51:32.932 [info] request done: requestId: [92a047fb-b017-429d-8af3-879ad013c4bb] model deployment ID: []
+2026-02-06 09:51:33.541 [info] Fetched model metadata in 1591ms 62af4d59-b853-47f6-86a1-fa546753cbe2
+2026-02-06 09:51:34.307 [info] ccreq:6891088e.copilotmd | success | nes-callisto-002 | 2467ms | [XtabProvider]
+2026-02-06 09:51:34.311 [info] ccreq:2c1d62de.copilotmd | markdown
+2026-02-06 09:51:35.814 [info] ccreq:a908bd1a.copilotmd | markdown
+2026-02-06 09:51:53.492 [info] ccreq:06ddd6ef.copilotmd | markdown
+2026-02-06 09:51:53.505 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:51:53.514 [info] request done: requestId: [be803ff3-13f4-41ca-8b8c-a6b80461ab01] model deployment ID: []
+2026-02-06 09:51:54.906 [info] ccreq:8c9892fd.copilotmd | markdown
+2026-02-06 09:51:54.919 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:51:54.919 [info] request done: requestId: [8023e15d-7a38-4d62-b921-f90b2b4b8fe7] model deployment ID: []
+2026-02-06 09:51:55.416 [info] ccreq:de02b05a.copilotmd | success | nes-callisto-002 | 2598ms | [XtabProvider]
+2026-02-06 09:51:55.421 [info] ccreq:193cb48e.copilotmd | success | nes-callisto-002 | 1115ms | [XtabProvider]
+2026-02-06 09:52:32.407 [info] [fetchCompletions] Request b7d83170-a518-42aa-a2b4-2f02a1740a35 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 451.92138199997135ms
+2026-02-06 09:52:32.614 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:33.924 [info] [fetchCompletions] Request 3ab016c0-d849-416c-904e-beb6b91b8f96 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 807.8570230000187ms
+2026-02-06 09:52:33.937 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:36.626 [info] [fetchCompletions] Request 3937beb2-067f-47a0-a895-ff7993066773 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1125.776855000062ms
+2026-02-06 09:52:36.657 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:37.642 [info] [fetchCompletions] Request 6990dd6c-b3c7-4896-98c0-31f47e855844 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 836.620449999813ms
+2026-02-06 09:52:37.931 [info] [fetchCompletions] Request ffb0f47e-efac-4127-89b2-251c45e35714 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 543.756771999877ms
+2026-02-06 09:52:37.939 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:39.026 [info] [fetchCompletions] Request 0f0d1fe6-e123-4329-b934-9868907fa827 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1035.1642710000742ms
+2026-02-06 09:52:39.029 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:42.793 [info] [fetchCompletions] Request 90ac2a77-4903-47ae-b09d-02aeee194f4c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1054.1191130001098ms
+2026-02-06 09:52:42.810 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:43.071 [info] [fetchCompletions] Request 30385842-7b80-43d2-8b30-47d1f2417948 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 872.9693859999534ms
+2026-02-06 09:52:43.081 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:43.433 [info] [fetchCompletions] Request ac8d8935-fba7-4d61-a15b-65ff58fe5dab at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 680.8352299998514ms
+2026-02-06 09:52:43.665 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:52:48.120 [info] [fetchCompletions] Request e8bd8caf-c91e-453c-97e7-afaf30c6e173 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 387.57353900000453ms
+2026-02-06 09:52:48.246 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:00.789 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:53:00.789 [info] request done: requestId: [77565f7a-b70b-42a6-8465-274be3b38c0c] model deployment ID: []
+2026-02-06 09:53:01.804 [info] ccreq:aacb611f.copilotmd | success | nes-callisto-002 | 1742ms | [XtabProvider]
+2026-02-06 09:53:02.420 [info] ccreq:3cdfa3b3.copilotmd | markdown
+2026-02-06 09:53:04.723 [info] [fetchCompletions] Request abe75ead-d8bf-420b-adc2-98f3979aaa2d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 476.8698170001153ms
+2026-02-06 09:53:04.739 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:06.005 [info] [fetchCompletions] Request 96b9b9f8-b6e9-4c99-9488-5d417e1b500c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 605.7110170000233ms
+2026-02-06 09:53:06.009 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:07.091 [info] [fetchCompletions] Request 6236bea7-c9cb-4471-8ae5-d3a23d21df26 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 960.9450840000063ms
+2026-02-06 09:53:07.103 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:08.928 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:53:08.928 [info] request done: requestId: [7b20a904-a03e-46b0-9dac-6e0116b47e03] model deployment ID: []
+2026-02-06 09:53:08.933 [info] ccreq:142fb1e9.copilotmd | success | nes-callisto-002 | 532ms | [XtabProvider]
+2026-02-06 09:53:09.522 [info] ccreq:7b41dfc1.copilotmd | markdown
+2026-02-06 09:53:10.141 [info] ccreq:cfdd6266.copilotmd | markdown
+2026-02-06 09:53:11.458 [info] [fetchCompletions] Request 5d8fa398-3b1c-4d01-926c-cc7e68633794 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 998.0826030001044ms
+2026-02-06 09:53:11.468 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:11.715 [info] [fetchCompletions] Request ea88126c-126f-4c68-948d-ecc7a501d0e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 656.0150480000302ms
+2026-02-06 09:53:11.721 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:53:12.092 [info] [fetchCompletions] Request 74216adc-cc8e-4b7e-9557-8a477d63fe5e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 394.2316409999039ms
+2026-02-06 09:53:13.354 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:55:30.612 [info] [fetchCompletions] Request 2fb61590-d7ff-4498-9670-58b622ca041f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1676.6153770000674ms
+2026-02-06 09:55:30.620 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:55:32.467 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:55:32.467 [info] request done: requestId: [27beeab6-df82-4ee6-aa3c-6f99a6cf6350] model deployment ID: []
+2026-02-06 09:55:32.700 [info] ccreq:60b88708.copilotmd | success | nes-callisto-002 | 1543ms | [XtabProvider]
+2026-02-06 09:55:33.701 [info] ccreq:cf2e39f4.copilotmd | markdown
+2026-02-06 09:58:06.334 [info] [fetchCompletions] Request 4b6dc76d-57a2-4caf-adc7-b9891d1c428f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1844.375376000069ms
+2026-02-06 09:58:06.354 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:58:07.936 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:07.936 [info] request done: requestId: [c4d5d929-3b9c-4789-aade-8354e8cc7249] model deployment ID: []
+2026-02-06 09:58:08.970 [info] ccreq:06a5ac86.copilotmd | success | nes-callisto-002 | 2278ms | [XtabProvider]
+2026-02-06 09:58:08.975 [info] ccreq:85384535.copilotmd | markdown
+2026-02-06 09:58:08.975 [info] ccreq:9545a55e.copilotmd | markdown
+2026-02-06 09:58:09.723 [info] [fetchCompletions] Request 7e20194c-5335-4eed-9892-8bc4100e8749 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 620.9818479998503ms
+2026-02-06 09:58:09.751 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:58:12.046 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:12.046 [info] request done: requestId: [78b738ac-a30c-4a7a-9a04-b9f495fcb9ee] model deployment ID: []
+2026-02-06 09:58:12.055 [info] ccreq:38bb36e9.copilotmd | success | nes-callisto-002 | 790ms | [XtabProvider]
+2026-02-06 09:58:13.058 [info] ccreq:c51db4ff.copilotmd | markdown
+2026-02-06 09:58:17.630 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:17.630 [info] request done: requestId: [d915c045-7dea-4fdb-adaa-af883129956b] model deployment ID: []
+2026-02-06 09:58:17.639 [info] ccreq:869f9c33.copilotmd | success | nes-callisto-002 | 724ms | [XtabProvider]
+2026-02-06 09:58:18.095 [info] [fetchCompletions] Request e66e15e4-bd50-43bb-b374-e4c557c5efb2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 394.51186199998483ms
+2026-02-06 09:58:18.517 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:58:21.281 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:21.281 [info] request done: requestId: [2378e9b2-fef8-4c28-b619-0b36006d9cc3] model deployment ID: []
+2026-02-06 09:58:21.288 [info] ccreq:a3e756c1.copilotmd | success | nes-callisto-002 | 1398ms | [XtabProvider]
+2026-02-06 09:58:22.290 [info] ccreq:f9e8a0f7.copilotmd | markdown
+2026-02-06 09:58:24.527 [info] [fetchCompletions] Request 0f50633c-dce6-4ee7-b2ed-b02d3dbc4b13 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 432.24901899998076ms
+2026-02-06 09:58:24.604 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 09:58:27.146 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:27.146 [info] request done: requestId: [884fe6e1-60d1-4faa-ba03-669f37ddd0d4] model deployment ID: []
+2026-02-06 09:58:27.149 [info] ccreq:818fb8ab.copilotmd | success | nes-callisto-002 | 871ms | [XtabProvider]
+2026-02-06 09:58:28.151 [info] ccreq:6bab4765.copilotmd | markdown
+2026-02-06 09:58:39.315 [info] message 0 returned. finish reason: [stop]
+2026-02-06 09:58:39.316 [info] request done: requestId: [a32da92c-bb93-4c15-a1c4-8946b143bde5] model deployment ID: []
+2026-02-06 09:58:39.318 [info] ccreq:9919e3d7.copilotmd | success | nes-callisto-002 | 942ms | [XtabProvider]
+2026-02-06 09:58:40.321 [info] ccreq:9ca0838f.copilotmd | markdown
+2026-02-06 10:02:13.885 [info] [fetchCompletions] Request 475fd4fd-2b69-45df-bd11-8dc3d4ec9172 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1225.999700000044ms
+2026-02-06 10:02:13.889 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:17.554 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:02:17.554 [info] request done: requestId: [f4ebf368-c10f-460b-9e54-802fa11b0080] model deployment ID: []
+2026-02-06 10:02:18.156 [info] [fetchCompletions] Request 9895251c-fefe-4997-a309-d5852c0501ae at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 927.2681529999245ms
+2026-02-06 10:02:18.456 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:19.649 [info] [fetchCompletions] Request 9fdbbaf8-41f2-4eab-a740-e50f1561bb21 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 406.0431550000794ms
+2026-02-06 10:02:19.696 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:21.192 [info] [fetchCompletions] Request fe4a3c5e-6cc5-48be-8572-31bb813ddc05 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 449.507724000141ms
+2026-02-06 10:02:21.470 [info] ccreq:0e288e75.copilotmd | success | nes-callisto-002 | 4460ms | [XtabProvider]
+2026-02-06 10:02:21.475 [info] ccreq:68df0cce.copilotmd | markdown
+2026-02-06 10:02:21.475 [info] ccreq:b97c0598.copilotmd | markdown
+2026-02-06 10:02:21.475 [info] ccreq:5a408ab7.copilotmd | markdown
+2026-02-06 10:02:21.479 [info] ccreq:a654ca34.copilotmd | markdown
+2026-02-06 10:02:21.479 [info] ccreq:da4feaf4.copilotmd | markdown
+2026-02-06 10:02:21.479 [info] ccreq:bac09977.copilotmd | markdown
+2026-02-06 10:02:21.801 [info] [fetchCompletions] Request 28058638-9227-47af-9e8f-9329fe599f8d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 387.2732949999627ms
+2026-02-06 10:02:21.878 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:22.490 [info] [fetchCompletions] Request 822f618a-6e03-4b29-b14a-40e2f1f9d673 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 416.90670400019735ms
+2026-02-06 10:02:22.554 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:22.870 [info] [fetchCompletions] Request ba9da3f0-ce4a-41dd-9a63-5f6e0f70741d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 461.08076999988407ms
+2026-02-06 10:02:23.022 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:23.710 [info] [fetchCompletions] Request 712865fd-3583-4e2e-b28e-c2327cf9b800 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 493.391854000045ms
+2026-02-06 10:02:23.939 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:27.362 [info] ccreq:f7e3c596.copilotmd | markdown
+2026-02-06 10:02:28.180 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:02:28.180 [info] request done: requestId: [d730e246-c93e-400f-8777-17ff85867e4a] model deployment ID: []
+2026-02-06 10:02:28.185 [info] ccreq:da30485a.copilotmd | success | nes-callisto-002 | 1354ms | [XtabProvider]
+2026-02-06 10:02:30.801 [info] ccreq:c82aed48.copilotmd | markdown
+2026-02-06 10:02:38.341 [info] ccreq:89c3012e.copilotmd | markdown
+2026-02-06 10:02:44.651 [info] ccreq:0e1ec305.copilotmd | markdown
+2026-02-06 10:02:44.667 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:02:44.667 [info] request done: requestId: [9af21e14-9dfc-4bdf-a535-46d3737d1f50] model deployment ID: []
+2026-02-06 10:02:46.011 [info] ccreq:d9e6a7f1.copilotmd | success | nes-callisto-002 | 2023ms | [XtabProvider]
+2026-02-06 10:02:48.293 [info] [fetchCompletions] Request ebe94586-dfca-4293-b553-0ed8faa828df at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 633.9891909998842ms
+2026-02-06 10:02:48.315 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:48.966 [info] [fetchCompletions] Request 1b6f1d95-470b-4ff2-9e73-2df355c7ef86 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 411.72102100006305ms
+2026-02-06 10:02:49.373 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:49.883 [info] [fetchCompletions] Request 97d98df3-a2fe-4d3a-b294-6b4074931a34 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 451.28217300004326ms
+2026-02-06 10:02:49.959 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:52.167 [info] [fetchCompletions] Request ce2e6ee3-44b1-4b94-91eb-44c2ca5e3845 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 409.216126000043ms
+2026-02-06 10:02:52.752 [info] [fetchCompletions] Request 42a88b31-a501-4394-96ad-01167f11d03e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 527.1001309999265ms
+2026-02-06 10:02:52.755 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:55.206 [info] [fetchCompletions] Request b99289fe-02b4-4ccb-8714-c05790e0a5fd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1922.0308460001834ms
+2026-02-06 10:02:55.211 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:02:55.225 [info] [fetchCompletions] Request 0f2ddca8-4f0b-4678-8ab1-f267a6f0b3a4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1062.9745620000176ms
+2026-02-06 10:02:55.247 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:03:11.528 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:03:11.528 [info] request done: requestId: [82d5214b-306b-4e69-a79f-417cce1ad6c1] model deployment ID: []
+2026-02-06 10:03:11.573 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 10:03:13.537 [info] [code-referencing] No match found
+2026-02-06 10:03:13.982 [info] ccreq:d0e59ace.copilotmd | success | nes-callisto-002 | 3123ms | [XtabProvider]
+2026-02-06 10:03:13.984 [info] ccreq:71030344.copilotmd | markdown
+2026-02-06 10:03:13.987 [info] ccreq:595295fb.copilotmd | markdown
+2026-02-06 10:03:14.581 [info] [fetchCompletions] Request 119af415-b953-45c3-9ec3-8056b1f0d955 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1062.336115000071ms
+2026-02-06 10:03:14.584 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:03:16.816 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:03:16.816 [info] request done: requestId: [d331e5b0-eb1d-4ddb-8000-50d2fe1c9d77] model deployment ID: []
+2026-02-06 10:03:16.818 [info] ccreq:4e892b43.copilotmd | success | nes-callisto-002 | 1101ms | [XtabProvider]
+2026-02-06 10:03:17.816 [info] ccreq:141feded.copilotmd | markdown
+2026-02-06 10:03:32.901 [info] [fetchCompletions] Request c98c5890-ab3c-4e9c-8589-d20a1a6ebf8a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 664.0632029999979ms
+2026-02-06 10:03:33.360 [info] [fetchCompletions] Request aa351b01-630a-441c-8650-521f4b2d5bab at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 427.4177170000039ms
+2026-02-06 10:03:33.610 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:03:34.743 [info] [fetchCompletions] Request 56531074-51a1-40ad-8601-eee2e93efeb2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 436.67783900001086ms
+2026-02-06 10:03:34.986 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-02-06 10:03:35.528 [info] ccreq:15d95aa8.copilotmd | markdown
+2026-02-06 10:03:35.667 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:03:35.667 [info] request done: requestId: [91bc1483-8603-4213-a439-8f2b8b873f92] model deployment ID: []
+2026-02-06 10:03:36.944 [info] ccreq:17175410.copilotmd | success | nes-callisto-002 | 2013ms | [XtabProvider]
+2026-02-06 10:03:37.333 [info] ccreq:dba7d7c4.copilotmd | markdown
+2026-02-06 10:03:39.688 [info] ccreq:33491f74.copilotmd | markdown
+2026-02-06 10:03:40.997 [info] ccreq:89e11923.copilotmd | markdown
+2026-02-06 10:03:41.890 [info] ccreq:de5b03a9.copilotmd | markdown
+2026-02-06 10:03:42.826 [info] ccreq:975a7259.copilotmd | markdown
+2026-02-06 10:03:42.928 [info] ccreq:e25fc4c4.copilotmd | markdown
+2026-02-06 10:03:43.316 [info] ccreq:98772090.copilotmd | markdown
+2026-02-06 10:03:43.576 [info] ccreq:ded2679a.copilotmd | markdown
+2026-02-06 10:03:43.765 [info] ccreq:1713bbcf.copilotmd | markdown
+2026-02-06 10:03:46.377 [info] ccreq:64c8b8ce.copilotmd | markdown
+2026-02-06 10:03:47.322 [info] ccreq:6af88404.copilotmd | markdown
+2026-02-06 10:03:47.336 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:03:47.336 [info] request done: requestId: [48604697-c58d-46b0-acb9-0d5af6a15e83] model deployment ID: []
+2026-02-06 10:03:47.349 [info] ccreq:145fa22e.copilotmd | success | nes-callisto-002 | 947ms | [XtabProvider]
+2026-02-06 10:03:48.419 [info] ccreq:36e33b42.copilotmd | markdown
+2026-02-06 10:03:48.555 [info] ccreq:b70caec2.copilotmd | markdown
+2026-02-06 10:03:49.024 [info] ccreq:e1c62340.copilotmd | markdown
+2026-02-06 10:03:49.222 [info] ccreq:32dfaf71.copilotmd | markdown
+2026-02-06 10:03:50.293 [info] ccreq:7a315209.copilotmd | markdown
+2026-02-06 10:03:51.550 [info] ccreq:76d9f028.copilotmd | markdown
+2026-02-06 10:03:52.179 [info] ccreq:a488a991.copilotmd | markdown
+2026-02-06 10:03:54.666 [info] ccreq:7f31661f.copilotmd | markdown
+2026-02-06 10:03:58.280 [info] ccreq:8f224e69.copilotmd | markdown
+2026-02-06 10:03:58.291 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:03:58.291 [info] request done: requestId: [9d9f863c-e74f-4ccb-873c-b27f1c554eda] model deployment ID: []
+2026-02-06 10:03:58.316 [info] ccreq:ef003c09.copilotmd | success | nes-callisto-002 | 624ms | [XtabProvider]
+2026-02-06 10:04:35.488 [info] ccreq:57f57260.copilotmd | markdown
+2026-02-06 10:04:37.047 [info] ccreq:c8982738.copilotmd | markdown
+2026-02-06 10:04:37.281 [info] ccreq:0b1c3408.copilotmd | markdown
+2026-02-06 10:04:38.474 [info] ccreq:a18d1d77.copilotmd | markdown
+2026-02-06 10:04:39.994 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:04:39.994 [info] request done: requestId: [e251e02f-0fd7-42a1-bafc-fe879da03960] model deployment ID: []
+2026-02-06 10:04:41.406 [info] ccreq:5afd3d0f.copilotmd | success | nes-callisto-002 | 1987ms | [XtabProvider]
+2026-02-06 10:04:42.405 [info] ccreq:3c16fa20.copilotmd | markdown
+2026-02-06 10:04:48.303 [info] ccreq:248dd530.copilotmd | markdown
+2026-02-06 10:04:53.245 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:04:53.245 [info] request done: requestId: [9b56c5a2-3713-4779-89e5-4975a9415cee] model deployment ID: []
+2026-02-06 10:04:53.251 [info] ccreq:c1e74065.copilotmd | success | nes-callisto-002 | 652ms | [XtabProvider]
+2026-02-06 10:04:53.254 [info] ccreq:94821018.copilotmd | markdown
+2026-02-06 10:04:53.254 [info] ccreq:bbc65a3c.copilotmd | markdown
+2026-02-06 10:04:54.517 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:04:54.517 [info] request done: requestId: [181cb954-c864-4cc5-8cbc-69f88dd58327] model deployment ID: []
+2026-02-06 10:04:54.525 [info] ccreq:995d139d.copilotmd | success | nes-callisto-002 | 891ms | [XtabProvider]
+2026-02-06 10:04:55.529 [info] ccreq:470158b6.copilotmd | markdown
+2026-02-06 10:04:57.041 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:04:57.041 [info] request done: requestId: [8ea08a11-2389-4bdd-a5d8-236c7b215cbf] model deployment ID: []
+2026-02-06 10:04:57.063 [info] ccreq:24db3d72.copilotmd | success | nes-callisto-002 | 884ms | [XtabProvider]
+2026-02-06 10:04:57.071 [info] ccreq:15e4c239.copilotmd | markdown
+2026-02-06 10:04:57.806 [info] ccreq:499af429.copilotmd | markdown
+2026-02-06 10:04:58.903 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:04:58.903 [info] request done: requestId: [cbda6670-56e3-43fd-ab1f-a52f79598f26] model deployment ID: []
+2026-02-06 10:04:58.921 [info] ccreq:d68aca55.copilotmd | success | nes-callisto-002 | 571ms | [XtabProvider]
+2026-02-06 10:04:58.939 [info] ccreq:8fb0c616.copilotmd | markdown
+2026-02-06 10:04:58.939 [info] ccreq:5231b052.copilotmd | markdown
+2026-02-06 10:05:00.149 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:05:00.149 [info] request done: requestId: [6053aa40-ac20-4d92-911f-c8fd2a9f637e] model deployment ID: []
+2026-02-06 10:05:00.159 [info] ccreq:2d400aa6.copilotmd | success | nes-callisto-002 | 1025ms | [XtabProvider]
+2026-02-06 10:05:00.616 [info] ccreq:d5de5445.copilotmd | markdown
+2026-02-06 10:05:00.742 [info] ccreq:3e85f6ca.copilotmd | markdown
+2026-02-06 10:05:00.858 [info] ccreq:0585d638.copilotmd | markdown
+2026-02-06 10:05:00.891 [info] ccreq:1e57619e.copilotmd | markdown
+2026-02-06 10:05:02.489 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:05:02.489 [info] request done: requestId: [3009a4d8-6f1a-4d3f-9527-6a625e936b51] model deployment ID: []
+2026-02-06 10:05:02.513 [info] ccreq:54221781.copilotmd | success | nes-callisto-002 | 855ms | [XtabProvider]
+2026-02-06 10:05:03.611 [info] ccreq:e881560d.copilotmd | markdown
+2026-02-06 10:05:37.662 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:05:37.662 [info] request done: requestId: [32046e2b-82d1-4932-aaaa-efa842d684fa] model deployment ID: []
+2026-02-06 10:05:39.173 [info] ccreq:69f48abf.copilotmd | success | nes-callisto-002 | 2166ms | [XtabProvider]
+2026-02-06 10:05:39.174 [info] ccreq:417429d9.copilotmd | markdown
+2026-02-06 10:08:50.545 [info] [fetchCompletions] Request 1d3b0dce-2686-404c-b19a-145c2a93039d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1102.1818869998679ms
+2026-02-06 10:08:50.555 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:08:53.412 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:08:53.412 [info] request done: requestId: [e77d1879-3e21-4c29-b132-65ee9657201f] model deployment ID: []
+2026-02-06 10:08:53.415 [info] ccreq:fe225879.copilotmd | success | nes-callisto-002 | 1773ms | [XtabProvider]
+2026-02-06 10:08:53.712 [info] ccreq:57e2c7f4.copilotmd | markdown
+2026-02-06 10:08:54.549 [info] [fetchCompletions] Request 49fba8e2-6df3-41ab-9877-9b0bd7211aa5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 794.4501090003178ms
+2026-02-06 10:08:55.567 [info] [fetchCompletions] Request 3edb587d-e928-4a54-b14b-149974c8e255 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1363.1499669998884ms
+2026-02-06 10:08:56.347 [info] [fetchCompletions] Request 84c0d460-e6d6-4175-b6a2-be5704f72182 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 627.2485360000283ms
+2026-02-06 10:08:56.406 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:08:58.198 [info] [fetchCompletions] Request 5d913617-6bcd-4d04-8d17-a15a03ef8bb7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 516.2587290001102ms
+2026-02-06 10:08:58.285 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:05.291 [info] [fetchCompletions] Request 34305928-c592-4c1b-a39b-a7e90f71bd34 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1084.5288690002635ms
+2026-02-06 10:09:05.295 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:05.900 [info] [fetchCompletions] Request 192efd66-64ea-4cdc-aa82-4ec9e83e0123 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 553.7695130002685ms
+2026-02-06 10:09:06.265 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:10.424 [info] ccreq:137358eb.copilotmd | markdown
+2026-02-06 10:09:10.430 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:09:10.430 [info] request done: requestId: [df4aa609-5742-4ed4-ab4a-c9afcca3c6b7] model deployment ID: []
+2026-02-06 10:09:11.773 [info] ccreq:10b141a0.copilotmd | success | nes-callisto-002 | 1931ms | [XtabProvider]
+2026-02-06 10:09:13.044 [info] ccreq:9a1aebc6.copilotmd | markdown
+2026-02-06 10:09:13.165 [info] [fetchCompletions] Request 48368952-fd37-4c43-b756-e21f7587d9cc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 402.73607999971136ms
+2026-02-06 10:09:13.480 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:13.930 [info] ccreq:f1e2fba1.copilotmd | markdown
+2026-02-06 10:09:20.062 [info] ccreq:9c9ff7e5.copilotmd | markdown
+2026-02-06 10:09:21.109 [info] ccreq:a11e4273.copilotmd | markdown
+2026-02-06 10:09:22.456 [info] [fetchCompletions] Request 4fcb963a-e50f-447b-9c58-5a255e4c1794 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 399.5865750000812ms
+2026-02-06 10:09:22.609 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:27.498 [info] ccreq:3d66540b.copilotmd | markdown
+2026-02-06 10:09:27.514 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:09:27.515 [info] request done: requestId: [64c3e973-feae-45c1-af6c-fd558cffcf11] model deployment ID: []
+2026-02-06 10:09:28.836 [info] ccreq:da878a9d.copilotmd | success | nes-callisto-002 | 1971ms | [XtabProvider]
+2026-02-06 10:09:31.086 [info] ccreq:73c4acc8.copilotmd | markdown
+2026-02-06 10:09:33.049 [info] [fetchCompletions] Request 1493cbfc-180d-44eb-8833-17c53d81a460 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 432.4795949999243ms
+2026-02-06 10:09:33.237 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:33.755 [info] [fetchCompletions] Request d34ecce2-cccf-4422-9d9f-3e758804efe8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 417.39544999971986ms
+2026-02-06 10:09:34.544 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:35.948 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:09:35.948 [info] request done: requestId: [56b3051b-c69a-4f7d-b81e-5ef3134d3bb2] model deployment ID: []
+2026-02-06 10:09:35.949 [info] [fetchCompletions] Request 13eb0164-55ca-421c-9a43-9ecc3facfa6c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 853.5654310001992ms
+2026-02-06 10:09:35.957 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:35.990 [info] ccreq:1395bed1.copilotmd | success | nes-callisto-002 | 1456ms | [XtabProvider]
+2026-02-06 10:09:35.998 [info] ccreq:ec73efff.copilotmd | markdown
+2026-02-06 10:09:36.506 [info] [fetchCompletions] Request ec2bab2b-5660-44f9-912a-da03a1a137ea at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 461.9031960000284ms
+2026-02-06 10:09:36.724 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:43.386 [info] [fetchCompletions] Request 1553bd74-8b77-4356-9a79-efa2b0aacc01 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 469.4636949999258ms
+2026-02-06 10:09:43.429 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:44.695 [info] [fetchCompletions] Request 40c3d820-4af3-4b4b-a849-191e4053169a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 460.9969770000316ms
+2026-02-06 10:09:44.926 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:09:45.043 [info] [code-referencing] Calling twirp/github.snippy.v1.SnippyAPI/Match
+2026-02-06 10:09:45.972 [info] [code-referencing] No match found
+2026-02-06 10:10:18.013 [info] [fetchCompletions] Request 3bb7d0d9-9954-4940-b69d-f14d7ff81324 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 485.5193449999206ms
+2026-02-06 10:10:18.333 [info] [fetchCompletions] Request 2e03faed-0713-4d5e-a84a-8b015ef0e81a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 463.61690300004557ms
+2026-02-06 10:10:19.012 [info] request done: requestId: [36b773aa-eabc-402e-bec3-faa9560d4ffc] model deployment ID: []
+2026-02-06 10:10:19.335 [info] [fetchCompletions] Request 86ec57be-b392-4a08-a9e5-dc6af964833f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 854.5146520002745ms
+2026-02-06 10:10:19.349 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:20.040 [info] [fetchCompletions] Request 21591c3d-5d73-4e53-8fa1-4c14d897731f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 530.7707810001448ms
+2026-02-06 10:10:20.678 [info] ccreq:5d498247.copilotmd | markdown
+2026-02-06 10:10:20.678 [info] ccreq:a70e6105.copilotmd | markdown
+2026-02-06 10:10:20.678 [info] ccreq:f1372498.copilotmd | markdown
+2026-02-06 10:10:21.855 [info] request done: requestId: [5b58ba5d-798c-4fdb-ae34-a21140a534ce] model deployment ID: []
+2026-02-06 10:10:21.876 [info] ccreq:6d40edbb.copilotmd | markdown
+2026-02-06 10:10:23.228 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:23.228 [info] request done: requestId: [1ff98172-8ed3-4cdd-938d-f95c4cc3d536] model deployment ID: []
+2026-02-06 10:10:23.231 [info] ccreq:fb78e474.copilotmd | success | nes-callisto-002 | 858ms | [XtabProvider]
+2026-02-06 10:10:23.232 [info] ccreq:bfaf005d.copilotmd | markdown
+2026-02-06 10:10:23.788 [info] ccreq:1de54002.copilotmd | markdown
+2026-02-06 10:10:24.269 [info] [fetchCompletions] Request 4c1ac7ee-d24d-4c52-b1cd-1e16ae7ce598 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 412.48843900021166ms
+2026-02-06 10:10:24.763 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:24.763 [info] request done: requestId: [96c1d960-2c5a-46e9-a732-d1254aeceda8] model deployment ID: []
+2026-02-06 10:10:24.777 [info] ccreq:7060e6fc.copilotmd | success | nes-callisto-002 | 720ms | [XtabProvider]
+2026-02-06 10:10:24.791 [info] ccreq:152b35f3.copilotmd | markdown
+2026-02-06 10:10:24.791 [info] ccreq:edd5ee71.copilotmd | markdown
+2026-02-06 10:10:24.791 [info] ccreq:6844baab.copilotmd | markdown
+2026-02-06 10:10:24.964 [info] [fetchCompletions] Request ff3bfe9b-0e8e-4f6a-b0fc-a6ab0f19ed25 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 659.0587379997596ms
+2026-02-06 10:10:25.571 [info] [fetchCompletions] Request 1efc16cc-8f34-4a66-a2f1-e4c71464496e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 546.6925059999339ms
+2026-02-06 10:10:26.081 [info] request done: requestId: [78e9211b-9a99-442b-b7d9-f5f4d0b695ca] model deployment ID: []
+2026-02-06 10:10:26.455 [info] [fetchCompletions] Request 06408594-7b17-44b4-958c-cd46e2a10d3f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 406.8234020001255ms
+2026-02-06 10:10:26.915 [info] [fetchCompletions] Request 981f9118-c130-4a38-a3c9-d713bd51c84e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 446.6051599998027ms
+2026-02-06 10:10:27.844 [info] [fetchCompletions] Request e91822a1-edbc-4bc6-bf68-5fa72278cc04 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 808.1451289998367ms
+2026-02-06 10:10:28.254 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:28.254 [info] request done: requestId: [ad866e40-5837-4ee0-b1bc-25aca74acea1] model deployment ID: []
+2026-02-06 10:10:28.257 [info] [fetchCompletions] Request fdee2b1b-03c3-44ac-987b-6ec6e42bc298 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 659.4236809997819ms
+2026-02-06 10:10:28.268 [info] ccreq:1277258a.copilotmd | success | nes-callisto-002 | 1047ms | [XtabProvider]
+2026-02-06 10:10:28.278 [info] ccreq:047e3cb1.copilotmd | markdown
+2026-02-06 10:10:28.278 [info] ccreq:0ef394a6.copilotmd | markdown
+2026-02-06 10:10:28.278 [info] ccreq:966fb6fc.copilotmd | markdown
+2026-02-06 10:10:28.278 [info] ccreq:7b087355.copilotmd | markdown
+2026-02-06 10:10:28.743 [info] [fetchCompletions] Request 6e87dccb-44c0-41a6-b422-e5e4d7d77124 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 453.6707240003161ms
+2026-02-06 10:10:29.101 [info] ccreq:0eb10434.copilotmd | markdown
+2026-02-06 10:10:29.101 [info] ccreq:b9e83bb1.copilotmd | markdown
+2026-02-06 10:10:29.105 [info] request done: requestId: [a8b27181-a842-4572-a12f-910415733b5f] model deployment ID: []
+2026-02-06 10:10:29.356 [info] [fetchCompletions] Request 32573767-ed30-4020-b2d4-0ccd60fe745f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 502.2512900000438ms
+2026-02-06 10:10:30.521 [info] [fetchCompletions] Request 7a8dc622-eac1-43ad-af7b-42b241ce7cc3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1106.528529000003ms
+2026-02-06 10:10:30.669 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:30.671 [info] request done: requestId: [8b7871be-6590-445c-a2f1-d67d3e0ab5d1] model deployment ID: []
+2026-02-06 10:10:30.686 [info] ccreq:033a03ca.copilotmd | success | nes-callisto-002 | 1068ms | [XtabProvider]
+2026-02-06 10:10:30.693 [info] ccreq:0154c791.copilotmd | markdown
+2026-02-06 10:10:31.081 [info] [fetchCompletions] Request b6a0b75b-3d8d-4e8e-bd5c-022f2681d3f9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 419.7181299999356ms
+2026-02-06 10:10:31.868 [info] [fetchCompletions] Request 41d4c47f-f451-43ed-93c3-542faaad9d61 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 755.0366480001248ms
+2026-02-06 10:10:31.953 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:31.954 [info] request done: requestId: [0d46daca-7a8c-4f6b-9e64-9d132857b0fc] model deployment ID: []
+2026-02-06 10:10:31.962 [info] ccreq:2474cdf4.copilotmd | success | nes-callisto-002 | 821ms | [XtabProvider]
+2026-02-06 10:10:32.972 [info] ccreq:e89e037d.copilotmd | markdown
+2026-02-06 10:10:47.382 [info] [fetchCompletions] Request fff858dc-83e2-498f-abc9-2f1d6c7114dc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 985.9288289998658ms
+2026-02-06 10:10:47.389 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:49.311 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:10:49.311 [info] request done: requestId: [8597b833-4892-4427-af2b-27eab7b59203] model deployment ID: []
+2026-02-06 10:10:50.445 [info] ccreq:55a2f89f.copilotmd | success | nes-callisto-002 | 1840ms | [XtabProvider]
+2026-02-06 10:10:50.446 [info] ccreq:56077778.copilotmd | markdown
+2026-02-06 10:10:51.448 [info] ccreq:b94eeebb.copilotmd | markdown
+2026-02-06 10:10:54.444 [info] [fetchCompletions] Request 831ce7f6-3d6d-4b21-afdb-cb0b3c937ace at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 938.608430000022ms
+2026-02-06 10:10:54.446 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:55.278 [info] [fetchCompletions] Request be57a3e5-f21d-448a-8ed6-7a470ddc897d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 757.3989790002815ms
+2026-02-06 10:10:55.606 [info] [fetchCompletions] Request 60a195dc-46ca-4749-b541-6cd8a35db342 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 736.5346869998612ms
+2026-02-06 10:10:55.615 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:56.856 [info] [fetchCompletions] Request 7bac74cb-0577-4aab-a0d8-e7fc0408454c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 772.1710729999468ms
+2026-02-06 10:10:56.881 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:57.611 [info] [fetchCompletions] Request 8d1cd782-2a70-458b-99af-7ec694449576 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 814.9216469996609ms
+2026-02-06 10:10:58.960 [info] [fetchCompletions] Request 3212d28b-75ae-4bba-b4b2-f06f8727fe58 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1299.1695869998075ms
+2026-02-06 10:10:59.253 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:10:59.787 [info] [fetchCompletions] Request 2aea1ddc-78cc-4714-8e68-ac202b9de72c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 687.3437929996289ms
+2026-02-06 10:11:00.059 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:00.074 [info] [fetchCompletions] Request 541cc60a-5185-452b-95a3-4022a54e130a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 512.9573219995946ms
+2026-02-06 10:11:00.077 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:02.233 [info] [fetchCompletions] Request 396a4dad-3b1a-4a7a-b406-dfaa9e08a84c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 691.1033099996857ms
+2026-02-06 10:11:02.507 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:02.918 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:11:02.918 [info] request done: requestId: [fc9a4b38-9691-4ff1-b900-9b5cf5df0bc1] model deployment ID: []
+2026-02-06 10:11:02.927 [info] ccreq:b50cb5f4.copilotmd | success | nes-callisto-002 | 768ms | [XtabProvider]
+2026-02-06 10:11:02.934 [info] ccreq:14785dfa.copilotmd | markdown
+2026-02-06 10:11:02.934 [info] ccreq:16c51154.copilotmd | markdown
+2026-02-06 10:11:02.934 [info] ccreq:dd8f7405.copilotmd | markdown
+2026-02-06 10:11:04.115 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:11:04.115 [info] request done: requestId: [c7cb079b-d4ca-407d-835b-18aa92059736] model deployment ID: []
+2026-02-06 10:11:04.128 [info] ccreq:92d8cee2.copilotmd | success | nes-callisto-002 | 754ms | [XtabProvider]
+2026-02-06 10:11:04.130 [info] ccreq:1a1ea57e.copilotmd | markdown
+2026-02-06 10:11:05.739 [info] ccreq:78d44896.copilotmd | markdown
+2026-02-06 10:11:06.330 [info] [fetchCompletions] Request bd497216-c9b8-49e5-8ed5-5d3e5f78d459 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 515.165829999838ms
+2026-02-06 10:11:06.368 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:47.685 [info] ccreq:b966ac62.copilotmd | markdown
+2026-02-06 10:11:48.212 [info] [fetchCompletions] Request acdddd42-5e40-4cd6-acca-36b2351a6c51 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 505.70118799991906ms
+2026-02-06 10:11:49.031 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:50.423 [info] [fetchCompletions] Request 0ed1c9c5-5c00-4ded-bb3c-3ea224f121d1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 397.25349900033325ms
+2026-02-06 10:11:50.781 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:52.889 [info] [fetchCompletions] Request 48c90848-4d70-488b-98cd-40001fe7df8e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1498.9909709999338ms
+2026-02-06 10:11:52.892 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:11:55.089 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:11:55.089 [info] request done: requestId: [a4dd19a6-7850-4b0b-8cd4-4fddae7dc733] model deployment ID: []
+2026-02-06 10:11:56.074 [info] ccreq:cba45752.copilotmd | success | nes-callisto-002 | 2485ms | [XtabProvider]
+2026-02-06 10:11:56.075 [info] ccreq:6e6b712b.copilotmd | markdown
+2026-02-06 10:12:17.244 [info] [fetchCompletions] Request 206db1b9-440d-4198-a4ed-9e8c492675be at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 600.5892560002394ms
+2026-02-06 10:12:18.784 [info] [fetchCompletions] Request 6fb3389f-ea1e-4762-a472-799781b6de2f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 415.2418969999999ms
+2026-02-06 10:12:19.319 [info] [fetchCompletions] Request 39d791ff-2733-4935-96c0-084b47a729f4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 426.39291799999774ms
+2026-02-06 10:12:20.342 [info] [fetchCompletions] Request ed0eab08-3b3e-4267-8d56-413ea8940963 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 414.61042399983853ms
+2026-02-06 10:12:21.050 [info] [fetchCompletions] Request 35b6546f-72c8-4424-a957-b53729d431c9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 413.89647699985653ms
+2026-02-06 10:12:24.070 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:12:24.070 [info] request done: requestId: [4e1ba30a-cc37-4fa5-b8e4-1364b4e2ffbe] model deployment ID: []
+2026-02-06 10:12:25.160 [info] [fetchCompletions] Request a8357f2c-3bfe-4cf1-8354-984aac495d96 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 430.02223399979994ms
+2026-02-06 10:12:27.248 [info] [fetchCompletions] Request 97ee5d53-6ea0-4537-9fe6-20fe56b98b9c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1595.7588839996606ms
+2026-02-06 10:12:28.012 [info] ccreq:ab535f17.copilotmd | success | nes-callisto-002 | 5187ms | [XtabProvider]
+2026-02-06 10:12:28.014 [info] ccreq:b09aaa6d.copilotmd | markdown
+2026-02-06 10:12:28.014 [info] ccreq:511024a6.copilotmd | markdown
+2026-02-06 10:12:28.014 [info] ccreq:bd85fe21.copilotmd | markdown
+2026-02-06 10:12:28.014 [info] ccreq:8076a922.copilotmd | markdown
+2026-02-06 10:12:28.573 [info] [fetchCompletions] Request 52498337-60b0-4874-ac42-3409e6226cb3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1439.8846130003221ms
+2026-02-06 10:12:30.193 [info] [fetchCompletions] Request 035eda3a-2b0c-46c3-9b91-836bf218c669 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 574.9001599997282ms
+2026-02-06 10:12:31.362 [info] [fetchCompletions] Request d2a636f1-d00a-44f3-bed7-e1355bf2424f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 758.025588999968ms
+2026-02-06 10:12:32.541 [info] [fetchCompletions] Request 994ad50a-152d-4166-a321-e50e0b677170 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 447.40281300013885ms
+2026-02-06 10:12:33.878 [info] [fetchCompletions] Request 4628522c-6631-4e6d-a6f9-0e0720ce4bb8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1116.4224129999056ms
+2026-02-06 10:12:35.230 [info] [fetchCompletions] Request dc928a54-9edb-471e-9bd7-c29f08423ee7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 424.88768400019035ms
+2026-02-06 10:12:35.697 [info] [fetchCompletions] Request 2b093e71-8a38-4b28-9843-e2dcb5c3298d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 446.7308020000346ms
+2026-02-06 10:12:36.310 [info] [fetchCompletions] Request 58201995-672b-49bf-8c37-cdd7f1d6ce1f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 674.7923620003276ms
+2026-02-06 10:12:36.631 [info] [fetchCompletions] Request 6ae23226-bd35-43ea-85b9-fb9bd8fb50e8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 401.2700979998335ms
+2026-02-06 10:12:38.332 [info] [fetchCompletions] Request bf5d0fdb-5f76-4ba9-ac9f-bfef870f5abd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 810.0361540000886ms
+2026-02-06 10:12:39.655 [info] [fetchCompletions] Request 0c1c8844-8a86-4e40-b1ed-711145f02469 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1082.0485390000977ms
+2026-02-06 10:12:39.712 [info] [fetchCompletions] Request 7542ce38-2eb8-4eab-957a-3c0612c7abc7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 790.3514699996449ms
+2026-02-06 10:12:40.351 [info] [fetchCompletions] Request 289383df-f581-402f-bee6-dadc33f56f30 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 436.54785999981686ms
+2026-02-06 10:12:40.955 [info] [fetchCompletions] Request 5da97713-47de-41b1-9139-d8a74fd4faeb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 559.2044899999164ms
+2026-02-06 10:12:42.999 [info] [fetchCompletions] Request 3d73c652-3b07-4c17-bddd-60d58f4bf970 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1003.8186539998278ms
+2026-02-06 10:12:44.331 [info] [fetchCompletions] Request 418849f3-187f-4371-ad66-c7e95b87f070 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 448.8961610002443ms
+2026-02-06 10:12:44.396 [info] Logged in as Irumva2
+2026-02-06 10:12:45.196 [info] Got Copilot token for Irumva2
+2026-02-06 10:12:45.196 [info] Copilot Chat: 0.33.5, VS Code: 1.106.0
+2026-02-06 10:12:45.278 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2026-02-06 10:12:45.278 [info] [code-referencing] Public code references are enabled.
+2026-02-06 10:12:46.895 [info] ccreq:5dbe7199.copilotmd | markdown
+2026-02-06 10:12:46.896 [info] ccreq:baff7fc3.copilotmd | markdown
+2026-02-06 10:12:46.896 [info] ccreq:fea2d856.copilotmd | markdown
+2026-02-06 10:12:46.896 [info] ccreq:54638bba.copilotmd | markdown
+2026-02-06 10:12:46.896 [info] ccreq:6d561866.copilotmd | markdown
+2026-02-06 10:12:47.024 [info] Fetched model metadata in 1751ms 349f48a5-fb07-4978-957e-97f777b7a665
+2026-02-06 10:12:47.398 [info] [fetchCompletions] Request 2d696758-62ad-4180-a5cf-8fff45eaf9f2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1468.3991950000636ms
+2026-02-06 10:12:47.421 [info] [fetchCompletions] Request ef0fd4b9-20bc-453c-a894-3f12bd8e36d4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 991.9806049996987ms
+2026-02-06 10:12:47.438 [info] [fetchCompletions] Request 819ec269-e1f3-485e-9ddc-ad321dd0c32d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 645.2435639998876ms
+2026-02-06 10:12:48.311 [info] [fetchCompletions] Request a4eb77dc-d2ff-4016-a4c9-088b7e7752a0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 741.9970559999347ms
+2026-02-06 10:12:49.483 [info] ccreq:9d0ef941.copilotmd | markdown
+2026-02-06 10:12:49.560 [info] request done: requestId: [44b421b7-dcfd-4944-8d51-7e35442a0082] model deployment ID: []
+2026-02-06 10:12:49.649 [info] [fetchCompletions] Request 5386338c-7aac-48fa-9de1-20fcf70b76b9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 813.4110930003226ms
+2026-02-06 10:12:50.777 [info] ccreq:ceff90dd.copilotmd | markdown
+2026-02-06 10:12:50.779 [info] ccreq:d42303f0.copilotmd | markdown
+2026-02-06 10:12:54.048 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:12:54.048 [info] request done: requestId: [46d6b333-ef9a-4057-aadc-6e6e4553aae8] model deployment ID: []
+2026-02-06 10:12:54.051 [info] ccreq:c3bfe722.copilotmd | success | nes-callisto-002 | 1331ms | [XtabProvider]
+2026-02-06 10:12:54.129 [info] ccreq:77cb4047.copilotmd | markdown
+2026-02-06 10:12:54.776 [info] [fetchCompletions] Request 7301593f-fd2b-4de8-b275-5b5b835a49b7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 564.3240539999679ms
+2026-02-06 10:12:55.695 [info] [fetchCompletions] Request 055984e1-1f8d-41c6-a46e-0a38606c5183 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 482.4267759998329ms
+2026-02-06 10:12:59.334 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:12:59.335 [info] request done: requestId: [8919921a-7741-43a6-a34d-95ac6e4878fd] model deployment ID: []
+2026-02-06 10:12:59.347 [info] ccreq:1394b21c.copilotmd | success | nes-callisto-002 | 1917ms | [XtabProvider]
+2026-02-06 10:13:00.369 [info] ccreq:bc2c3cd0.copilotmd | markdown
+2026-02-06 10:16:37.495 [info] [fetchCompletions] Request 3cb66eb7-3a89-4456-8b6e-7bc9272c9887 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2895.2519930000417ms
+2026-02-06 10:16:37.750 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:16:37.750 [info] request done: requestId: [c2e8602c-2199-4964-8019-44bffa5a4f65] model deployment ID: []
+2026-02-06 10:16:39.099 [info] ccreq:7521ec0b.copilotmd | success | nes-callisto-002 | 2287ms | [XtabProvider]
+2026-02-06 10:16:40.109 [info] ccreq:7454fa29.copilotmd | markdown
+2026-02-06 10:20:07.982 [info] [fetchCompletions] Request 1dec198e-b99f-4169-9c6e-6c27e6264940 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2506.2948259999976ms
+2026-02-06 10:20:07.990 [info] [fetchCompletions] Request a1d7d83c-81f9-4151-a1ed-050575c2ccbd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1549.9858769997954ms
+2026-02-06 10:20:09.285 [info] request done: requestId: [fc1f7fab-d96a-4451-9fa1-27a0298655e9] model deployment ID: []
+2026-02-06 10:20:09.289 [info] [fetchCompletions] Request 620b842a-0d42-4d13-b3db-b1e6ba916bbe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 546.060754999984ms
+2026-02-06 10:20:09.975 [info] [fetchCompletions] Request 22511aac-b18c-4ce3-af0d-1457a3342d10 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 574.0095339999534ms
+2026-02-06 10:20:10.401 [info] ccreq:784e9819.copilotmd | markdown
+2026-02-06 10:20:11.459 [info] ccreq:7433c8f1.copilotmd | unknown | nes-callisto-002 | 3001ms | [XtabProvider]
+2026-02-06 10:22:13.309 [info] [fetchCompletions] Request b23149e9-10a8-441b-883a-6b25c197a221 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 919.8058839999139ms
+2026-02-06 10:22:13.325 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:22:14.438 [info] [fetchCompletions] Request 039745a6-e0b4-4095-849b-571003706f5d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 746.5471769999713ms
+2026-02-06 10:22:14.445 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-06 10:22:16.442 [info] message 0 returned. finish reason: [stop]
+2026-02-06 10:22:16.442 [info] request done: requestId: [4a39d421-3e0d-483b-9d91-1c35694f99ea] model deployment ID: []
+2026-02-06 10:22:17.604 [info] ccreq:0297fb1a.copilotmd | success | nes-callisto-002 | 1693ms | [XtabProvider]
+2026-02-06 10:22:18.608 [info] ccreq:d76da0b9.copilotmd | markdown

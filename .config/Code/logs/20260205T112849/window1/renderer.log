@@ -1,0 +1,33 @@
+2026-02-05 11:28:58.975 [info] Started local extension host with pid 464.
+2026-02-05 11:29:04.247 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 11:29:04.295 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 11:29:04.304 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:29:04.310 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:29:04.317 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:29:11.838 [info] Extension host (LocalProcess pid: 464) is unresponsive.
+2026-02-05 11:29:13.380 [error] [Extension Host] (node:464) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-05 11:29:13.381 [error] [Extension Host] (node:464) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-05 11:29:14.100 [info] Extension host (LocalProcess pid: 464) is responsive.
+2026-02-05 11:29:14.466 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-05 11:29:15.043 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-05 11:29:27.811 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-05 11:29:29.161 [info] [perf] Render performance baseline is 355ms
+2026-02-05 11:29:33.127 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-05 11:31:39.881 [info] Started local extension host with pid 981.
+2026-02-05 11:31:47.186 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 11:31:47.198 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 11:31:47.207 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:31:47.215 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:31:47.222 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 11:31:49.303 [info] Extension host (LocalProcess pid: 981) is unresponsive.
+2026-02-05 11:31:49.819 [error] [Extension Host] (node:981) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-05 11:31:50.056 [error] [Extension Host] (node:981) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-05 11:31:51.425 [info] Extension host (LocalProcess pid: 981) is responsive.
+2026-02-05 11:32:02.808 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-05 11:32:04.403 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-05 11:32:05.103 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-05 11:32:08.065 [info] [perf] Render performance baseline is 196ms
+2026-02-05 11:32:10.293 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-05 12:34:13.809 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatEditingSession

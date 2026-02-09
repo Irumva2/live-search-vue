@@ -1,0 +1,57 @@
+2026-02-05 11:29:21.654 [info] [main] Log level: Info
+2026-02-05 11:29:21.655 [info] [main] Validating found git in: "git"
+2026-02-05 11:29:21.663 [info] [main] Using git "2.39.5" from "git"
+2026-02-05 11:29:21.663 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-05 11:29:21.663 [info] > git rev-parse --show-toplevel [472ms]
+2026-02-05 11:29:21.663 [info] > git rev-parse --show-toplevel [320ms]
+2026-02-05 11:29:21.692 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [548ms]
+2026-02-05 11:29:21.857 [info] [Model][openRepository] Opened repository (path): /home/irumvaclarene25/CHESS Projectt/chesshub-ui
+2026-02-05 11:29:21.858 [info] [Model][openRepository] Opened repository (real path): /home/irumvaclarene25/CHESS Projectt/chesshub-ui
+2026-02-05 11:29:21.858 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-05 11:29:23.411 [info] > git check-ignore -v -z --stdin [317ms]
+2026-02-05 11:29:23.430 [info] > git rev-parse --show-toplevel [530ms]
+2026-02-05 11:29:23.444 [info] > git config --get commit.template [637ms]
+2026-02-05 11:29:23.994 [info] > git rev-parse --show-toplevel [82ms]
+2026-02-05 11:29:24.005 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [301ms]
+2026-02-05 11:29:24.049 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-05 11:29:24.653 [info] > git status -z -uall [479ms]
+2026-02-05 11:29:24.653 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [84ms]
+2026-02-05 11:29:25.193 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [163ms]
+2026-02-05 11:29:25.362 [info] > git check-ignore -v -z --stdin [31ms]
+2026-02-05 11:29:25.370 [info] > git config --get --local branch.master.vscode-merge-base [96ms]
+2026-02-05 11:29:25.371 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-05 11:29:25.433 [info] > git config --get commit.template [259ms]
+2026-02-05 11:29:25.550 [info] > git reflog master --grep-reflog=branch: Created from *. [117ms]
+2026-02-05 11:29:25.610 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [73ms]
+2026-02-05 11:29:25.638 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [36ms]
+2026-02-05 11:29:25.638 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-02-05 11:29:25.645 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-02-05 11:29:25.881 [info] > git status -z -uall [107ms]
+2026-02-05 11:29:25.897 [info] > git merge-base refs/heads/master refs/remotes/origin/master [195ms]
+2026-02-05 11:29:26.048 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% c6592f8029be893f33ae3ee007d37920c5b34f72...refs/remotes/origin/master -- [44ms]
+2026-02-05 11:29:26.054 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [174ms]
+2026-02-05 11:29:26.789 [info] > git show --textconv :src/App.vue [90ms]
+2026-02-05 11:29:26.824 [info] > git ls-files --stage -- src/App.vue [42ms]
+2026-02-05 11:29:27.008 [info] > git cat-file -s b31ad4b32151d0830e5fa84f7dcad65b441bb2ff [38ms]
+2026-02-05 11:29:27.547 [info] > git blame --root --incremental c6592f8029be893f33ae3ee007d37920c5b34f72 -- src/App.vue [42ms]
+2026-02-05 11:29:33.432 [info] > git rev-parse --show-toplevel [12ms]
+2026-02-05 11:31:59.866 [info] [main] Log level: Info
+2026-02-05 11:31:59.866 [info] [main] Validating found git in: "git"
+2026-02-05 11:31:59.866 [info] [main] Using git "2.39.5" from "git"
+2026-02-05 11:31:59.866 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-05 11:31:59.866 [info] > git rev-parse --show-toplevel [312ms]
+2026-02-05 11:31:59.923 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-05 11:31:59.988 [info] > git rev-parse --show-toplevel [8ms]
+2026-02-05 11:32:00.015 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-05 11:32:02.860 [info] > git rev-parse --show-toplevel [22ms]
+2026-02-05 11:32:06.258 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-05 11:32:07.118 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-05 11:32:07.347 [info] > git rev-parse --show-toplevel [8ms]
+2026-02-05 11:54:07.005 [info] > git rev-parse --show-toplevel [18ms]
+2026-02-05 11:54:15.981 [info] > git rev-parse --show-toplevel [23ms]
+2026-02-05 11:54:41.125 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-05 11:55:19.097 [info] > git rev-parse --show-toplevel [30ms]
+2026-02-05 12:22:13.653 [info] > git rev-parse --show-toplevel [8ms]
+2026-02-05 12:22:17.062 [info] > git rev-parse --show-toplevel [11ms]
+2026-02-05 12:33:45.422 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-05 12:33:51.391 [info] > git rev-parse --show-toplevel [12ms]

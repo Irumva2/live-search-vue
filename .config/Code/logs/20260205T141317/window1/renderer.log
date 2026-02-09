@@ -1,0 +1,22 @@
+2026-02-05 14:13:25.444 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 21ms.
+2026-02-05 14:13:25.554 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 24ms.
+2026-02-05 14:13:25.611 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 22ms.
+2026-02-05 14:13:25.692 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 40ms.
+2026-02-05 14:13:29.854 [info] Started local extension host with pid 504.
+2026-02-05 14:13:41.049 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 14:13:41.090 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-05 14:13:41.091 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 14:13:41.669 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 14:13:41.670 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-05 14:13:41.812 [info] Extension host (LocalProcess pid: 504) is unresponsive.
+2026-02-05 14:13:45.096 [error] [Extension Host] (node:504) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-05 14:13:45.825 [error] [Extension Host] (node:504) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-05 14:13:46.001 [info] Extension host (LocalProcess pid: 504) is responsive.
+2026-02-05 14:13:58.785 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-05 14:14:00.582 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-05 14:14:04.116 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-05 14:14:09.087 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-05 14:14:09.091 [info] [perf] Render performance baseline is 241ms
+2026-02-05 23:10:12.310 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-06 00:21:13.002 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatSessionStore, join.chatEditingSession

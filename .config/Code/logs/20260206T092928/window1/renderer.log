@@ -1,0 +1,22 @@
+2026-02-06 09:29:33.890 [info] Started local extension host with pid 14940.
+2026-02-06 09:29:44.165 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-06 09:29:44.205 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-06 09:29:44.208 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-06 09:29:44.229 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-06 09:29:44.248 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-06 09:29:44.250 [info] Extension host (LocalProcess pid: 14940) is unresponsive.
+2026-02-06 09:29:46.482 [error] [Extension Host] (node:14940) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-06 09:29:46.497 [error] [Extension Host] (node:14940) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-06 09:29:46.502 [info] Extension host (LocalProcess pid: 14940) is responsive.
+2026-02-06 09:29:49.832 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-06 09:29:52.227 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 198ms.
+2026-02-06 09:29:52.763 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-06 09:30:00.470 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-06 09:30:02.448 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-06 09:30:07.254 [info] [perf] Render performance baseline is 358ms
+2026-02-06 09:30:38.440 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-06 09:30:43.787 [error] Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2: ScanningExtension: Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2
+    at Gh.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:75166)
+2026-02-06 10:12:26.076 [warning] Semantic token with invalid length detected at lineNumber 47, column 27
+2026-02-06 10:12:33.972 [warning] Overlapping semantic tokens detected at lineNumber 3, column 2

@@ -1,0 +1,117 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "babe1eb47de098b9e00b5f4222e9a09ea5e31ae8814cfe4d75b8070e007b3627",
+    "telemetry.devDeviceId": "58b88b29-e849-4c2d-8065-ecbff5604292",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/irumvaclarene25/vue"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/irumvaclarene25/web": "__default__profile__",
+            "file:///home/irumvaclarene25/java": "__default__profile__",
+            "file:///home/irumvaclarene25/version11": "__default__profile__",
+            "file:///home/irumvaclarene25/js": "__default__profile__",
+            "file:///home/irumvaclarene25/vue": "__default__profile__",
+            "file:///home/irumvaclarene25/Clarene": "__default__profile__",
+            "file:///home/irumvaclarene25/vue%20js": "__default__profile__",
+            "file:///home/irumvaclarene25/CHESS%20Projectt": "__default__profile__",
+            "file:///home/irumvaclarene25/Vue%20jsss": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#002b36",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#002b36",
+            "editorBackground": "#002b36",
+            "titleBarBackground": "#002c39",
+            "activityBarBackground": "#003847",
+            "sideBarBackground": "#00212b",
+            "statusBarBackground": "#00212b",
+            "statusBarNoFolderBackground": "#00212b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/irumvaclarene25/vue",
+            "backupPath": "/home/irumvaclarene25/.config/Code/Backups/ffa6d50ef5b7ca87faabcf42aaccb724",
+            "uiState": {
+                "mode": 1,
+                "x": 0,
+                "y": 23,
+                "width": 1396,
+                "height": 738
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "08909f658ca30445102903c2791439f5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "565947f9dbbbb640bb61912cd23a3aa8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "9c23e5ddd709a46cc09ec76e1fee0341": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "b8d342ef51d99645b1cc839a9333ded3": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "7719742532c03dfb1fc094c648599662": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "4ae913146af6bc02899053315adcfc14": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "12df85fd900f54f72514954435b882a0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "daafd19da561beba4dc6f1a3369ab9e3": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "88754bbb63fb3781e4ea04f9c01b2284": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "d2864a4b25eb7d334f9f171f32e69013": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

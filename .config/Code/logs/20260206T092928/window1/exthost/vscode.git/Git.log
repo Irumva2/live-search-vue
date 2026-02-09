@@ -1,0 +1,26 @@
+2026-02-06 09:29:55.735 [info] [main] Log level: Info
+2026-02-06 09:29:55.735 [info] [main] Validating found git in: "git"
+2026-02-06 09:29:55.735 [info] [main] Using git "2.39.5" from "git"
+2026-02-06 09:29:55.735 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-06 09:29:55.735 [info] > git rev-parse --show-toplevel [1325ms]
+2026-02-06 09:29:55.752 [info] > git rev-parse --show-toplevel [70ms]
+2026-02-06 09:29:55.831 [info] > git rev-parse --show-toplevel [22ms]
+2026-02-06 09:29:56.040 [info] > git rev-parse --show-toplevel [70ms]
+2026-02-06 09:29:56.176 [info] > git rev-parse --show-toplevel [17ms]
+2026-02-06 09:29:56.367 [info] > git rev-parse --show-toplevel [11ms]
+2026-02-06 09:29:56.498 [info] > git rev-parse --show-toplevel [48ms]
+2026-02-06 09:29:56.582 [info] > git rev-parse --show-toplevel [7ms]
+2026-02-06 09:29:56.682 [info] > git rev-parse --show-toplevel [28ms]
+2026-02-06 09:29:56.772 [info] > git rev-parse --show-toplevel [32ms]
+2026-02-06 09:29:56.804 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-06 09:30:03.444 [info] > git rev-parse --show-toplevel [1254ms]
+2026-02-06 09:30:04.828 [info] > git rev-parse --show-toplevel [65ms]
+2026-02-06 09:30:05.162 [info] > git rev-parse --show-toplevel [115ms]
+2026-02-06 10:05:13.441 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-06 10:05:37.289 [info] > git rev-parse --show-toplevel [22ms]
+2026-02-06 10:10:42.118 [info] > git rev-parse --show-toplevel [14ms]
+2026-02-06 10:11:16.251 [info] > git rev-parse --show-toplevel [13ms]
+2026-02-06 10:11:44.029 [info] > git rev-parse --show-toplevel [9ms]
+2026-02-06 10:11:54.094 [info] > git rev-parse --show-toplevel [41ms]
+2026-02-06 10:21:52.820 [info] > git rev-parse --show-toplevel [26ms]
+2026-02-06 10:22:20.715 [info] > git rev-parse --show-toplevel [14ms]

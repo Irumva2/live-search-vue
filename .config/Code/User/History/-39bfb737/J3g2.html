@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tyepe casting in Javascript</title>
+</head>
+<body>
+    <script>
+        //implicity conversion
+        let result;// variable declaration
+        result = '3'+ 2 // 3: string and 2 is number
+        x = '5';
+        y = 2;
+        mult = x*y;//10
+        div = x/y;//2.5
+        sub = x-y;//3
+        console.log(mult);
+        console.log(div); 
+        console.log(sub);
+        console.log(result);
+        console.log(typeof(result));
+        // For non-numeric values, result becomes NaN
+        let result1;
+        result1 = 'a' - 4;
+        console.log(result1);
+        //Boolean values conversion: True becomes 1 and False becomes 0
+        let bool1 = Number(true);
+        res = 5 + true;
+        console.log("Result==>",res);
+        //null conversion: null becomes 0 when it is with number
+        let null1;
+        null1 = 6 + null
+        let null2
+        null2 = 6 * null
+        console.log("Add Null ==>", null1)
+        console.log("Mult null ==>",null2)
+        //undefine with number, boolean or null becomes NaN
+        let undef1
+        undef1 = 23 + undefined
+        let undef2
+        undef2 = true + undefined
+        let undef3
+        undef3 = null + undefined
+        console.log("Undefined with number: ",undef1)
+        console.log("Undefined with boolean: ",undef2)
+        console.log("Undefined with null: ",undef3)
+// Explicity conversion
+number = Number('342e-1')// numeric string
+valu = 'a' + 1
+console.log(valu)
+console.log(number)
+console.log(typeof(bool1))
+console.log(bool1)
+// null and empty string values return 0
+empt = Number('')
+nul = Number(null)
+console.log(empt)
+console.log(nul)
+// undefined, NaN and non number string
+let undef4
+answer= Number(undef4)
+console.log(typeof(undef4))
+nan_value = Number(NaN)
+str = Number("Kylo")
+console.log(undef4)
+console.log(nan_value)
+console.log(str)
+// parseint, parseFloat, + or Math.floor()
+parsint = parseInt('45.8')
+parsfloat = parseFloat('36')
+mathf = Math.floor('45.9')
+conc = +'20.5'
+console.log(parsint)
+console.log(parsfloat)
+console.log(mathf)
+console.log(conc)
+console.log(typeof(conc))
+str1 = String(34)
+console.log(typeof(str1))
+n = 34
+str2 = n.toString()
+console.log(typeof(str2))
+nullstring = String(null)
+nanstring = String(NaN)
+udefstring = String(undefined)
+truestring = String(true)
+falstring = String(false)
+console.log(typeof(nullstring))
+console.log(typeof(nanstring))
+console.log(typeof(udefstring))
+console.log(typeof(truestring))
+console.log(typeof(falstring))
+/*f = null
+v 
+fstring = f.toString()
+vstring = v.toString()
+console.log(fstring)
+console.log(vstring)*/
+
+// Boolean conversion
+// true or false as values of boolean
+//NaN, null, undefined, '', 0 ==> false
+let a = null;
+r = Boolean(a);
+console.log(r)
+b = NaN;
+r1 = Boolean(b)
+console.log(r1)
+c = "Hello"
+r2 = Boolean(c)
+console.log(r2)
+x1 = parseInt(prompt("Enter first number"))
+x2 = parseInt(prompt("Enter second number"))
+sub = x1 - x2
+mult = x1 * x2
+div = x1/x2
+addit = x1 + x2
+console.log("Substraction ",sub, typeof(sub))
+console.log("Multiplication ",mult, typeof(mult))
+console.log("Division ",div, typeof(div))
+console.log("Addition ",addit, typeof(addit))
+let data[0,1,null,];
+
+    </script>
+</body>
+</html>
+casting.html
+yDisplaying casting.html.

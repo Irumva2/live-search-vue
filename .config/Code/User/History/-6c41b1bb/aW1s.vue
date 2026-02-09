@@ -1,0 +1,12 @@
+<script setup>
+
+
+
+
+const name = ref("");
+const students = ref(["Roger","caella","Kylo","Muhire","Aime"]);
+onUpdated(function () {
+    console.log("The state is changedn to ", name.value);
+    if(name.value.length !== 0) {
+        students.value
+</script>

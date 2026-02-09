@@ -1,0 +1,111 @@
+2026-02-09 08:52:01.127 [info] Started local extension host with pid 475.
+2026-02-09 08:52:06.089 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:52:06.242 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:52:06.246 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:52:06.251 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:52:06.255 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:52:15.496 [info] Extension host (LocalProcess pid: 475) is unresponsive.
+2026-02-09 08:52:17.350 [warning] Creation of workbench contribution 'mcpDiscovery' took 110ms.
+2026-02-09 08:52:17.391 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-09 08:52:18.995 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-09 08:52:19.385 [error] [Extension Host] (node:475) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-09 08:52:19.402 [error] [Extension Host] (node:475) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-09 08:52:19.416 [info] Extension host (LocalProcess pid: 475) is responsive.
+2026-02-09 08:52:22.928 [info] [perf] Render performance baseline is 178ms
+2026-02-09 08:52:23.953 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-09 08:52:33.554 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-09 08:52:37.899 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-09 08:52:42.822 [error] Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2: ScanningExtension: Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2
+    at Gh.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:75166)
+2026-02-09 08:53:01.771 [warning] [backup tracker] suspended, ignoring unregister event file:///home/irumvaclarene25/vue/Gaming/package.json 
+2026-02-09 08:53:01.777 [warning] [backup tracker] suspended, ignoring unregister event file:///home/irumvaclarene25/vue/.vite/deps/package.json 
+2026-02-09 08:53:04.545 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-09 08:53:05.290 [info] Started local extension host with pid 1021.
+2026-02-09 08:53:06.798 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:53:06.851 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:53:06.856 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:53:06.861 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:53:06.870 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:53:10.796 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-09 08:53:12.080 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-09 08:53:13.526 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-09 08:53:14.634 [info] [perf] Render performance baseline is 115ms
+2026-02-09 08:53:17.469 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-09 08:53:21.497 [error] [Extension Host] (node:1021) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-09 08:53:21.498 [error] [Extension Host] (node:1021) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-09 08:53:23.655 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-09 08:53:28.764 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-09 08:53:28.767 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-09 08:54:11.757 [info] Started local extension host with pid 1234.
+2026-02-09 08:54:19.573 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:54:19.590 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:54:19.614 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:54:19.615 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:54:19.643 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:54:19.865 [info] Extension host (LocalProcess pid: 1234) is unresponsive.
+2026-02-09 08:54:21.262 [error] [Extension Host] (node:1234) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-09 08:54:21.320 [error] [Extension Host] (node:1234) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-09 08:54:22.109 [info] Extension host (LocalProcess pid: 1234) is responsive.
+2026-02-09 08:54:22.987 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-09 08:54:24.042 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-09 08:54:31.263 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-09 08:54:33.633 [warning] Creation of workbench contribution 'EditTelemetryContribution' took 108ms.
+2026-02-09 08:54:37.559 [warning] Creation of workbench contribution 'workbench.contrib.configurationMigration' took 158ms.
+2026-02-09 08:54:41.622 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-09 08:54:46.682 [warning] Creation of workbench contribution 'workbench.contrib.dropOrPasteIntoSchema' took 355ms.
+2026-02-09 08:54:47.492 [warning] [backup tracker] suspended, ignoring unregister event file:///home/irumvaclarene25/vue%20js/chesshub-ui/package.json 
+2026-02-09 08:54:48.015 [info] [perf] Render performance baseline is 169ms
+2026-02-09 08:54:52.356 [info] Started local extension host with pid 1395.
+2026-02-09 08:55:00.998 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:55:01.011 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-09 08:55:01.070 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:55:01.086 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:55:01.096 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-09 08:55:01.402 [info] Extension host (LocalProcess pid: 1395) is unresponsive.
+2026-02-09 08:55:02.687 [error] [Extension Host] (node:1395) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-09 08:55:02.704 [error] [Extension Host] (node:1395) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-09 08:55:02.719 [info] Extension host (LocalProcess pid: 1395) is responsive.
+2026-02-09 08:55:06.938 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-09 08:55:12.300 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-09 08:55:14.953 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-09 08:55:22.737 [warning] Creation of workbench contribution 'workbench.contrib.dynamicWindowConfiguration' took 125ms.
+2026-02-09 08:55:23.284 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-09 08:55:28.443 [info] [perf] Render performance baseline is 180ms
+2026-02-09 09:00:06.287 [warning] Semantic token with invalid length detected at lineNumber 7, column 7
+2026-02-09 09:01:56.784 [error] Error: file:///home/irumvaclarene25/vue/Gaming/src/components/Hooks.vue has changed in the meantime
+    at Mpt.q (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2725:15099)
+    at Mpt.apply (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2725:15960)
+    at Ppt.o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2725:19074)
+    at Ppt.perform (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2725:18506)
+    at Npt.apply (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2725:20388)
+    at OGt.$tryApplyWorkspaceEdit (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:508:7454)
+    at kMt.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:40399)
+    at kMt.Q (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:40177)
+    at kMt.M (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:39265)
+    at kMt.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:38500)
+2026-02-09 09:01:56.784 [warning] IGNORING workspace edit: Error: file:///home/irumvaclarene25/vue/Gaming/src/components/Hooks.vue has changed in the meantime
+2026-02-09 09:13:50.799 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 09:13:55.754 [info] Extension host (LocalProcess pid: 1395) is unresponsive.
+2026-02-09 09:13:58.350 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-09 09:14:00.114 [info] Extension host (LocalProcess pid: 1395) is responsive.
+2026-02-09 09:14:00.115 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-09 09:32:05.954 [info] Extension host (LocalProcess pid: 1395) is unresponsive.
+2026-02-09 09:32:08.083 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-09 09:32:12.369 [info] Extension host (LocalProcess pid: 1395) is responsive.
+2026-02-09 09:32:12.370 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-09 09:32:27.838 [info] Extension host (LocalProcess pid: 1395) is unresponsive.
+2026-02-09 09:32:29.100 [info] Extension host (LocalProcess pid: 1395) is responsive.
+2026-02-09 09:32:29.102 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-09 09:32:31.082 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-09 09:32:35.188 [info] Extension host (LocalProcess pid: 1395) is unresponsive.
+2026-02-09 09:32:37.266 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-09 09:32:41.277 [info] Extension host (LocalProcess pid: 1395) is responsive.
+2026-02-09 09:32:41.279 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-09 09:57:32.240 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-09 10:02:58.333 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-09 10:41:08.198 [error] [File Watcher ('parcel')] Unexpected error stopping watcher: Unable to remove watcher: Invalid argument (path: /home/irumvaclarene25)
+2026-02-09 10:41:08.208 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage

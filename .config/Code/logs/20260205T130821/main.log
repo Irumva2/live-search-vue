@@ -1,0 +1,5 @@
+2026-02-05 13:08:28.306 [info] update#setState idle
+2026-02-05 13:08:58.615 [warning] No ptyHost heartbeat after 6 seconds
+2026-02-05 13:08:58.617 [info] update#setState checking for updates
+2026-02-05 13:08:58.943 [info] update#setState available for download
+2026-02-05 13:12:39.336 [info] Extension host with pid 583 exited with code: 0, signal: unknown.

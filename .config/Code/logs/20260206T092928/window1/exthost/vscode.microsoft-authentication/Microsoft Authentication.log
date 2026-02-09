@@ -1,0 +1,18 @@
+2026-02-06 09:29:56.273 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2026-02-06 09:30:01.961 [info] [getSessions] [all] starting
+2026-02-06 09:30:01.961 [info] [getSessions] [all] returned 0 session(s)
+2026-02-06 09:30:01.971 [info] [getSessions] [all] starting
+2026-02-06 09:30:01.971 [info] [getSessions] [all] returned 0 session(s)
+2026-02-06 09:30:01.972 [info] [getSessions] [all] starting
+2026-02-06 09:30:01.972 [info] [getSessions] [all] returned 0 session(s)
+2026-02-06 09:30:03.459 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-06 09:30:03.459 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2026-02-06 09:30:05.170 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-02-06 09:30:06.907 [info] [getSessions] [all] starting
+2026-02-06 09:30:06.907 [info] [getSessions] [all] returned 0 session(s)
+2026-02-06 09:30:07.627 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-06 09:30:07.627 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-02-06 09:51:31.877 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-06 09:51:31.877 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-02-06 10:12:45.248 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-06 10:12:45.248 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)

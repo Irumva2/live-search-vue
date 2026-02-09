@@ -1,0 +1,36 @@
+.card {
+    border:1px solid grey;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/*detect portrait mode*/
+@media screen and (orientation: portrait) {
+    body{
+background-image:url("https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Ffree-photos%2Fdesktop-wallpaper-4k&psig=AOvVaw0LH-oMOb1sVx2yUOydc7dD&ust=1764079968198000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPjC_JP8ipEDFQAAAAAdAAAAABAE")
+
+    }
+    .container{
+         grid-template-columns: repeat(1, 1fr);    
+    }
+}
+
+@media screen and(orientation: landscape) {
+    .container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+

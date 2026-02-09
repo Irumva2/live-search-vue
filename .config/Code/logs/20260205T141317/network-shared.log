@@ -1,0 +1,3 @@
+2026-02-05 18:04:50.408 [error] #22: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_CHANGED
+2026-02-05 23:10:10.390 [error] #83: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_CHANGED
+2026-02-05 23:43:32.503 [error] #89: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_CHANGED
