@@ -1,0 +1,34 @@
+2026-02-19 15:48:08.359 [info] Started local extension host with pid 453.
+2026-02-19 15:48:20.650 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 15:48:20.664 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 15:48:20.676 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:48:20.800 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:48:20.814 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:48:21.167 [info] Extension host (LocalProcess pid: 453) is unresponsive.
+2026-02-19 15:48:24.509 [error] [Extension Host] (node:453) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 15:48:24.512 [error] [Extension Host] (node:453) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 15:48:24.718 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 15:48:24.993 [info] Extension host (LocalProcess pid: 453) is responsive.
+2026-02-19 15:48:28.491 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 15:48:37.499 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-19 15:48:45.444 [info] [perf] Render performance baseline is 120ms
+2026-02-19 15:48:49.055 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-19 15:48:49.136 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-19 15:50:41.064 [warning] [backup tracker] suspended, ignoring unregister event file:///home/irumvaclarene25/vuee/package.json 
+2026-02-19 15:50:44.780 [info] Started local extension host with pid 964.
+2026-02-19 15:50:50.641 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 15:50:50.856 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 15:50:50.862 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:50:50.876 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:50:50.898 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 15:50:52.491 [info] Extension host (LocalProcess pid: 964) is unresponsive.
+2026-02-19 15:50:52.713 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 15:50:53.420 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 15:50:54.771 [info] [perf] Render performance baseline is 207ms
+2026-02-19 15:50:55.033 [error] [Extension Host] (node:964) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 15:50:55.034 [error] [Extension Host] (node:964) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 15:50:55.036 [info] Extension host (LocalProcess pid: 964) is responsive.
+2026-02-19 15:51:00.092 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-19 15:51:00.555 [error] chatParticipant must be declared in package.json: claude-code

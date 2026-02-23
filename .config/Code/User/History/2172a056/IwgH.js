@@ -1,0 +1,52 @@
+let age= 20
+if(age>18){
+    console.log("you are eligible to vote")
+}
+else{
+    console.log("you are not eligible to vote")
+}
+
+let nbr=15
+if(nbr>0){
+    console.log("the number is positive")
+}
+else if(nbr<0){
+    console.log("the number is negative")
+}
+else{
+    console.log("the number is zero")
+}
+let password="mySecret123"
+if(password.length>=8){
+    console.log("the password is strong")
+}
+else{
+    console.log("the password is weak")
+}
+let num=24
+if(num%2==0){
+    console.log("The number is divisible by 2")
+}
+else{
+    console.log("The number is not divisible by 2")
+}   
+
+let temerate=35
+if(temerate>30){
+    console.log("It is hot outside")
+}
+else if(temerate<10){
+    console.log("It is cold outside")
+}
+else{
+    console.log("The temperature is moderate")
+}
+
+let nib=17
+if(nib%2==0){
+    console.log("The number is even")
+}
+else{
+    console.log("The number is odd")
+}
+

@@ -1,0 +1,8 @@
+{
+    "files.autoSave": "afterDelay",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.colorTheme": "Visual Studio Dark",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false
+}

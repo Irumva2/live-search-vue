@@ -3,26 +3,6 @@
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
 >
-  <bookmark href="file:///home/irumvaclarene25/web" added="2026-01-13T13:59:49.240610Z" modified="2026-01-20T18:01:21.625874Z" visited="2026-01-13T13:59:49.240611Z">
-    <info>
-      <metadata owner="http://freedesktop.org">
-        <mime:mime-type type="inode/directory"/>
-        <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-20T18:01:21.625841Z" count="2"/>
-        </bookmark:applications>
-      </metadata>
-    </info>
-  </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/js" added="2026-01-15T13:02:49.098846Z" modified="2026-01-18T22:15:28.551227Z" visited="2026-01-15T13:02:49.098848Z">
-    <info>
-      <metadata owner="http://freedesktop.org">
-        <mime:mime-type type="inode/directory"/>
-        <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-18T22:15:28.551220Z" count="2"/>
-        </bookmark:applications>
-      </metadata>
-    </info>
-  </bookmark>
   <bookmark href="file:///home/irumvaclarene25/vue" added="2026-01-16T07:31:00.320145Z" modified="2026-02-09T06:54:46.260756Z" visited="2026-01-16T07:31:00.320146Z">
     <info>
       <metadata owner="http://freedesktop.org">
@@ -33,42 +13,22 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/Clarene" added="2026-01-16T08:32:00.540128Z" modified="2026-01-16T08:35:34.796093Z" visited="2026-01-16T08:32:00.540130Z">
+  <bookmark href="file:///home/irumvaclarene25/java" added="2026-01-18T22:15:07.130192Z" modified="2026-02-19T13:50:40.510583Z" visited="2026-01-18T22:15:07.130194Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="inode/directory"/>
         <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-16T08:35:34.796087Z" count="2"/>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-19T13:50:40.510516Z" count="6"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/java" added="2026-01-18T22:15:07.130192Z" modified="2026-02-05T09:31:34.749254Z" visited="2026-01-18T22:15:07.130194Z">
+  <bookmark href="file:///home/irumvaclarene25/vue%20js" added="2026-01-23T06:33:07.101174Z" modified="2026-02-13T06:17:09.174486Z" visited="2026-01-23T06:33:07.101176Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="inode/directory"/>
         <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-05T09:31:34.749248Z" count="3"/>
-        </bookmark:applications>
-      </metadata>
-    </info>
-  </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/web/study.html" added="2026-01-22T09:48:06.916733Z" modified="2026-01-22T09:48:06.916798Z" visited="2026-01-22T09:48:06.916734Z">
-    <info>
-      <metadata owner="http://freedesktop.org">
-        <mime:mime-type type="text/html"/>
-        <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-22T09:48:06.916744Z" count="1"/>
-        </bookmark:applications>
-      </metadata>
-    </info>
-  </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/vue%20js" added="2026-01-23T06:33:07.101174Z" modified="2026-02-09T06:54:07.599339Z" visited="2026-01-23T06:33:07.101176Z">
-    <info>
-      <metadata owner="http://freedesktop.org">
-        <mime:mime-type type="inode/directory"/>
-        <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-09T06:54:07.599330Z" count="3"/>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-13T06:17:09.174480Z" count="4"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -83,12 +43,92 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/irumvaclarene25/Vue%20jsss" added="2026-02-09T06:53:00.156215Z" modified="2026-02-09T06:53:00.156224Z" visited="2026-02-09T06:53:00.156217Z">
+  <bookmark href="file:///home/irumvaclarene25/Vue%20jsss" added="2026-02-09T06:53:00.156215Z" modified="2026-02-13T06:16:44.587964Z" visited="2026-02-09T06:53:00.156217Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="inode/directory"/>
         <bookmark:applications>
-          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-09T06:53:00.156220Z" count="1"/>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-13T06:16:44.587932Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/Clar...." added="2026-02-16T06:53:44.835177Z" modified="2026-02-16T06:53:44.835185Z" visited="2026-02-16T06:53:44.835179Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-16T06:53:44.835181Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/vue_routing" added="2026-02-16T07:48:20.838860Z" modified="2026-02-17T06:22:39.810074Z" visited="2026-02-16T07:48:20.838862Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-17T06:22:39.810070Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/vuee" added="2026-02-17T17:33:03.164517Z" modified="2026-02-19T19:56:35.636089Z" visited="2026-02-17T17:33:03.164519Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-19T19:56:35.636084Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/Clarene/Clarene" added="2026-02-19T19:55:42.047336Z" modified="2026-02-19T19:55:42.047348Z" visited="2026-02-19T19:55:42.047338Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-19T19:55:42.047343Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/clarenee" added="2026-02-23T06:25:06.052689Z" modified="2026-02-23T06:25:06.052697Z" visited="2026-02-23T06:25:06.052691Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-23T06:25:06.052693Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/vue-router-homework" added="2026-02-23T19:12:49.575294Z" modified="2026-02-23T19:12:49.575306Z" visited="2026-02-23T19:12:49.575295Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-23T19:12:49.575301Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/vue%20router%20hw" added="2026-02-23T19:20:07.047551Z" modified="2026-02-23T19:20:07.047576Z" visited="2026-02-23T19:20:07.047553Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-23T19:20:07.047556Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/irumvaclarene25/vuee%20homework" added="2026-02-23T20:49:38.128319Z" modified="2026-02-23T20:49:38.128342Z" visited="2026-02-23T20:49:38.128321Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-23T20:49:38.128325Z" count="1"/>
         </bookmark:applications>
       </metadata>
     </info>

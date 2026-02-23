@@ -1,0 +1,62 @@
+2026-02-19 21:54:50.794 [warning] Creation of workbench contribution 'chatEditingNotebookFileSystemProviderContribution' took 24ms.
+2026-02-19 21:54:54.078 [info] Started local extension host with pid 451.
+2026-02-19 21:55:04.309 [info] Extension host (LocalProcess pid: 451) is unresponsive.
+2026-02-19 21:55:05.284 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:55:05.323 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:55:05.339 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:05.354 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:05.364 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:09.132 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 21:55:10.193 [error] [Extension Host] (node:451) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 21:55:10.224 [error] [Extension Host] (node:451) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 21:55:10.235 [info] Extension host (LocalProcess pid: 451) is responsive.
+2026-02-19 21:55:10.935 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 126ms.
+2026-02-19 21:55:14.569 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 21:55:19.749 [warning] Creation of workbench contribution 'EditTelemetryContribution' took 198ms.
+2026-02-19 21:55:20.111 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-19 21:55:28.301 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-19 21:55:28.978 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-19 21:55:33.377 [info] [perf] Render performance baseline is 773ms
+2026-02-19 21:55:43.678 [error] [LM] Error resolving language models for vendor copilot: Canceled
+2026-02-19 21:55:47.096 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-19 21:55:47.704 [info] Started local extension host with pid 923.
+2026-02-19 21:55:52.625 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:55:52.628 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:55:52.630 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:52.638 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:52.641 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:55:53.586 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 21:55:54.354 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 21:55:56.509 [info] [perf] Render performance baseline is 143ms
+2026-02-19 21:55:57.763 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-19 21:56:03.344 [info] Extension host (LocalProcess pid: 923) is unresponsive.
+2026-02-19 21:56:05.542 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-19 21:56:06.284 [error] [Extension Host] (node:923) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 21:56:06.292 [error] [Extension Host] (node:923) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 21:56:06.292 [info] Extension host (LocalProcess pid: 923) is responsive.
+2026-02-19 21:56:06.297 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-19 21:56:06.824 [warning] UNRESPONSIVE extension host: 'github.copilot-chat' took 74.36543088042754% of 569.692ms, saved PROFILE here: 'file:///tmp/exthost-c8511a.cpuprofile'
+2026-02-19 21:56:13.575 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-19 21:56:13.581 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-19 21:56:13.798 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-19 21:56:40.551 [info] Started local extension host with pid 989.
+2026-02-19 21:56:48.879 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:56:48.889 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:56:48.899 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:56:48.928 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-19 21:56:48.973 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-19 21:56:50.554 [info] Extension host (LocalProcess pid: 989) is unresponsive.
+2026-02-19 21:56:51.890 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-19 21:56:52.165 [error] [Extension Host] (node:989) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 21:56:52.223 [error] [Extension Host] (node:989) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 21:56:53.771 [info] Extension host (LocalProcess pid: 989) is responsive.
+2026-02-19 21:56:59.153 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 21:57:08.754 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-19 21:57:09.032 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 117ms.
+2026-02-19 21:57:10.402 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 21:57:17.553 [info] [perf] Render performance baseline is 136ms
+2026-02-19 21:57:18.761 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-20 00:13:25.210 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage, join.chatSessionStore, join.chatEditingSession

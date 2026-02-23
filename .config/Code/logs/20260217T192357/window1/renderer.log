@@ -1,0 +1,104 @@
+2026-02-17 19:24:05.257 [error] Error: The editor could not be opened because the file was not found.
+    at NLe.gc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:82078)
+    at async NLe.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:81236)
+    at async nJe.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:58520)
+    at async nJe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:57080)
+    at async nJe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:56162)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:809:23355
+2026-02-17 19:24:06.261 [info] Started local extension host with pid 1228.
+2026-02-17 19:24:12.882 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 19:24:12.912 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:24:12.918 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 19:24:12.927 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:24:12.954 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:24:22.871 [error] Error: The editor could not be opened because the file was not found.
+    at NLe.gc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:82078)
+    at async NLe.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:81236)
+    at async nJe.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:58520)
+    at async nJe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:57080)
+    at async nJe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:56162)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:809:23355
+    at async o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:701:45011)
+2026-02-17 19:24:23.322 [info] Extension host (LocalProcess pid: 1228) is unresponsive.
+2026-02-17 19:24:25.213 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-17 19:24:26.806 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-17 19:24:27.625 [error] [Extension Host] (node:1228) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-17 19:24:27.633 [error] [Extension Host] (node:1228) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-17 19:24:28.388 [info] Extension host (LocalProcess pid: 1228) is responsive.
+2026-02-17 19:24:33.403 [error] Error: The editor could not be opened because the file was not found.
+    at NLe.gc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:82078)
+    at async NLe.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:81236)
+    at async nJe.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:58520)
+    at async nJe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:57080)
+    at async nJe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:56162)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:809:23355
+    at async o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:701:45011)
+2026-02-17 19:24:39.642 [info] Extension host (LocalProcess pid: 1228) is unresponsive.
+2026-02-17 19:24:39.861 [info] Extension host (LocalProcess pid: 1228) is responsive.
+2026-02-17 19:24:40.771 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-17 19:24:41.628 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-17 19:24:47.921 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-17 19:24:51.571 [error] Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2: ScanningExtension: Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2
+    at Gh.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:75166)
+2026-02-17 19:24:55.405 [error] Error: The editor could not be opened because the file was not found.
+    at NLe.gc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:82078)
+    at async NLe.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:81236)
+    at async nJe.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:58520)
+    at async nJe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:57080)
+    at async nJe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:56162)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:809:23355
+    at async o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:701:45011)
+2026-02-17 19:25:03.476 [error] Error: The editor could not be opened because the file was not found.
+    at NLe.gc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:82078)
+    at async NLe.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2723:81236)
+    at async nJe.S (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:58520)
+    at async nJe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:57080)
+    at async nJe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:697:56162)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:809:23355
+    at async o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:701:45011)
+2026-02-17 19:25:07.113 [info] [perf] Render performance baseline is 142ms
+2026-02-17 19:33:04.425 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatSessionStore, join.chatEditingSession
+2026-02-17 19:33:08.519 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-17 19:33:09.180 [info] Started local extension host with pid 1486.
+2026-02-17 19:33:11.763 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 19:33:11.792 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 19:33:11.799 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:33:11.819 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:33:11.829 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 19:33:18.873 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-17 19:33:19.323 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-17 19:33:25.769 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 19:33:27.237 [info] [perf] Render performance baseline is 101ms
+2026-02-17 19:33:27.916 [error] [Extension Host] (node:1486) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-17 19:33:27.923 [error] [Extension Host] (node:1486) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-17 19:33:27.930 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 19:33:31.401 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-17 19:33:32.405 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-17 19:33:36.181 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-17 19:33:36.182 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-17 19:34:00.996 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-17 19:36:48.802 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 19:36:49.198 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 19:36:49.238 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-17 19:36:57.451 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-17 22:02:42.316 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 22:02:42.363 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 22:02:42.365 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-17 22:02:46.246 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 22:02:47.157 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-17 22:02:49.334 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 22:03:49.374 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 22:03:54.708 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-17 22:04:01.544 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 22:52:00.355 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 22:52:01.055 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 22:52:01.239 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-17 22:52:06.957 [info] Extension host (LocalProcess pid: 1486) is unresponsive.
+2026-02-17 22:52:18.507 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-17 22:52:18.554 [info] Extension host (LocalProcess pid: 1486) is responsive.
+2026-02-17 22:52:18.563 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-17 22:52:20.392 [warning] UNRESPONSIVE extension host: 'vscode.git' took 36.65206784883804% of 25.692ms, saved PROFILE here: 'file:///tmp/exthost-c3bf9f.cpuprofile'
+2026-02-18 00:11:24.596 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage, join.chatSessionStore, join.chatEditingSession
+2026-02-18 00:11:28.015 [error] [File Watcher ('parcel')] Unexpected error stopping watcher: Unable to remove watcher: Invalid argument (path: /home/irumvaclarene25)

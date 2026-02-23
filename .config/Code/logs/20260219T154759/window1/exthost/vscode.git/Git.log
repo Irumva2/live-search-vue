@@ -1,0 +1,43 @@
+2026-02-19 15:48:40.100 [info] [main] Log level: Info
+2026-02-19 15:48:40.101 [info] [main] Validating found git in: "git"
+2026-02-19 15:48:40.101 [info] [main] Using git "2.39.5" from "git"
+2026-02-19 15:48:40.101 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-19 15:48:40.101 [info] > git rev-parse --show-toplevel [140ms]
+2026-02-19 15:48:40.101 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [188ms]
+2026-02-19 15:48:40.101 [info] [Model][openRepository] Opened repository (path): /home/irumvaclarene25/vuee
+2026-02-19 15:48:40.101 [info] [Model][openRepository] Opened repository (real path): /home/irumvaclarene25/vuee
+2026-02-19 15:48:40.101 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-19 15:48:40.101 [info] > git rev-parse --show-toplevel [2836ms]
+2026-02-19 15:48:40.101 [info] > git config --get commit.template [2889ms]
+2026-02-19 15:48:41.463 [info] > git rev-parse --show-toplevel [2230ms]
+2026-02-19 15:48:42.105 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2013ms]
+2026-02-19 15:48:42.362 [info] > git check-ignore -v -z --stdin [855ms]
+2026-02-19 15:48:42.373 [info] > git rev-parse --show-toplevel [439ms]
+2026-02-19 15:48:42.541 [info] > git rev-parse --show-toplevel [92ms]
+2026-02-19 15:48:42.565 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-19 15:48:42.898 [info] > git show --textconv :src/index.js [271ms]
+2026-02-19 15:48:42.898 [info] > git status -z -uall [93ms]
+2026-02-19 15:48:42.993 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [133ms]
+2026-02-19 15:48:43.779 [info] > git ls-files --stage -- src/index.js [1092ms]
+2026-02-19 15:48:44.057 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [371ms]
+2026-02-19 15:48:44.265 [info] > git config --get --local branch.main.vscode-merge-base [150ms]
+2026-02-19 15:48:44.266 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-19 15:48:44.326 [info] > git config --get commit.template [329ms]
+2026-02-19 15:48:44.326 [info] > git cat-file -s 69d609de045b51f7c0fa60d0b073c3c3d5445546 [407ms]
+2026-02-19 15:48:44.424 [info] > git reflog main --grep-reflog=branch: Created from *. [99ms]
+2026-02-19 15:48:45.292 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [820ms]
+2026-02-19 15:48:45.292 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-02-19 15:48:45.292 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-02-19 15:48:45.578 [info] > git merge-base refs/heads/main refs/remotes/origin/main [234ms]
+2026-02-19 15:48:45.617 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [337ms]
+2026-02-19 15:48:45.685 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 69912ef472cfc137a3932b39cc9543ce04502bb6...refs/remotes/origin/main -- [69ms]
+2026-02-19 15:48:46.122 [info] > git status -z -uall [79ms]
+2026-02-19 15:48:46.122 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [46ms]
+2026-02-19 15:48:46.159 [info] > git blame --root --incremental 69912ef472cfc137a3932b39cc9543ce04502bb6 -- src/index.js [46ms]
+2026-02-19 15:51:03.246 [info] [main] Log level: Info
+2026-02-19 15:51:03.246 [info] [main] Validating found git in: "git"
+2026-02-19 15:51:03.246 [info] [main] Using git "2.39.5" from "git"
+2026-02-19 15:51:03.246 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-19 15:51:03.246 [info] > git rev-parse --show-toplevel [1336ms]
+2026-02-19 15:51:03.356 [info] > git rev-parse --show-toplevel [17ms]
+2026-02-19 15:51:03.820 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)

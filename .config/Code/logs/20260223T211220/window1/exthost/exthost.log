@@ -1,0 +1,462 @@
+2026-02-23 21:12:32.987 [info] Extension host with pid 1273 started
+2026-02-23 21:12:32.987 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/bffd7acd977f221e0e04572cf7b9a223.
+2026-02-23 21:12:34.468 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 21:12:34.668 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 21:12:34.832 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-23 21:12:35.044 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-23 21:12:35.557 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:copilotcli'
+2026-02-23 21:12:46.008 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-23 21:12:46.105 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-23 21:12:46.674 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-23 21:12:48.296 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onCommand:typescript.tsserverRequest'
+2026-02-23 21:12:49.007 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-23 21:12:49.627 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-23 21:12:50.332 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 21:12:52.289 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-23 21:12:52.361 [error] ProxyResolver#resolveProxy DIRECT Canceled: Canceled
+	at new eU (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120021)
+	at GS.U (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:124631)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122125)
+	at Ty.resolveProxy (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:111:76517)
+	at Object.resolveProxy (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:212:23219)
+	at useProxySettings (/usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:208:16)
+	at /usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:145:13
+	at /usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:791:13
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5) 
+2026-02-23 21:12:52.443 [error] ProxyResolver#resolveProxy DIRECT Canceled: Canceled
+	at new eU (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120021)
+	at GS.U (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:124631)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122125)
+	at Ty.resolveProxy (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:111:76517)
+	at Object.resolveProxy (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:212:23219)
+	at useProxySettings (/usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:208:16)
+	at /usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:145:13
+	at /usr/share/code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:791:13
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5) 
+2026-02-23 21:12:52.772 [info] Extension host with pid 1273 exiting with code 0
+2026-02-23 21:12:57.613 [info] Extension host with pid 1453 started
+2026-02-23 21:12:57.613 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/2955e6f98fb31889bd44d5677001eb73.
+2026-02-23 21:12:57.864 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 21:12:58.014 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 21:12:58.389 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-02-23 21:12:58.405 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-23 21:12:58.652 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 21:12:59.228 [info] Eager extensions activated
+2026-02-23 21:12:59.338 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 21:12:59.362 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 21:13:03.930 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 21:13:03.966 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 21:13:04.004 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 21:13:05.664 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-02-23 21:13:06.060 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:copilotcli'
+2026-02-23 21:13:11.499 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 21:13:11.539 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-23 21:13:12.946 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-23 21:13:14.831 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2026-02-23 21:14:23.776 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-23 21:16:32.610 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-23 21:17:42.633 [error] [GitHub.copilot-chat] provider FAILED
+2026-02-23 21:17:42.633 [error] Error: An unexpected error occurred: {"type":"unknown","reason":"Response contained no choices.","requestId":"29246c2c-4040-4e20-9591-d469562e5a1f"}
+	at Id (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4182:24570)
+	at yl.mapChatFetcherErrorToNoNextEditReason (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4391:4200)
+	at yl.streamEdits (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4388:2560)
+2026-02-23 21:18:00.552 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-23 21:20:07.683 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-23 21:20:08.165 [info] Extension host with pid 1453 exiting with code 0
+2026-02-23 21:20:19.258 [info] Extension host with pid 1713 started
+2026-02-23 21:20:19.258 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/194beda4e6ac22a29b5ff719adaa0308.
+2026-02-23 21:20:19.709 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 21:20:19.916 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 21:20:21.051 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-02-23 21:20:22.156 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 21:20:22.796 [info] Eager extensions activated
+2026-02-23 21:20:22.828 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 21:20:22.838 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 21:23:34.561 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:http'
+2026-02-23 21:24:13.001 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-23 21:27:08.669 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-02-23 21:27:14.218 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 21:27:14.291 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 21:27:14.370 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 22:49:38.687 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-23 22:49:39.121 [info] Extension host with pid 1713 exiting with code 0
+2026-02-23 22:49:47.190 [info] Extension host with pid 5906 started
+2026-02-23 22:49:47.190 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/ce00ba1dccc0ca85bdcc628dab3be6b2.
+2026-02-23 22:49:47.317 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 22:49:47.519 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 22:49:48.006 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-02-23 22:49:48.323 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 22:49:48.837 [info] Eager extensions activated
+2026-02-23 22:49:48.883 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 22:49:48.898 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 22:49:53.750 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-02-23 22:49:54.435 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 22:50:03.585 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 22:50:08.883 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 22:50:08.919 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-23 22:50:09.822 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-23 22:50:10.356 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-23 22:50:14.656 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2026-02-23 22:50:43.047 [error] Error: e is not iterable
+
+TypeError: e is not iterable
+    at Tge.setItems (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:17211)
+    at lc._computeFn (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16942)
+    at lc._recompute (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:9190)
+    at lc.get (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:8524)
+    at lc.reportChanges (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:496)
+    at Sge.endUpdate (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16724)
+    at H_t (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16442)
+    at lc.recomputeInitiallyAndOnChange (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:1090)
+    at OP.init (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4224:1822)
+    at Timeout._onTimeout (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:902:12)
+    at listOnTimeout (node:internal/timers:588:17)
+    at processTimers (node:internal/timers:523:7)
+2026-02-23 22:51:07.610 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8854
+2026-02-23 22:51:27.902 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8854
+2026-02-23 22:52:27.746 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:http'
+2026-02-23 22:52:31.178 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8856
+2026-02-23 22:52:52.754 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8855
+2026-02-23 22:53:04.021 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8855
+2026-02-23 22:53:17.093 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8855
+2026-02-23 22:53:51.016 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8855
+2026-02-23 22:54:02.540 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8855
+2026-02-23 22:54:09.871 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-23 22:54:27.847 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8856
+2026-02-23 22:54:54.157 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8857
+2026-02-23 22:55:06.195 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8856
+2026-02-23 22:55:17.736 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8856
+2026-02-23 22:55:32.689 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8858
+2026-02-23 22:55:44.345 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-23 22:55:48.306 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8860
+2026-02-23 22:56:08.654 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8861
+2026-02-23 22:56:20.866 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8861
+2026-02-23 22:56:35.743 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8861
+2026-02-23 22:57:02.709 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8861
+2026-02-23 22:57:23.123 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8862
+2026-02-23 22:57:42.314 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8863
+2026-02-23 22:58:09.642 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8863
+2026-02-23 22:59:04.673 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8865
+2026-02-23 22:59:18.240 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8866
+2026-02-23 22:59:26.095 [warning] Illegal argument: TextEditor(vs.editor.ICodeEditor:2,$model7)
+2026-02-23 22:59:26.129 [warning] Illegal argument: TextEditor(vs.editor.ICodeEditor:2,$model7)
+2026-02-23 22:59:32.028 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8866
+2026-02-23 22:59:48.850 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8866
+2026-02-23 23:00:00.661 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-02-23 23:00:07.853 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8867
+2026-02-23 23:01:16.782 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-23 23:03:54.911 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8877
+2026-02-23 23:06:18.719 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8879
+2026-02-23 23:06:27.678 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-02-23 23:06:34.441 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 23:06:34.600 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 23:06:34.807 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 23:06:37.659 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8880
+2026-02-23 23:08:29.541 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:08:42.768 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:08:55.983 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8883
+2026-02-23 23:09:53.248 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:10:13.139 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:10:26.660 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:10:42.854 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8883
+2026-02-23 23:13:04.993 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8882
+2026-02-23 23:13:26.619 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8883
+2026-02-23 23:13:49.282 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8884
+2026-02-23 23:15:02.563 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8884
+2026-02-23 23:15:22.078 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8885
+2026-02-23 23:20:08.519 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at x (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:8739)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7614
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:08.539 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at b (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7728)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7474
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:08.559 [error] [vscode.typescript-language-features] provider FAILED
+2026-02-23 23:20:08.560 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at IpcIOSession.getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196403:36)
+    at getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194552:43)
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21)
+2026-02-23 23:20:08.593 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at x (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:8739)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7614
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:08.593 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at b (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7728)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7474
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:08.712 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at b (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7728)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/reactivity-analysis-plugin.js:1:7474
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:09.407 [error] [vscode.typescript-language-features] provider FAILED
+2026-02-23 23:20:09.407 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at IpcIOSession.getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196403:36)
+    at getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194552:43)
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21)
+2026-02-23 23:20:09.497 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getProjectInfoWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195662:30)
+    at IpcIOSession.getProjectInfo (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195652:17)
+    at projectInfo (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194505:43)
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21)
+2026-02-23 23:20:11.497 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at u (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:29371)
+    at l (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:29111)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:28161
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:11.513 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at u (/home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:29371)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:28801
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:11.552 [error] Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at IpcIOSession.getEncodedSemanticClassifications (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195136:36)
+    at encodedSemanticClassifications-full (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194373:43)
+    at /home/irumvaclarene25/.vscode/extensions/vue.volar-3.2.5/dist/typescript-plugin.js:1:25542
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21) typescript.tsserverRequest {"value":"vscode.typescript-language-features","_lower":"vscode.typescript-language-features"}
+2026-02-23 23:20:20.677 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8886
+2026-02-23 23:20:40.804 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8887
+2026-02-23 23:20:58.316 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8887
+2026-02-23 23:31:09.612 [warning] [Decorations] CAPPING events from decorations provider vscode.git 8887

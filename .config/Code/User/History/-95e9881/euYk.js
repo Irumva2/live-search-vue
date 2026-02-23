@@ -1,0 +1,185 @@
+let age = 20;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+}
+let number = 15;
+
+if (number > 0) {
+  console.log("The number is positive.");
+}
+let password = "mySecret123";
+
+if (password.length >= 8) {
+  console.log("Password is strong enough.");
+}
+let num = 24;
+
+if (num % 2 === 0) {
+  console.log("The number is even.");
+}
+let temperature = 35;
+
+if (temperature > 30) {
+  console.log("It's hot outside!");
+}
+let number = 17;
+
+if (number % 2 === 0) {
+  console.log("The number is even.");
+} else {
+  console.log("The number is odd.");
+}
+let age = 16;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+} else {
+  console.log("You are not eligible to vote.");
+}
+let score = 45;
+
+if (score >= 50) {
+  console.log("You passed.");
+} else {
+  console.log("You failed.");
+}
+let number = -12;
+
+if (number > 0) {
+  console.log("Positive number.");
+} else if (number < 0) {
+  console.log("Negative number.");
+} else {
+  console.log("Zero.");
+}
+let isLoggedIn = false;
+
+if (isLoggedIn) {
+  console.log("Welcome back!");
+} else {
+  console.log("Please log in.");
+}
+let score = 85;
+
+if (score >= 90) {
+  console.log("Grade: A");
+} else if (score >= 80) {
+  console.log("Grade: B");
+} else if (score >= 70) {
+  console.log("Grade: C");
+} else if (score >= 60) {
+  console.log("Grade: D");
+} else {
+  console.log("Grade: F");
+}
+let lightColor = "yellow";
+
+if (lightColor === "red") {
+  console.log("Stop");
+} else if (lightColor === "yellow") {
+  console.log("Slow down");
+} else if (lightColor === "green") {
+  console.log("Go");
+} else {
+  console.log("Invalid color");
+}
+let bmi = 22.5;
+
+if (bmi < 18.5) {
+  console.log("Underweight");
+} else if (bmi < 25) {
+  console.log("Normal");
+} else if (bmi < 30) {
+  console.log("Overweight");
+} else {
+  console.log("Obese");
+}
+let number = 0;
+
+if (number > 0) {
+  console.log("Positive");
+} else if (number < 0) {
+  console.log("Negative");
+} else {
+  console.log("Zero");
+}
+let age = 15;
+
+if (age <= 12) {
+  console.log("Child");
+} else if (age <= 19) {
+  console.log("Teenager");
+} else if (age <= 59) {
+  console.log("Adult");
+} else {
+  console.log("Senior");
+}
+let temp = 28;
+
+if (temp < 0) {
+  console.log("Freezing");
+} else if (temp <= 15) {
+  console.log("Cold");
+} else if (temp <= 25) {
+  console.log("Moderate");
+} else if (temp <= 35) {
+  console.log("Warm");
+} else {
+  console.log("Hot");
+}
+let purchaseAmount = 150;
+
+if (purchaseAmount < 50) {
+  console.log("0% discount");
+} else if (purchaseAmount < 100) {
+  console.log("5% discount");
+} else if (purchaseAmount < 200) {
+  console.log("10% discount");
+} else {
+  console.log("15% discount");
+}
+let hour = 14;
+
+if (hour >= 5 && hour <= 11) {
+  console.log("Morning");
+} else if (hour <= 16) {
+  console.log("Afternoon");
+} else if (hour <= 20) {
+  console.log("Evening");
+} else {
+  console.log("Night");
+}
+let day = 3;
+
+switch(day) {
+  case 1: console.log("Monday"); break;
+  case 2: console.log("Tuesday"); break;
+  case 3: console.log("Wednesday"); break;
+  case 4: console.log("Thursday"); break;
+  case 5: console.log("Friday"); break;
+  case 6: console.log("Saturday"); break;
+  case 7: console.log("Sunday"); break;
+  default: console.log("Invalid day");
+}
+let month = 2;
+
+switch(month) {
+  case 2:
+    console.log("28 days");
+    break;
+  case 4: case 6: case 9: case 11:
+    console.log("30 days");
+    break;
+  default:
+    console.log("31 days");
+}
+let num1 = 10, num2 = 5, operator = '*';
+
+switch(operator) {
+  case '+': console.log("Result:", num1 + num2); break;
+  case '-': console.log("Result:", num1 - num2); break;
+  case '*': console.log("Result:", num1 * num2); break;
+  case '/': console.log("Result:", num1 / num2); break;
+  default: console.log("Invalid operator");
+}

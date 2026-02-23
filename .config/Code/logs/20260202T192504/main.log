@@ -1,9 +1,0 @@
-2026-02-02 19:25:05.949 [info] update#setState idle
-2026-02-02 19:25:35.243 [info] update#setState checking for updates
-2026-02-02 19:25:37.864 [info] update#setState available for download
-2026-02-02 23:37:15.487 [warning] No ptyHost heartbeat after 6 seconds
-2026-02-02 23:53:20.539 [warning] No ptyHost heartbeat after 6 seconds
-2026-02-03 00:08:06.003 [warning] No ptyHost heartbeat after 6 seconds
-2026-02-03 00:21:50.276 [warning] No ptyHost heartbeat after 6 seconds
-2026-02-03 03:55:26.317 [warning] No ptyHost heartbeat after 6 seconds
-2026-02-03 05:50:52.387 [info] Extension host with pid 464 exited with code: 0, signal: unknown.

@@ -235,3 +235,110 @@ git int
 git init
 git push -u oridin master
 git push -u origin master
+git init
+git add .
+git commit -m "Live Searchbar using Vue Composition API"
+git branch -M main
+git remote add origin https://github.com/Irumva2/live-search-vue.git
+git remote -v
+git push -u origin main
+
+git push -u origin main
+git remote -v
+git config --global --unset credential.helper
+git config --system --unset credential.helper
+git remote set-url origin https://github.com/Irumva2/live-search-vue.git
+git remote -v
+git push -u origin main
+git config --global credential.helper store
+git push -u origin main
+https://github.com/Irumva2/live-search-vue
+git remote set-url origin https://github.com/Irumva2/live-search-vue.git
+git remote -v
+git push -u origin main
+npm init vite
+npm run dev
+npm init vite
+cmd
+npm install
+npm run dev
+npm
+npm install
+cd src
+npm install
+cd vite-project
+cd src
+npm install
+npm run dev
+npm vite
+npm help
+cd vite-project
+cd src
+npm install
+cd vite-project
+npm install
+npm init vite
+npm -v
+npm install
+clear
+npm init vite
+pwd
+npm init vite
+npm  i --force
+npm run dev
+npm install
+npm run dev
+cd src
+cd pages
+npm run dev
+cd src
+cd pages
+npm run dev
+cd src
+cd pages
+npm run dev
+npm init vite
+git--version
+Is
+cd
+ls
+git branch
+git add
+git add .
+git commit -m "
+cd vuee
+git init
+git add .
+git commit "Initial commit for vuee project"
+git commit -m
+git commit -m "Initial commit for vuee project"
+git remote add origin
+https://github.com/Irumva2/vue_hw.git
+git remote add origin 
+git remote add origin https://github.com/Irumva2/vue_hw.git
+git branch -M main
+git push -u origin main
+npm init vite 
+npm run dev
+npm nstall vue-route
+npm install vue-route
+cd src
+cd components
+npm run dev
+npm install vue-router
+cd src
+npm install vue-router
+npm uninstall vue-route
+cd src
+npm run dev
+cd components
+npm run dev
+npm create vue@latest
+npm create vue@latest
+npm run dev
+npm init vite
+npm run dev
+cd vue-homework
+npm run dev
+npm install vue-router@4
+npm run dev

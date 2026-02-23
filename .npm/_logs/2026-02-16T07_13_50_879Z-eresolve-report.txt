@@ -1,0 +1,18 @@
+'Log files:
+/home/irumvaclarene25/.npm/_logs/2026-02-16T07_13_50_879Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: route@0.0.0
+Found: vite@undefined
+node_modules/vite
+  dev vite@"^7.2.4" from the root project
+
+Could not resolve dependency:
+peer vite@"^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0" from @vitejs/plugin-vue@6.0.4
+node_modules/@vitejs/plugin-vue
+  dev @vitejs/plugin-vue@"^6.0.1" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

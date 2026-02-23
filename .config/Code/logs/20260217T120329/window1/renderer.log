@@ -1,0 +1,20 @@
+2026-02-17 12:03:36.351 [info] Started local extension host with pid 484.
+2026-02-17 12:03:48.222 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 12:03:48.243 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-17 12:03:48.251 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 12:03:48.271 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 12:03:48.302 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-17 12:03:48.496 [info] Extension host (LocalProcess pid: 484) is unresponsive.
+2026-02-17 12:03:51.516 [error] [Extension Host] (node:484) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-17 12:03:51.540 [error] [Extension Host] (node:484) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-17 12:03:51.992 [info] Extension host (LocalProcess pid: 484) is responsive.
+2026-02-17 12:03:52.310 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-17 12:03:53.177 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-17 12:03:56.467 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-17 12:03:58.837 [info] [perf] Render performance baseline is 194ms
+2026-02-17 12:03:59.162 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-17 12:04:24.185 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-17 12:04:29.874 [error] Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2: ScanningExtension: Cannot read the extension from /home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2
+    at Gh.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:75166)
+2026-02-17 16:20:53.639 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatSessionStore, join.chatEditingSession

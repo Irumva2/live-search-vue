@@ -1,0 +1,5 @@
+2026-02-19 15:48:00.882 [info] update#setState idle
+2026-02-19 15:48:30.152 [info] update#setState checking for updates
+2026-02-19 15:48:31.106 [info] update#setState available for download
+2026-02-19 15:50:41.207 [info] Extension host with pid 453 exited with code: 0, signal: unknown.
+2026-02-19 16:07:52.388 [info] Extension host with pid 964 exited with code: 0, signal: unknown.

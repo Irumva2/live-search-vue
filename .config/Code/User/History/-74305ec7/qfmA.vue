@@ -1,0 +1,3 @@
+<template>
+  <cent</center>
+</template>

@@ -1,0 +1,7 @@
+2026-02-23 08:23:15.966 [info] update#setState idle
+2026-02-23 08:23:45.208 [info] update#setState checking for updates
+2026-02-23 08:23:46.051 [info] update#setState available for download
+2026-02-23 08:25:06.572 [info] Extension host with pid 427 exited with code: 0, signal: unknown.
+2026-02-23 08:38:58.511 [warning] No ptyHost heartbeat after 6 seconds
+2026-02-23 08:51:15.691 [warning] No ptyHost heartbeat after 6 seconds
+2026-02-23 10:09:16.006 [info] Extension host with pid 938 exited with code: 0, signal: unknown.

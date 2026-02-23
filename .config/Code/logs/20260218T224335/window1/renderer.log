@@ -1,0 +1,20 @@
+2026-02-18 22:43:39.570 [warning] Creation of workbench contribution 'workbench.contrib.notebookChatContribution' took 45ms.
+2026-02-18 22:43:42.665 [info] Started local extension host with pid 1538.
+2026-02-18 22:44:11.037 [info] Extension host (LocalProcess pid: 1538) is unresponsive.
+2026-02-18 22:44:11.706 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-18 22:44:12.066 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-18 22:44:12.150 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-18 22:44:12.582 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-18 22:44:12.601 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-18 22:44:24.634 [error] [Extension Host] (node:1538) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-18 22:44:24.650 [error] [Extension Host] (node:1538) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-18 22:44:26.641 [info] Extension host (LocalProcess pid: 1538) is responsive.
+2026-02-18 22:44:28.174 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-18 22:44:30.486 [info] Auto updating outdated extensions. github.copilot-chat
+2026-02-18 22:44:32.960 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-18 22:44:38.549 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-18 22:44:40.110 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 144ms.
+2026-02-18 22:44:41.055 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-18 22:44:48.884 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-18 22:44:50.228 [info] [perf] Render performance baseline is 378ms

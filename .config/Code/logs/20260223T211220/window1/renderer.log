@@ -1,0 +1,352 @@
+2026-02-23 21:12:24.209 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 32ms.
+2026-02-23 21:12:27.120 [info] Started local extension host with pid 1273.
+2026-02-23 21:12:40.769 [info] Extension host (LocalProcess pid: 1273) is unresponsive.
+2026-02-23 21:12:41.897 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:12:41.901 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:12:41.904 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:12:42.088 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:12:42.140 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:12:45.077 [error] [Extension Host] (node:1273) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 21:12:45.174 [error] [Extension Host] (node:1273) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 21:12:45.175 [info] Extension host (LocalProcess pid: 1273) is responsive.
+2026-02-23 21:12:49.211 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 21:12:49.965 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 346ms.
+2026-02-23 21:12:51.452 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-23 21:12:51.453 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-23 21:12:51.454 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-02-23 21:12:54.201 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-23 21:12:55.188 [info] Started local extension host with pid 1453.
+2026-02-23 21:12:59.767 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:12:59.775 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:12:59.779 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:12:59.783 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:12:59.787 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:13:00.542 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 21:13:00.919 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 21:13:03.824 [info] [perf] Render performance baseline is 72ms
+2026-02-23 21:13:05.820 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-23 21:13:09.681 [info] Extension host (LocalProcess pid: 1453) is unresponsive.
+2026-02-23 21:13:11.224 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 21:13:11.248 [error] [Extension Host] (node:1453) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 21:13:11.259 [error] [Extension Host] (node:1453) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 21:13:11.268 [info] Extension host (LocalProcess pid: 1453) is responsive.
+2026-02-23 21:13:11.278 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 21:13:11.530 [warning] UNRESPONSIVE extension host: 'github.copilot-chat' took 21.697849303121554% of 13.186ms, saved PROFILE here: 'file:///tmp/exthost-1ff9f4.cpuprofile'
+2026-02-23 21:13:14.930 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-23 21:13:16.758 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-23 21:13:16.764 [warning] No extension contribution found for chat session type: copilot-cloud-agent
+2026-02-23 21:17:42.621 [error] [Extension Host] Error: An unexpected error occurred: {"type":"unknown","reason":"Response contained no choices.","requestId":"29246c2c-4040-4e20-9591-d469562e5a1f"}
+	at Id (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4182:24570)
+	at yl.mapChatFetcherErrorToNoNextEditReason (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4391:4200)
+	at yl.streamEdits (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4388:2560)
+2026-02-23 21:17:42.660 [error] An unexpected error occurred: {"type":"unknown","reason":"Response contained no choices.","requestId":"29246c2c-4040-4e20-9591-d469562e5a1f"}: Error: An unexpected error occurred: {"type":"unknown","reason":"Response contained no choices.","requestId":"29246c2c-4040-4e20-9591-d469562e5a1f"}
+	at Id (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4182:24570)
+	at yl.mapChatFetcherErrorToNoNextEditReason (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4391:4200)
+	at yl.streamEdits (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4388:2560)
+2026-02-23 21:19:39.188 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 21:19:39.198 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 21:19:39.211 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 21:19:39.216 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 21:19:39.896 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/jsconfig.json for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/jsconfig.json')
+2026-02-23 21:19:39.901 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/vite.config.js for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/vite.config.js')
+2026-02-23 21:19:39.908 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/HelloWorld.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/HelloWorld.vue')
+2026-02-23 21:19:39.919 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/TheWelcome.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/TheWelcome.vue')
+2026-02-23 21:19:39.919 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/WelcomeItem.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/WelcomeItem.vue')
+2026-02-23 21:19:39.923 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/icons/IconCommunity.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/icons/IconCommunity.vue')
+2026-02-23 21:19:39.928 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/icons/IconDocumentation.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/icons/IconDocumentation.vue')
+2026-02-23 21:19:39.928 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/icons/IconEcosystem.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/icons/IconEcosystem.vue')
+2026-02-23 21:19:39.943 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/icons/IconTooling.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/icons/IconTooling.vue')
+2026-02-23 21:19:39.950 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/components/icons/IconSupport.vue for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/components/icons/IconSupport.vue')
+2026-02-23 21:19:39.951 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/package.json for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/package.json')
+2026-02-23 21:19:39.955 [error] [File Watcher (node.js)] Failed to watch /home/irumvaclarene25/vue-router-homework/src/assets/main.css for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/irumvaclarene25/vue-router-homework/src/assets/main.css')
+2026-02-23 21:20:08.596 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatSessionStore, join.chatEditingSession
+2026-02-23 21:20:14.379 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 26ms.
+2026-02-23 21:20:14.979 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-23 21:20:15.760 [info] Started local extension host with pid 1713.
+2026-02-23 21:20:22.322 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:20:22.336 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 21:20:22.337 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:20:22.367 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:20:22.368 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 21:20:24.953 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 21:20:25.655 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 21:20:28.924 [info] [perf] Render performance baseline is 132ms
+2026-02-23 21:20:29.213 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-23 22:48:31.287 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 22:48:31.310 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-02-23 22:49:42.825 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-02-23 22:49:43.538 [info] Started local extension host with pid 5906.
+2026-02-23 22:49:48.787 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 22:49:48.800 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 22:49:48.807 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 22:49:48.814 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 22:49:48.828 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 22:49:49.315 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 22:49:51.650 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 22:49:58.045 [info] [perf] Render performance baseline is 88ms
+2026-02-23 22:49:58.119 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:49:59.706 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:50:06.180 [warning] UNRESPONSIVE extension host: 'github.copilot' took 57.029370935777756% of 3404.877ms, saved PROFILE here: 'file:///tmp/exthost-6097ea.cpuprofile'
+2026-02-23 22:50:08.884 [error] [Extension Host] (node:5906) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 22:50:08.892 [error] [Extension Host] (node:5906) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 22:50:09.186 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:50:12.133 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-23 22:50:14.814 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-23 22:50:43.123 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-23 22:51:10.277 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:51:12.324 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:51:18.659 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:51:19.296 [warning] UNRESPONSIVE extension host: 'vscode.git' took 32.69401978337523% of 1659.145ms, saved PROFILE here: 'file:///tmp/exthost-af63de.cpuprofile'
+2026-02-23 22:51:30.965 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:51:33.564 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:51:39.378 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:51:39.381 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:51:40.122 [warning] UNRESPONSIVE extension host: 'vscode.git' took 29.561842178268936% of 1715.602ms, saved PROFILE here: 'file:///tmp/exthost-bc26df.cpuprofile'
+2026-02-23 22:52:33.896 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:52:35.582 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:52:42.548 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:52:42.816 [warning] UNRESPONSIVE extension host: 'vscode.git' took 34.60432705331191% of 1796.076ms, saved PROFILE here: 'file:///tmp/exthost-387c94.cpuprofile'
+2026-02-23 22:53:07.200 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:53:08.769 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:53:10.042 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:53:10.045 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:53:20.019 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:53:21.447 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:53:22.949 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:53:22.961 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:53:53.955 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:53:55.351 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:53:57.342 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:53:57.346 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:54:05.593 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:54:06.556 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:54:06.559 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:54:07.453 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:54:30.439 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:54:33.919 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:54:40.285 [warning] UNRESPONSIVE extension host: 'vscode.git' took 35.62764474954559% of 1789.381ms, saved PROFILE here: 'file:///tmp/exthost-9295de.cpuprofile'
+2026-02-23 22:54:45.174 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:54:57.101 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:54:58.426 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:55:00.337 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:55:00.351 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:55:09.053 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:55:10.264 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:55:11.064 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:55:11.067 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:55:20.742 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:55:22.128 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:55:24.077 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:55:24.084 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:55:35.612 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:55:36.840 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:55:38.750 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:55:38.750 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:55:51.880 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:55:53.497 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:55:59.644 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:56:00.030 [warning] UNRESPONSIVE extension host: 'vscode.git' took 38.32002349768084% of 1921.735ms, saved PROFILE here: 'file:///tmp/exthost-8960a6.cpuprofile'
+2026-02-23 22:56:11.583 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:56:13.119 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:56:14.275 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:56:14.277 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:56:24.118 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:56:25.490 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:56:26.380 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:56:26.383 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:56:38.603 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:56:40.018 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:56:42.549 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:56:42.558 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:57:05.874 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:57:08.559 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:57:10.014 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:57:10.018 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:57:14.610 [warning] UNRESPONSIVE extension host: 'vscode.git' took 22.79261322301067% of 354.029ms, saved PROFILE here: 'file:///tmp/exthost-77cff2.cpuprofile'
+2026-02-23 22:57:26.024 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:57:27.593 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:57:29.024 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:57:29.029 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:57:45.028 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:57:46.751 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:57:49.731 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:57:49.734 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:58:12.547 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:58:13.186 [error] Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:566:11811
+2026-02-23 22:58:14.708 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:58:21.924 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:58:21.924 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:58:22.671 [warning] UNRESPONSIVE extension host: 'vscode.git' took 25.182329881107517% of 1820.931ms, saved PROFILE here: 'file:///tmp/exthost-cb8753.cpuprofile'
+2026-02-23 22:59:07.610 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:59:09.015 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:59:09.832 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:59:09.847 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:59:21.098 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:59:22.729 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:59:25.221 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:59:25.226 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:59:35.017 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:59:37.917 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:59:40.659 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:59:40.665 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 22:59:41.715 [warning] UNRESPONSIVE extension host: 'vscode.git' took 23.670998655637757% of 678.421ms, saved PROFILE here: 'file:///tmp/exthost-44be9f.cpuprofile'
+2026-02-23 22:59:51.704 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 22:59:54.576 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 22:59:58.758 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 22:59:58.762 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:00:10.904 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:00:13.277 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:00:17.877 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:00:17.880 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:00:18.272 [warning] UNRESPONSIVE extension host: 'vscode.git' took 35.99051705898628% of 1658.542ms, saved PROFILE here: 'file:///tmp/exthost-5b314d.cpuprofile'
+2026-02-23 23:03:57.632 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:03:59.232 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:04:03.602 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:04:03.608 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:04:04.005 [warning] UNRESPONSIVE extension host: 'vscode.git' took 20.648650768461874% of 905.63ms, saved PROFILE here: 'file:///tmp/exthost-ef25b2.cpuprofile'
+2026-02-23 23:05:06.836 [error] [Extension Host] [AsyncCompletionManager] [8914ffb9-604c-45d0-bc5b-b3ccee368c7b] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:486:10)
+    at abortSignal (node:internal/abort_controller:457:3)
+    at AbortController.abort (node:internal/abort_controller:505:5)
+    at /home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/networking.ts:105:19
+    at Xue.invoke (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at Tq.cancel (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at tde.cancel (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Fc.cancelRequest (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Fc.getFirstMatchingRequest (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/ghostText.ts:955:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2026-02-23 23:06:22.423 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:06:24.173 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:06:27.167 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:06:27.168 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:06:41.347 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:06:42.813 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:06:45.659 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:06:45.662 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:08:32.482 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:08:34.040 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:08:36.881 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:08:36.885 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:08:45.754 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:08:47.481 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:08:49.386 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:08:49.393 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:08:58.842 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:09:01.327 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:09:07.039 [warning] UNRESPONSIVE extension host: 'vscode.git' took 44.54713283255443% of 2349.557ms, saved PROFILE here: 'file:///tmp/exthost-1f20e6.cpuprofile'
+2026-02-23 23:09:12.529 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:09:56.097 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:09:57.662 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:10:00.159 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:10:00.167 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:10:00.612 [warning] UNRESPONSIVE extension host: 'vscode.git' took 32.72199533575769% of 864.45ms, saved PROFILE here: 'file:///tmp/exthost-c436ad.cpuprofile'
+2026-02-23 23:10:16.043 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:10:17.754 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:10:19.915 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:10:19.916 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:10:29.582 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:10:31.725 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:10:34.984 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:10:34.986 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:10:45.780 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:10:47.155 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:10:49.058 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:10:49.065 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:13:07.859 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:13:10.323 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:13:12.635 [error] Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:566:11811
+2026-02-23 23:13:16.220 [warning] UNRESPONSIVE extension host: 'vscode.git' took 45.80082499979131% of 2304.365ms, saved PROFILE here: 'file:///tmp/exthost-209896.cpuprofile'
+2026-02-23 23:13:17.863 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:13:29.507 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:13:31.129 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:13:32.948 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:13:32.953 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:13:50.713 [error] Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:566:11811
+2026-02-23 23:13:52.100 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:13:54.387 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:13:59.771 [warning] UNRESPONSIVE extension host: 'vscode.git' took 44.1722293762848% of 2217.991ms, saved PROFILE here: 'file:///tmp/exthost-166c24.cpuprofile'
+2026-02-23 23:14:02.218 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:15:05.669 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:15:07.712 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:15:11.771 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:15:11.774 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:15:14.856 [warning] UNRESPONSIVE extension host: 'vscode.git' took 22.632410717103856% of 924.995ms, saved PROFILE here: 'file:///tmp/exthost-c8feee.cpuprofile'
+2026-02-23 23:15:25.003 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:15:26.621 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:15:28.438 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:15:28.441 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:20:10.148 [error] <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at IpcIOSession.getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196403:36)
+    at getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194552:43)
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21): Error: <semantic> TypeScript Server Error (5.9.3)
+No Project.
+Error: No Project.
+    at Object.ThrowNoProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186170:11)
+    at ScriptInfo.getDefaultProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:186874:23)
+    at _ProjectService.doEnsureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190365:36)
+    at _ProjectService.ensureDefaultProjectForFile (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:190360:103)
+    at IpcIOSession.getFileAndProjectWorker (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195891:77)
+    at IpcIOSession.getFileAndProject (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:195877:17)
+    at IpcIOSession.getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196403:36)
+    at getApplicableRefactors (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:194552:43)
+    at /usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196832:15
+    at IpcIOSession.executeWithRequestId (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196821:14)
+    at IpcIOSession.executeCommand (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196830:29)
+    at IpcIOSession.onMessage (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/typescript.js:196878:68)
+    at process.<anonymous> (/usr/share/code/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:519:14)
+    at process.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+    at n.create (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:357699)
+    at y.dispatchResponse (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:30924)
+    at y.dispatchMessage (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:29365)
+    at ChildProcess.<anonymous> (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:2:28650)
+    at ChildProcess.emit (node:events:519:28)
+    at emit (node:internal/child_process:949:14)
+    at processTicksAndRejections (node:internal/process/task_queues:91:21)
+2026-02-23 23:20:10.521 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-23 23:20:23.306 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:20:24.855 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:20:28.008 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:20:28.009 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:20:43.741 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:20:45.279 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:20:49.100 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:20:49.103 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:21:01.277 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:21:04.143 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:21:08.493 [info] Extension host (LocalProcess pid: 5906) is responsive.
+2026-02-23 23:21:08.495 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-02-23 23:21:09.132 [warning] UNRESPONSIVE extension host: 'vscode.git' took 28.777415010313256% of 1254.255ms, saved PROFILE here: 'file:///tmp/exthost-892b43.cpuprofile'
+2026-02-23 23:31:10.887 [info] Extension host (LocalProcess pid: 5906) is unresponsive.
+2026-02-23 23:31:15.196 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-02-23 23:31:20.979 [warning] UNRESPONSIVE extension host: 'vscode.git' took 54.32004446027833% of 2733.823ms, saved PROFILE here: 'file:///tmp/exthost-abe6a7.cpuprofile'
+2026-02-23 23:31:25.807 [info] Extension host (LocalProcess pid: 5906) is responsive.

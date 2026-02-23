@@ -1,0 +1,28 @@
+2026-02-23 10:09:28.210 [info] Started local extension host with pid 17543.
+2026-02-23 10:09:37.848 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 10:09:37.951 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.35.3]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.107.0-20251119.
+2026-02-23 10:09:38.125 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.0]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 10:09:38.126 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.1]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 10:09:38.137 [error] [/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.36.2]: Extension is not compatible with Code 1.106.0. Extension requires: ^1.108.0.
+2026-02-23 10:09:39.123 [info] Extension host (LocalProcess pid: 17543) is unresponsive.
+2026-02-23 10:09:40.227 [error] [Extension Host] (node:17543) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 10:09:40.391 [error] [Extension Host] (node:17543) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 10:09:40.397 [info] Extension host (LocalProcess pid: 17543) is responsive.
+2026-02-23 10:09:45.427 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 10:09:51.573 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 10:09:52.783 [error] chatParticipant must be declared in package.json: claude-code
+2026-02-23 10:10:00.693 [warning] Creation of workbench contribution 'workbench.contrib.configurationMigration' took 107ms.
+2026-02-23 10:10:01.441 [error] Failed to fetch MCP registry providers Server returned 404
+2026-02-23 10:10:04.542 [info] [perf] Render performance baseline is 279ms
+2026-02-23 10:16:41.323 [error] Cancelled: Canceled: Canceled
+    at aQe.L (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:35089)
+    at async aQe.K (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:33813)
+    at async aQe.C (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:24533)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:23898
+    at async Promise.all (index 0)
+    at async aQe.B (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:23852)
+    at async aQe.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1353:22509)
+    at async Vut.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2493:15152)
+    at async wQs.Rc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2489:17026)
+    at async wQs.$c (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2489:19670)

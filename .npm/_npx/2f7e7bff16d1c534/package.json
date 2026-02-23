@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "create-vue": "^3.21.1"
+  },
+  "_npx": {
+    "packages": [
+      "create-vue@latest"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+2026-02-19 15:48:35.674 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-19 15:48:35.675 [error] Copilot extension not found
+2026-02-19 15:48:35.675 [warning] Copilot API is undefined, unable to register context provider.
+2026-02-19 15:48:35.675 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-19 15:48:35.675 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-19 15:48:35.675 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-19 15:48:42.491 [info] Using the Electron fetcher.
+2026-02-19 15:48:44.404 [info] Logged in as Irumva2
+2026-02-19 15:48:46.960 [info] Got Copilot token for Irumva2
+2026-02-19 15:48:46.960 [info] Copilot Chat: 0.33.5, VS Code: 1.106.0
+2026-02-19 15:48:46.998 [info] activationBlocker from 'languageModelAccess' took for 13631ms
+2026-02-19 15:48:47.367 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2026-02-19 15:48:47.367 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-19 15:48:47.515 [info] Registering default platform agent...
+2026-02-19 15:48:47.520 [info] [code-referencing] Public code references are enabled.
+2026-02-19 15:48:47.520 [info] activationBlocker from 'conversationFeature' took for 14198ms
+2026-02-19 15:48:47.987 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-19 15:48:51.903 [info] Fetched model metadata in 4556ms b7b21cb1-1aaa-4e28-9f40-079987594591
+2026-02-19 15:49:03.089 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-19 15:49:03.093 [info] ccreq:bcb12445.copilotmd | markdown
+2026-02-19 15:51:00.763 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-19 15:51:00.763 [error] Copilot extension not found
+2026-02-19 15:51:00.763 [warning] Copilot API is undefined, unable to register context provider.
+2026-02-19 15:51:01.161 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-19 15:51:01.161 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-19 15:51:01.161 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-19 15:51:04.145 [info] Using the Electron fetcher.
+2026-02-19 15:51:06.448 [info] Logged in as Irumva2
+2026-02-19 15:51:08.880 [info] Got Copilot token for Irumva2
+2026-02-19 15:51:08.881 [info] Copilot Chat: 0.33.5, VS Code: 1.106.0
+2026-02-19 15:51:08.923 [info] activationBlocker from 'languageModelAccess' took for 10150ms
+2026-02-19 15:51:09.204 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2026-02-19 15:51:09.204 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-19 15:51:09.238 [info] Registering default platform agent...
+2026-02-19 15:51:09.240 [info] [code-referencing] Public code references are enabled.
+2026-02-19 15:51:09.240 [info] activationBlocker from 'conversationFeature' took for 10574ms
+2026-02-19 15:51:09.729 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-19 15:51:12.594 [info] Fetched model metadata in 3393ms 2a5f5c5b-2c1f-4435-ad26-c2867056f4ed
+2026-02-19 15:51:14.926 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-19 15:51:14.929 [info] ccreq:c2ce4ebe.copilotmd | markdown

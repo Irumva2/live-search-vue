@@ -1,0 +1,76 @@
+2026-02-23 22:50:16.542 [info] [certificates] Removed 4 expired certificates
+2026-02-23 22:50:31.466 [info] [fetcher] Using Helix fetcher.
+2026-02-23 22:50:31.466 [info] [code-referencing] Public code references are enabled.
+2026-02-23 22:50:36.439 [info] [fetcher] Using Helix fetcher.
+2026-02-23 22:57:11.591 [warning] [relatedFiles] unknown language vue
+2026-02-23 22:57:16.288 [info] [fetchCompletions] Request c12a5766-55e0-4a59-ba7b-b4315fa9f800 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 3292.5081190000055ms
+2026-02-23 22:57:16.373 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 22:57:32.080 [info] [fetchCompletions] Request 2bad5cbb-4709-4f25-bd90-9c0150e4808a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 304.2917959999759ms
+2026-02-23 22:57:32.271 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 22:58:21.219 [info] [fetchCompletions] Request 47c5e53a-76df-43e8-a360-21cdbc91fbb5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 445.3698849999928ms
+2026-02-23 22:58:21.236 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 22:58:47.403 [info] [fetchCompletions] Request 159d2915-d2bc-4bf1-973c-dc86541d1272 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 341.0779929999262ms
+2026-02-23 22:58:47.440 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:00:43.179 [warning] [relatedFiles] unknown language css
+2026-02-23 23:00:45.625 [info] [fetchCompletions] Request 5157a697-39a3-403d-bb1c-b7380677bad2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 323.2136429999955ms
+2026-02-23 23:00:45.675 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:35.737 [info] [fetchCompletions] Request deec141e-6cc3-4d1b-92a7-968fb3e65a1f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 360.4966659999918ms
+2026-02-23 23:01:35.777 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:36.224 [info] [fetchCompletions] Request 41687720-5903-478b-8dcc-51fcd62e518f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 325.1637370000826ms
+2026-02-23 23:01:36.285 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:36.886 [info] [fetchCompletions] Request 62d57c11-5ec0-49a8-b11d-e23fb4534af1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 428.44885899999645ms
+2026-02-23 23:01:36.908 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:37.559 [info] [fetchCompletions] Request 9e1a67fa-fb26-47d3-89a8-bd94368461cf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 301.28328600001987ms
+2026-02-23 23:01:38.252 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:39.272 [info] [fetchCompletions] Request cb8bb460-bc16-453a-bbe2-d9ab19e41ce8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 378.06429100001696ms
+2026-02-23 23:01:39.362 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:01:50.451 [info] [fetchCompletions] Request 32b688a7-0558-4a2b-8487-29d23d9d6de3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 291.7402070000535ms
+2026-02-23 23:01:50.522 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:02:38.466 [info] [fetchCompletions] Request 75328260-ec64-42c4-8d88-eaa0d3a059a7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 388.75338399992324ms
+2026-02-23 23:02:38.487 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:03:17.624 [info] [fetchCompletions] Request 67ec5712-b796-43c1-aa14-0a8c03adcf1d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 334.68190600001253ms
+2026-02-23 23:03:17.702 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:03:47.073 [info] [fetchCompletions] Request 55342936-bee8-434a-8972-cc6acec2ffe7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 452.9383379999781ms
+2026-02-23 23:03:47.135 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:04:59.006 [info] [fetchCompletions] Request 32908e1b-4356-43b9-92e2-b85b268cdcc2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 300.0777529999614ms
+2026-02-23 23:04:59.021 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:01.194 [info] [fetchCompletions] Request b6000726-e0cc-4048-b4bb-ce9af7076e79 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 304.61967599997297ms
+2026-02-23 23:05:01.221 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:04.109 [info] [fetchCompletions] Request 2c35fcd3-f048-463a-97b3-c2a4ac716364 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 465.40929300000425ms
+2026-02-23 23:05:04.113 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:06.571 [info] [fetchCompletions] Request 8914ffb9-604c-45d0-bc5b-b3ccee368c7b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.3946110000834ms
+2026-02-23 23:05:06.579 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:06.814 [error] [AsyncCompletionManager] [8914ffb9-604c-45d0-bc5b-b3ccee368c7b] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:486:10)
+    at abortSignal (node:internal/abort_controller:457:3)
+    at AbortController.abort (node:internal/abort_controller:505:5)
+    at /home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/networking.ts:105:19
+    at Xue.invoke (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at Tq.cancel (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at tde.cancel (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Fc.cancelRequest (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Fc.getFirstMatchingRequest (/home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/irumvaclarene25/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/ghostText.ts:955:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2026-02-23 23:05:07.876 [info] [fetchCompletions] Request 7c7821ef-bcc0-4999-8f45-480fac1ebc40 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1027.1648470000364ms
+2026-02-23 23:05:07.884 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:08.732 [info] [fetchCompletions] Request 837ea26e-e455-4da2-b72d-81d2e7e086af at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 344.91419399995357ms
+2026-02-23 23:05:08.776 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:23.749 [info] [fetchCompletions] Request 052074f9-8ab4-457c-b27e-651a63363c4e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 379.369217999978ms
+2026-02-23 23:05:23.814 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:24.446 [info] [fetchCompletions] Request 56b3bf70-6443-4a1d-9eb3-531000c8981b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 458.8173689999385ms
+2026-02-23 23:05:24.545 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:05:25.314 [info] [fetchCompletions] Request 5186a097-ed39-444d-8e77-255d2e63bc86 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 384.98871599999256ms
+2026-02-23 23:05:25.608 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:06:13.438 [info] [fetchCompletions] Request aa8792ee-aa7d-4cd9-8735-3d356a1e779a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 731.5857049999759ms
+2026-02-23 23:06:13.461 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:13:19.646 [info] [fetchCompletions] Request dc5235fb-e152-44ac-96fb-be6f8ca6f5aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1471.7761369999498ms
+2026-02-23 23:13:19.666 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-02-23 23:13:48.545 [info] [fetchCompletions] Request 5e2314f6-d190-4fa5-92a4-0d3c27ee2e1c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 452.878452999983ms
+2026-02-23 23:13:48.567 [info] [streamChoices] solution 0 returned. finish reason: [stop]

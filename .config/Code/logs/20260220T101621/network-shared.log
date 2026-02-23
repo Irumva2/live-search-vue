@@ -1,0 +1,2 @@
+2026-02-20 10:22:04.757 [error] #12: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED
+2026-02-20 10:32:42.838 [error] #13: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED

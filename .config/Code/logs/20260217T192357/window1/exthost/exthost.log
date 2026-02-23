@@ -1,0 +1,151 @@
+2026-02-17 19:24:15.942 [info] Extension host with pid 1228 started
+2026-02-17 19:24:15.943 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/8450493ce07ec646849974aa0963f284.
+2026-02-17 19:24:18.696 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-17 19:24:19.167 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-17 19:24:19.371 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-17 19:24:19.838 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2026-02-17 19:24:27.537 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-17 19:24:27.831 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-17 19:24:28.357 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-17 19:24:28.392 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-17 19:24:32.648 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:24:32.675 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:24:32.861 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:24:32.986 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-17 19:24:33.981 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-17 19:24:34.018 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-17 19:24:35.327 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-17 19:24:45.927 [info] Eager extensions activated
+2026-02-17 19:24:46.407 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2026-02-17 19:24:55.205 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:24:55.304 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:24:55.511 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:25:05.750 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-02-17 19:33:03.487 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-17 19:33:03.768 [info] Extension host with pid 1228 exiting with code 0
+2026-02-17 19:33:13.345 [info] Extension host with pid 1486 started
+2026-02-17 19:33:13.345 [info] Skipping acquiring lock for /home/irumvaclarene25/.config/Code/User/workspaceStorage/5e43208c6a79004febe67bc455799b91.
+2026-02-17 19:33:14.175 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-17 19:33:14.441 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-17 19:33:15.310 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-02-17 19:33:15.640 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-17 19:33:16.219 [info] Eager extensions activated
+2026-02-17 19:33:16.314 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:33:16.332 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:33:21.395 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-02-17 19:33:21.666 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:copilotcli'
+2026-02-17 19:33:28.117 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-02-17 19:33:28.136 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-17 19:33:28.791 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-17 19:33:29.478 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-17 19:33:31.594 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2026-02-17 19:34:00.849 [error] Error: e is not iterable
+
+TypeError: e is not iterable
+	at Tge.setItems (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:17211)
+	at lc._computeFn (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16942)
+	at lc._recompute (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:9190)
+	at lc.get (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:8524)
+	at lc.reportChanges (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:496)
+	at Sge.endUpdate (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16724)
+	at H_t (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:16442)
+	at lc.recomputeInitiallyAndOnChange (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:939:1090)
+	at OP.init (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:4224:1822)
+	at Timeout._onTimeout (/home/irumvaclarene25/.vscode/extensions/github.copilot-chat-0.33.5/dist/extension.js:902:12)
+	at listOnTimeout (node:internal/timers:588:17)
+	at process.processTimers (node:internal/timers:523:7)
+2026-02-17 19:34:02.687 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2509
+2026-02-17 19:34:06.982 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2510
+2026-02-17 19:35:27.863 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:35:31.496 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:http'
+2026-02-17 19:35:38.264 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:35:45.221 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:35:50.662 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:35:56.170 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:01.567 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:07.329 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:12.767 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:18.198 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:23.602 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2513
+2026-02-17 19:36:28.667 [info] ExtensionService#_doActivateExtension Wscats.vue, startup: false, activationEvent: 'onLanguage:vue'
+2026-02-17 19:36:31.386 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:36:33.833 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onCommand:typescript.tsserverRequest'
+2026-02-17 19:36:38.303 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:36:45.772 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:36:58.830 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:37:04.271 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:37:09.732 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:15.309 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:20.744 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:26.555 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:32.009 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:37.476 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:42.949 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:48.402 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:53.836 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2514
+2026-02-17 19:37:59.259 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:38:04.888 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:07.463 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:12.954 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:18.431 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:23.881 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:29.363 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:34.830 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:40.249 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:46.377 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:51.988 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:39:57.510 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:02.971 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:08.382 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:13.839 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:19.266 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:24.694 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:30.166 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:40:35.747 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:06.458 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:08.692 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-02-17 19:41:12.297 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:17.721 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:23.691 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:29.606 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:36.738 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2515
+2026-02-17 19:41:39.353 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-02-17 19:41:42.581 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:41:48.284 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:41:55.221 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:01.019 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:34.295 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:36.973 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:42:37.082 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:42:37.176 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:42:37.673 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-02-17 19:42:40.519 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:46.166 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:51.632 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:42:57.376 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 19:43:02.861 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 21:15:20.600 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2516
+2026-02-17 21:15:33.412 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 21:15:39.695 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 21:15:45.497 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 21:15:51.595 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 21:18:42.710 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 21:18:51.751 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2519
+2026-02-17 22:02:30.336 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2521
+2026-02-17 22:02:41.325 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2520
+2026-02-17 22:02:52.420 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2520
+2026-02-17 22:02:58.493 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:04.455 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:10.548 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:16.552 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:22.674 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:29.068 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:35.045 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:03:46.563 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:28:37.502 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:51:47.329 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2517
+2026-02-17 22:52:37.333 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1999
+2026-02-18 00:11:20.348 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-18 00:11:23.489 [info] Extension host with pid 1486 exiting with code 0

@@ -1,8 +1,6 @@
 <template>
-  <LiveSearch />
+  <center>
+  <button class="btn btn-success">Start button</button>
+  <button class="btn btn-danger">Stop button</button>
+  </center>
 </template>
-
-<script setup>
-import LiveSearch from './components/LiveSearch.vue'
-</script>
-

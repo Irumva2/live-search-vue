@@ -1,0 +1,32 @@
+let age = 20;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+}
+let number = 15;
+
+if (number > 0) {
+  console.log("The number is positive.");
+}
+let password = "mySecret123";
+
+if (password.length >= 8) {
+  console.log("Password is strong enough.");
+}
+let num = 24;
+
+if (num % 2 === 0) {
+  console.log("The number is even.");
+}
+let temperature = 35;
+
+if (temperature > 30) {
+  console.log("It's hot outside!");
+}
+let number = 17;
+
+if (number % 2 === 0) {
+  console.log("The number is even.");
+} else {
+  console.log("The number is odd.");
+}

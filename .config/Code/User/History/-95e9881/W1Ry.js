@@ -1,0 +1,86 @@
+let age = 20;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+}
+let number = 15;
+
+if (number > 0) {
+  console.log("The number is positive.");
+}
+let password = "mySecret123";
+
+if (password.length >= 8) {
+  console.log("Password is strong enough.");
+}
+let num = 24;
+
+if (num % 2 === 0) {
+  console.log("The number is even.");
+}
+let temperature = 35;
+
+if (temperature > 30) {
+  console.log("It's hot outside!");
+}
+let number = 17;
+
+if (number % 2 === 0) {
+  console.log("The number is even.");
+} else {
+  console.log("The number is odd.");
+}
+let age = 16;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+} else {
+  console.log("You are not eligible to vote.");
+}
+let score = 45;
+
+if (score >= 50) {
+  console.log("You passed.");
+} else {
+  console.log("You failed.");
+}
+let number = -12;
+
+if (number > 0) {
+  console.log("Positive number.");
+} else if (number < 0) {
+  console.log("Negative number.");
+} else {
+  console.log("Zero.");
+}
+let isLoggedIn = false;
+
+if (isLoggedIn) {
+  console.log("Welcome back!");
+} else {
+  console.log("Please log in.");
+}
+let score = 85;
+
+if (score >= 90) {
+  console.log("Grade: A");
+} else if (score >= 80) {
+  console.log("Grade: B");
+} else if (score >= 70) {
+  console.log("Grade: C");
+} else if (score >= 60) {
+  console.log("Grade: D");
+} else {
+  console.log("Grade: F");
+}
+let lightColor = "yellow";
+
+if (lightColor === "red") {
+  console.log("Stop");
+} else if (lightColor === "yellow") {
+  console.log("Slow down");
+} else if (lightColor === "green") {
+  console.log("Go");
+} else {
+  console.log("Invalid color");
+}

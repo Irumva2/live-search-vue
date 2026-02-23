@@ -1,0 +1,66 @@
+2026-02-19 21:55:30.635 [info] [main] Log level: Info
+2026-02-19 21:55:30.635 [info] [main] Validating found git in: "git"
+2026-02-19 21:55:30.635 [info] [main] Using git "2.39.5" from "git"
+2026-02-19 21:55:30.635 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-19 21:55:30.635 [info] > git rev-parse --show-toplevel [2757ms]
+2026-02-19 21:55:30.635 [info] > git rev-parse --show-toplevel [257ms]
+2026-02-19 21:55:30.721 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-19 21:55:31.259 [info] > git rev-parse --show-toplevel [154ms]
+2026-02-19 21:55:31.335 [info] > git rev-parse --show-toplevel [19ms]
+2026-02-19 21:55:31.421 [info] > git rev-parse --show-toplevel [43ms]
+2026-02-19 21:56:07.713 [info] [main] Log level: Info
+2026-02-19 21:56:07.713 [info] [main] Validating found git in: "git"
+2026-02-19 21:56:07.713 [info] [main] Using git "2.39.5" from "git"
+2026-02-19 21:56:07.713 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-19 21:56:07.713 [info] > git rev-parse --show-toplevel [141ms]
+2026-02-19 21:56:07.826 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-19 21:56:13.712 [info] > git rev-parse --show-toplevel [16ms]
+2026-02-19 21:57:04.714 [info] [main] Log level: Info
+2026-02-19 21:57:04.714 [info] [main] Validating found git in: "git"
+2026-02-19 21:57:04.714 [info] [main] Using git "2.39.5" from "git"
+2026-02-19 21:57:04.714 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-19 21:57:04.714 [info] > git rev-parse --show-toplevel [654ms]
+2026-02-19 21:57:05.030 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [178ms]
+2026-02-19 21:57:05.239 [info] [Model][openRepository] Opened repository (path): /home/irumvaclarene25/vuee
+2026-02-19 21:57:05.239 [info] [Model][openRepository] Opened repository (real path): /home/irumvaclarene25/vuee
+2026-02-19 21:57:05.239 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-19 21:57:05.635 [info] > git rev-parse --show-toplevel [124ms]
+2026-02-19 21:57:05.639 [info] > git config --get commit.template [161ms]
+2026-02-19 21:57:08.253 [info] > git check-ignore -v -z --stdin [372ms]
+2026-02-19 21:57:08.271 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2328ms]
+2026-02-19 21:57:08.272 [info] > git rev-parse --show-toplevel [2478ms]
+2026-02-19 21:57:09.280 [info] > git check-ignore -v -z --stdin [252ms]
+2026-02-19 21:57:09.282 [info] > git rev-parse --show-toplevel [599ms]
+2026-02-19 21:57:09.661 [info] > git status -z -uall [132ms]
+2026-02-19 21:57:09.664 [info] > git rev-parse --show-toplevel [243ms]
+2026-02-19 21:57:09.699 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-19 21:57:09.903 [info] > git show --textconv :src/index.js [81ms]
+2026-02-19 21:57:09.912 [info] > git ls-files --stage -- src/index.js [50ms]
+2026-02-19 21:57:09.980 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [358ms]
+2026-02-19 21:57:10.370 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [125ms]
+2026-02-19 21:57:10.427 [info] > git cat-file -s 69d609de045b51f7c0fa60d0b073c3c3d5445546 [468ms]
+2026-02-19 21:57:10.514 [info] > git config --get --local branch.main.vscode-merge-base [81ms]
+2026-02-19 21:57:10.514 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-19 21:57:10.604 [info] > git config --get commit.template [266ms]
+2026-02-19 21:57:11.430 [info] > git reflog main --grep-reflog=branch: Created from *. [827ms]
+2026-02-19 21:57:11.650 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [183ms]
+2026-02-19 21:57:11.650 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-02-19 21:57:11.650 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-02-19 21:57:11.761 [info] > git merge-base refs/heads/main refs/remotes/origin/main [40ms]
+2026-02-19 21:57:11.811 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [179ms]
+2026-02-19 21:57:11.888 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 69912ef472cfc137a3932b39cc9543ce04502bb6...refs/remotes/origin/main -- [78ms]
+2026-02-19 21:57:13.347 [info] > git status -z -uall [167ms]
+2026-02-19 21:57:13.347 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [151ms]
+2026-02-19 21:57:15.708 [info] > git blame --root --incremental 69912ef472cfc137a3932b39cc9543ce04502bb6 -- src/index.js [2221ms]
+2026-02-19 21:57:43.812 [info] > git show --textconv :index.html [78ms]
+2026-02-19 21:57:43.817 [info] > git ls-files --stage -- index.html [9ms]
+2026-02-19 21:57:43.883 [info] > git cat-file -s 705574bec1932c4baa506bc72e92fa22d6d5a116 [11ms]
+2026-02-19 21:57:46.326 [info] > git show --textconv :.gitignore [41ms]
+2026-02-19 21:57:46.330 [info] > git ls-files --stage -- .gitignore [15ms]
+2026-02-19 21:57:46.438 [info] > git cat-file -s a547bf36d8d11a4f89c59c144f24795749086dd1 [88ms]
+2026-02-19 21:57:51.391 [info] > git show --textconv :src/main.js [6ms]
+2026-02-19 21:57:51.479 [info] > git ls-files --stage -- src/main.js [22ms]
+2026-02-19 21:57:51.728 [info] > git cat-file -s 2425c0f745bef4d009cb6661b62fd9dfd62960b0 [186ms]
+2026-02-19 21:57:57.675 [info] > git show --textconv :package-lock.json [83ms]
+2026-02-19 21:57:57.695 [info] > git ls-files --stage -- package-lock.json [40ms]
+2026-02-19 21:57:57.729 [info] > git cat-file -s bc5cb8c3f6f9a4a8cb623904ab849d6ace4ea63c [7ms]

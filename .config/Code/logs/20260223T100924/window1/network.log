@@ -1,0 +1,8 @@
+2026-02-23 10:16:41.301 [error] #25: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-azuretools/vscode-containers/latest - error GET Canceled
+2026-02-23 10:16:41.301 [error] #26: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/christian-kohler/npm-intellisense/latest - error GET Canceled
+2026-02-23 10:16:41.304 [error] #27: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-edgedevtools/vscode-edge-devtools/latest - error GET Canceled
+2026-02-23 10:16:41.304 [error] #28: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/firefox-devtools/vscode-firefox-debug/latest - error GET Canceled
+2026-02-23 10:16:41.307 [error] #29: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/dbaeumer/vscode-eslint/latest - error GET Canceled
+2026-02-23 10:16:41.308 [error] #30: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/githistory/latest - error GET Canceled
+2026-02-23 10:16:41.312 [error] #31: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/eamodio/gitlens/latest - error GET Canceled
+2026-02-23 10:16:41.313 [error] #32: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscodevim/vim/latest - error GET Canceled

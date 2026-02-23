@@ -1,0 +1,30 @@
+2026-02-23 10:09:48.849 [info] [main] Log level: Info
+2026-02-23 10:09:48.849 [info] [main] Validating found git in: "git"
+2026-02-23 10:09:48.849 [info] [main] Using git "2.39.5" from "git"
+2026-02-23 10:09:48.849 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-23 10:09:48.849 [info] > git rev-parse --show-toplevel [368ms]
+2026-02-23 10:09:48.849 [info] > git rev-parse --show-toplevel [19ms]
+2026-02-23 10:09:48.928 [info] > git rev-parse --show-toplevel [7ms]
+2026-02-23 10:09:49.148 [info] > git rev-parse --show-toplevel [29ms]
+2026-02-23 10:09:49.311 [info] > git rev-parse --show-toplevel [56ms]
+2026-02-23 10:09:50.110 [info] > git rev-parse --show-toplevel [572ms]
+2026-02-23 10:09:50.260 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2026-02-23 10:09:56.340 [info] > git rev-parse --show-toplevel [646ms]
+2026-02-23 10:09:57.740 [info] > git rev-parse --show-toplevel [363ms]
+2026-02-23 10:09:58.791 [info] > git rev-parse --show-toplevel [21ms]
+2026-02-23 10:10:02.546 [info] > git rev-parse --show-toplevel [104ms]
+2026-02-23 10:12:05.795 [info] > git rev-parse --show-toplevel [12ms]
+2026-02-23 10:17:11.857 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-23 10:25:36.854 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-23 10:25:55.334 [info] > git rev-parse --show-toplevel [36ms]
+2026-02-23 10:26:14.482 [info] > git rev-parse --show-toplevel [134ms]
+2026-02-23 10:26:35.733 [info] > git rev-parse --show-toplevel [16ms]
+2026-02-23 10:26:47.811 [info] > git rev-parse --show-toplevel [7ms]
+2026-02-23 10:27:51.239 [info] > git rev-parse --show-toplevel [9ms]
+2026-02-23 10:27:53.418 [info] > git rev-parse --show-toplevel [24ms]
+2026-02-23 10:27:55.944 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-23 10:27:58.272 [info] > git rev-parse --show-toplevel [21ms]
+2026-02-23 10:28:13.027 [info] > git rev-parse --show-toplevel [28ms]
+2026-02-23 10:29:44.208 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-23 10:40:43.322 [info] > git rev-parse --show-toplevel [8ms]
+2026-02-23 10:40:43.521 [info] > git rev-parse --show-toplevel [25ms]

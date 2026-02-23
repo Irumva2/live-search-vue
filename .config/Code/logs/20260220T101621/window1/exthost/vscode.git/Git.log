@@ -1,0 +1,40 @@
+2026-02-20 10:16:48.027 [info] [main] Log level: Info
+2026-02-20 10:16:48.027 [info] [main] Validating found git in: "git"
+2026-02-20 10:16:48.027 [info] [main] Using git "2.39.5" from "git"
+2026-02-20 10:16:48.027 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-20 10:16:48.027 [info] > git rev-parse --show-toplevel [74ms]
+2026-02-20 10:16:48.027 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [398ms]
+2026-02-20 10:16:48.027 [info] [Model][openRepository] Opened repository (path): /home/irumvaclarene25/vuee
+2026-02-20 10:16:48.027 [info] [Model][openRepository] Opened repository (real path): /home/irumvaclarene25/vuee
+2026-02-20 10:16:48.027 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-20 10:16:48.523 [info] > git rev-parse --show-toplevel [258ms]
+2026-02-20 10:16:48.531 [info] > git config --get commit.template [404ms]
+2026-02-20 10:16:48.826 [info] > git rev-parse --show-toplevel [126ms]
+2026-02-20 10:16:48.870 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [74ms]
+2026-02-20 10:16:48.892 [info] > git rev-parse --show-toplevel [32ms]
+2026-02-20 10:16:48.905 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-20 10:16:49.059 [info] > git status -z -uall [82ms]
+2026-02-20 10:16:49.152 [info] > git check-ignore -v -z --stdin [37ms]
+2026-02-20 10:16:49.243 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [220ms]
+2026-02-20 10:16:49.645 [info] > git show --textconv :package-lock.json [131ms]
+2026-02-20 10:16:49.662 [info] > git ls-files --stage -- package-lock.json [103ms]
+2026-02-20 10:16:49.719 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [272ms]
+2026-02-20 10:16:49.845 [info] > git config --get --local branch.main.vscode-merge-base [93ms]
+2026-02-20 10:16:49.845 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-20 10:16:49.871 [info] > git cat-file -s bc5cb8c3f6f9a4a8cb623904ab849d6ace4ea63c [162ms]
+2026-02-20 10:16:49.873 [info] > git config --get commit.template [234ms]
+2026-02-20 10:16:49.942 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [27ms]
+2026-02-20 10:16:49.942 [info] > git reflog main --grep-reflog=branch: Created from *. [71ms]
+2026-02-20 10:16:50.096 [info] > git status -z -uall [52ms]
+2026-02-20 10:16:50.096 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-02-20 10:16:50.106 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [128ms]
+2026-02-20 10:16:50.106 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-02-20 10:16:50.106 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-02-20 10:16:50.231 [info] > git merge-base refs/heads/main refs/remotes/origin/main [41ms]
+2026-02-20 10:16:50.264 [info] > git merge-base refs/heads/main refs/remotes/origin/main [137ms]
+2026-02-20 10:16:50.444 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 69912ef472cfc137a3932b39cc9543ce04502bb6...refs/remotes/origin/main -- [138ms]
+2026-02-20 10:16:50.446 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 69912ef472cfc137a3932b39cc9543ce04502bb6...refs/remotes/origin/main -- [183ms]
+2026-02-20 10:16:57.374 [info] > git config --get commit.template [12ms]
+2026-02-20 10:16:57.390 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-02-20 10:16:57.437 [info] > git status -z -uall [16ms]
+2026-02-20 10:16:57.439 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
